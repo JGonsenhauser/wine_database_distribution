@@ -19,6 +19,63 @@
     }
   },
   {
+    "producer_id": "91329f28-3642-4f52-b38b-24dd189bce5a",
+    "producer_name": "About Proof\u00ae",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "f796e824-5166-4f76-8d60-76c9743addd3",
+    "producer_name": "About UsCompany overviewHistoryDivisions",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "65d15a00-e37f-419b-8be7-26090e7cb693",
+    "producer_name": "AboutCultureExecutive Leadership",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
     "producer_id": "68673907-0a9f-469e-af2f-2c40ede325b0",
     "producer_name": "AboutTeamPartners",
     "producer_country": null,
@@ -102,6 +159,25 @@
     "importer_name": null,
     "fl": {
       "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "9ed05c9b-509f-4f4e-a476-e4d0d413369d",
+    "producer_name": "Alchemy",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
       "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -266,6 +342,44 @@
     }
   },
   {
+    "producer_id": "a93015e9-d341-43f2-8e02-fda389747bc8",
+    "producer_name": "Arizona",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "a5f7d29b-313a-4860-821f-987bc81e1d40",
+    "producer_name": "Aspect Fine Wine",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
     "producer_id": "c5486168-7332-4c39-b80e-8163f8324312",
     "producer_name": "Atzei",
     "producer_country": null,
@@ -415,6 +529,25 @@
       "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
+    }
+  },
+  {
+    "producer_id": "2b49ff7d-ac98-46cf-9dcf-c9d11d0eec5f",
+    "producer_name": "Benefits",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
     }
   },
   {
@@ -703,6 +836,25 @@
     }
   },
   {
+    "producer_id": "fce44578-8f1e-4c56-8f08-dfb67517a4eb",
+    "producer_name": "Breakthru",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
     "producer_id": "d1b70e54-f71c-43b3-96d0-f03bfaf48f62",
     "producer_name": "Brittany",
     "producer_country": null,
@@ -760,6 +912,82 @@
     }
   },
   {
+    "producer_id": "507f5851-0c29-4b4a-9ff7-470b382bee83",
+    "producer_name": "Business Relations",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "2b5bc0d4-3902-4617-b1bd-702a2b9922b8",
+    "producer_name": "Business exchange",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "2670affd-5b37-407b-9133-60851d73acff",
+    "producer_name": "CAN - EN",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "ddfcaf35-067a-4e3c-be04-0d4c4685d4d6",
+    "producer_name": "CAN - FR",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
     "producer_id": "9ca416f4-a6e3-4377-b791-f6093c9fecff",
     "producer_name": "CASA COMERCI",
     "producer_country": null,
@@ -767,6 +995,44 @@
     "importer_name": null,
     "fl": {
       "distributor": "Dialect Imports",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "62432f8e-01d1-44c7-9a5c-1e759c917050",
+    "producer_name": "CDI",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "b345b7fa-dd89-473c-b13c-a98e9cdaf08d",
+    "producer_name": "CDI (Affiliate)",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
       "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -931,6 +1197,25 @@
     }
   },
   {
+    "producer_id": "6e3edace-0959-4db7-8ca5-410345bf600d",
+    "producer_name": "Canada",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
     "producer_id": "e736ccb6-b4d5-4d1b-b3ee-b036bf42bd95",
     "producer_name": "Canary Islands",
     "producer_country": null,
@@ -995,6 +1280,63 @@
     "importer_name": null,
     "fl": {
       "distributor": "Consortium Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "a0e405a7-56c1-4f28-937a-e60a40ae3222",
+    "producer_name": "Careers overview",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "2f99186c-d1eb-496a-8efb-d3bfb27cdc3d",
+    "producer_name": "CareersBreakthruCDI",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "6906b1dc-bea4-4f9d-b60d-00e2100693a7",
+    "producer_name": "CareersCareers overviewCultureBenefitsJob search",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
       "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -1501,6 +1843,44 @@
     }
   },
   {
+    "producer_id": "df848bae-c83a-4afa-82b4-32256ebddaf7",
+    "producer_name": "Colorado",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "920d1edc-8541-4c2a-bdb4-a6e1d589b9fb",
+    "producer_name": "Company overview",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
     "producer_id": "deb0b76d-a833-495e-b3b8-f5a381eb9881",
     "producer_name": "Confetti",
     "producer_country": null,
@@ -1546,6 +1926,25 @@
     "importer_name": null,
     "fl": {
       "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "57725b1a-3274-4022-a628-cbaf20fa4a1a",
+    "producer_name": "ContactMessage UsContact InfoBusiness Relations",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
       "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -1672,6 +2071,44 @@
     }
   },
   {
+    "producer_id": "b30505a4-8ddf-4035-a8b4-0c1efa5a9db2",
+    "producer_name": "Credit Applications",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "e7426954-c1a5-495c-8cbf-364eb13bdf6c",
+    "producer_name": "Culture",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
     "producer_id": "43b0786d-762e-4c38-bb2d-704b34b18d60",
     "producer_name": "Custom Engraved Gifts & Gear",
     "producer_country": null,
@@ -1717,6 +2154,63 @@
     "importer_name": null,
     "fl": {
       "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "79bbc2d1-b3b5-43d5-a691-034e78057b50",
+    "producer_name": "Customer Service",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "21bbf1c2-20b2-446b-8f5c-35a691e118eb",
+    "producer_name": "Customers overview",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "39241114-d248-4b8c-97c3-9b71621e484a",
+    "producer_name": "CustomersCustomers overviewAbout Proof\u00aeLocations",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
       "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -1786,6 +2280,25 @@
     }
   },
   {
+    "producer_id": "0068e7da-8fad-40e2-90b9-779b116829b6",
+    "producer_name": "Delaware",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
     "producer_id": "21b6f7ed-6420-45a4-a584-786f6bcdb27b",
     "producer_name": "Dilmoor",
     "producer_country": null,
@@ -1793,6 +2306,25 @@
     "importer_name": null,
     "fl": {
       "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "c0824c20-031f-4388-a26d-4f3b904c5a7c",
+    "producer_name": "Divisions",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
       "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -2033,6 +2565,25 @@
     }
   },
   {
+    "producer_id": "35f9514e-eae4-4114-aa10-baeefbadc3c5",
+    "producer_name": "Executive Leadership",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
     "producer_id": "a0e9245a-e7ed-47a0-879f-e12f4786b4c6",
     "producer_name": "Explore More",
     "producer_country": null,
@@ -2173,6 +2724,25 @@
     "importer_name": null,
     "fl": {
       "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "4e49b1f0-d8ae-4be8-9faf-62a526fa4be9",
+    "producer_name": "Fleet advertising",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
       "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -2470,6 +3040,25 @@
     }
   },
   {
+    "producer_id": "4ee63ab2-f914-43b2-a2d7-acb51fa303f0",
+    "producer_name": "History",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
     "producer_id": "b81f60c2-594a-4b8e-811f-164ad4823741",
     "producer_name": "IUPPA",
     "producer_country": null,
@@ -2489,6 +3078,25 @@
     }
   },
   {
+    "producer_id": "5dd84219-97cb-434e-95e5-81709ebd95d0",
+    "producer_name": "Illinois",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
     "producer_id": "2f16ee1c-4142-408a-8d19-508d052f709e",
     "producer_name": "Imports",
     "producer_country": null,
@@ -2496,6 +3104,25 @@
     "importer_name": null,
     "fl": {
       "distributor": "Consortium Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "7a5f5cde-0a90-4d5e-8a37-95b3dc55b818",
+    "producer_name": "Insights hub",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
       "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -2591,6 +3218,25 @@
     "importer_name": null,
     "fl": {
       "distributor": "Maverick Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "ae0e6848-06cc-4c35-a8ac-201e2549bff1",
+    "producer_name": "Job search",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
       "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -2752,6 +3398,44 @@
       "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
+    }
+  },
+  {
+    "producer_id": "7d1a36b3-75ab-4dec-81b7-6b1a32917a8b",
+    "producer_name": "Liquid Insights",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "7566c3ce-f49f-43c7-ab4f-153ae58d155c",
+    "producer_name": "Locations",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
     }
   },
   {
@@ -2983,6 +3667,25 @@
     }
   },
   {
+    "producer_id": "56b2a773-25b0-41ef-a0f2-24b4eb57865f",
+    "producer_name": "Maryland",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
     "producer_id": "bd96a268-b0a3-4fcb-902b-92094c105d4c",
     "producer_name": "Masca del Tacco",
     "producer_country": null,
@@ -3021,6 +3724,25 @@
     }
   },
   {
+    "producer_id": "ce270f8c-6c2b-4588-9633-9447ce45c268",
+    "producer_name": "Message Us",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
     "producer_id": "e4f6ce1f-d2ac-4296-ab17-42fa2e7d3b68",
     "producer_name": "Mexico",
     "producer_country": null,
@@ -3040,6 +3762,25 @@
     }
   },
   {
+    "producer_id": "21cb34e7-de16-45a7-aa5a-3d355928bcda",
+    "producer_name": "Minnesota",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
     "producer_id": "61fd448b-7461-403d-936a-e0a95c4b9c6d",
     "producer_name": "Mirror Wine",
     "producer_country": null,
@@ -3047,6 +3788,25 @@
     "importer_name": null,
     "fl": {
       "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "416bda47-5256-4ad2-a095-92ca5f21236f",
+    "producer_name": "Missouri",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
       "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -3610,6 +4370,25 @@
     }
   },
   {
+    "producer_id": "d7ec18e2-4b83-478f-8b43-53ad62e8ef79",
+    "producer_name": "Nevada",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
     "producer_id": "3ce54a2b-c4da-4bef-94b6-0b714d946d3e",
     "producer_name": "Nevio",
     "producer_country": null,
@@ -3626,6 +4405,82 @@
       "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
+    }
+  },
+  {
+    "producer_id": "654ceac9-3fdf-40ca-b001-e5a0ee4150a6",
+    "producer_name": "New Customers",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "2e2ef5d1-a4eb-4d75-98a1-a944e9f94b64",
+    "producer_name": "New item registry",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "5444bc06-2940-4bf8-b403-f7fa7cc37545",
+    "producer_name": "News & InsightsInsights hubLiquid InsightsServed Up PodcastNewsroom",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "2c8a5b45-b9c1-40d3-827e-3746836f4588",
+    "producer_name": "Newsroom",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
     }
   },
   {
@@ -3800,6 +4655,44 @@
     }
   },
   {
+    "producer_id": "5d1dda20-1c5a-4ac8-962e-89e493807bde",
+    "producer_name": "Pay Online",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "5d4ebee9-575d-4210-b63c-438f8c22c206",
+    "producer_name": "Pennsylvania",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
     "producer_id": "776a00a2-af6c-4792-aad3-6f21621b1fae",
     "producer_name": "Perlino",
     "producer_country": null,
@@ -3902,6 +4795,25 @@
     "importer_name": null,
     "fl": {
       "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "3b9789e9-e929-464f-b59e-03f2a468efe1",
+    "producer_name": "PortfolioAspect Fine WineTrident Emerging Brands",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
       "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -4237,6 +5149,44 @@
     }
   },
   {
+    "producer_id": "7338e809-5d85-4f99-becc-0e4bf6eb8bc4",
+    "producer_name": "SGWS employees",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "47e88a05-90e9-4504-978d-c3c60cca2257",
+    "producer_name": "SGWS university",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
     "producer_id": "adde22e0-f36c-47cf-b59d-cbad45da08cc",
     "producer_name": "SORDO",
     "producer_country": null,
@@ -4389,6 +5339,44 @@
     }
   },
   {
+    "producer_id": "1f25ccff-d1ca-4f7f-9e53-8106952afa0f",
+    "producer_name": "Served Up Podcast",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "5ffc5c6c-c96e-4ebe-a400-4b35c958ccc2",
+    "producer_name": "Shop Proof\u00ae",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
     "producer_id": "8195fe7d-c98c-4e4b-b11d-801dc897e8a2",
     "producer_name": "Sicily \u2013 Calabria \u2013 Puglia",
     "producer_country": null,
@@ -4424,6 +5412,25 @@
       "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
+    }
+  },
+  {
+    "producer_id": "0c136258-074d-47e4-b4e5-a96a8e34d0b7",
+    "producer_name": "South Carolina",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
     }
   },
   {
@@ -4529,6 +5536,44 @@
     "importer_name": null,
     "fl": {
       "distributor": "DF Rosati",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "0fb903bf-706e-4912-9d6a-4186d1b80221",
+    "producer_name": "Suppliers overview",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "39f5db89-9f05-4be3-8602-070410e1048e",
+    "producer_name": "SuppliersSuppliers overviewFleet advertising",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
       "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -4883,6 +5928,25 @@
     }
   },
   {
+    "producer_id": "fe61f231-8367-4258-b534-13978f47f479",
+    "producer_name": "Trident Emerging Brands",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
     "producer_id": "4854a349-f608-4dc2-a7af-97274bdb03ca",
     "producer_name": "Trujillo",
     "producer_country": null,
@@ -5073,6 +6137,25 @@
     }
   },
   {
+    "producer_id": "90ba943b-b602-4885-af8f-d813de453032",
+    "producer_name": "Vendors",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
     "producer_id": "88e7681c-6f97-4287-a9fb-7bd58f4e8de9",
     "producer_name": "Villa Loren",
     "producer_country": null,
@@ -5168,6 +6251,25 @@
     }
   },
   {
+    "producer_id": "f8fd5d3a-0218-4492-a209-0d5b981a9287",
+    "producer_name": "Virginia",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
     "producer_id": "4478f4d9-c481-4757-b7e1-42855e66207c",
     "producer_name": "WHO WE ARE",
     "producer_country": null,
@@ -5175,6 +6277,25 @@
     "importer_name": null,
     "fl": {
       "distributor": "Vine N Ale Distributors",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "c30b6840-396e-4cf2-99f7-785df9126b6c",
+    "producer_name": "Washington, D.C.",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
       "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -5232,6 +6353,25 @@
     "importer_name": null,
     "fl": {
       "distributor": "Consortium Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "a90629e7-2d9e-4106-b9e8-3bf36c323c34",
+    "producer_name": "Wisconsin",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Breakthru Beverage Florida",
       "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": false
