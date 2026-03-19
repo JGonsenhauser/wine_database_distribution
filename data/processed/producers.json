@@ -1,0 +1,5303 @@
+[
+  {
+    "producer_id": "7c055f61-2856-4513-81dc-357193ed6ef5",
+    "producer_name": "Abbazia",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "68673907-0a9f-469e-af2f-2c40ede325b0",
+    "producer_name": "AboutTeamPartners",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "4d52a263-bbc8-458e-96d4-c53ffff0dc69",
+    "producer_name": "Acumen",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "205ac4ec-22dc-4adb-836c-0eafe4124955",
+    "producer_name": "Adversity Cellars",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "3fc25085-dc54-49eb-80a5-1b6aff08640d",
+    "producer_name": "Agriverde",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "569e65ff-0596-4981-9fd0-560868f1c002",
+    "producer_name": "Alc by Vol. 40%",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "ee9653d4-7d6d-4121-b919-2ba94d0adc7d",
+    "producer_name": "Alta Luna",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "f774cf81-7ee9-4039-b725-d57848de759b",
+    "producer_name": "Ambrosia",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "379af298-50ef-4711-b9ae-b232007dedf9",
+    "producer_name": "Andalucia",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "d5dcb3cc-d041-4b27-8c86-aaf9f9189e40",
+    "producer_name": "Andreas Keller",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "2858c4d4-5ac2-4e80-be8d-b015bd1e11c7",
+    "producer_name": "Andrew Geoffrey",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "5f68862a-abb8-467c-908e-199956ee4682",
+    "producer_name": "Antonico",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "e5b3e4bf-6a54-4ff9-95a5-82de82e12369",
+    "producer_name": "Antonutti",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "ce0dc2de-bbea-421b-8b90-30da103d880d",
+    "producer_name": "Aquilini Family Vinyards",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "c5486168-7332-4c39-b80e-8163f8324312",
+    "producer_name": "Atzei",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "b3761718-34dd-49f4-9017-ee3f25301b6a",
+    "producer_name": "Authill Wine",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "e51cb95e-e0cc-48d4-ab12-d2fe6d33196d",
+    "producer_name": "Avant Garde",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "DF Rosati",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "2b661431-4c03-4ce9-8fbc-7332e57d5aa5",
+    "producer_name": "BARONE SERGIO",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Dialect Imports",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "50840c7b-de07-496d-bafa-e679e634e961",
+    "producer_name": "Balearic Islands",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "dc7a0113-05a1-46c3-b0a7-86e6b66a41a4",
+    "producer_name": "Barbichette",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "DF Rosati",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "88098020-ce70-4695-89ed-41cfee79d753",
+    "producer_name": "Beaujolais",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "718bd7b6-3c3e-4ef4-8059-32943556b229",
+    "producer_name": "Beckstoffer Crimson Ridge Vineyard",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "9fa17334-510a-4440-9147-bd6c155e2a1d",
+    "producer_name": "Beni Di Batasiolo",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "cec46a7e-e279-4cb3-948f-689117df27d6",
+    "producer_name": "Bertani",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "a3c4fdde-b5ab-4815-9b7a-cd561eeeb5c5",
+    "producer_name": "Biasiotto",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "f520f787-a800-4515-bec6-85d86e64282f",
+    "producer_name": "Birdie Bombs",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "30a7d068-8f17-4e07-b0ab-1ee4cdcf49a2",
+    "producer_name": "Blengio",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "a0d43816-d208-47ac-bd1c-b25b108384ba",
+    "producer_name": "Blue Lava Tequila",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "509c5751-5276-4d7b-bfb4-113344ec97cc",
+    "producer_name": "Bodegas Callia",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "63077fd8-bb04-4883-b937-761c478634e8",
+    "producer_name": "Bodegas Caro",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "d871829a-7652-41ab-bf1a-1e6023f9bb71",
+    "producer_name": "Bodegas Salentein",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "72374451-bee3-4367-9a23-ad3382f89907",
+    "producer_name": "Bonfante & Chiarle",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "efb5a025-754c-4be7-b2cd-3dc9bdffed54",
+    "producer_name": "Bookmark",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "548e7318-3537-4da3-907d-36a18fce6bad",
+    "producer_name": "Borgo Molino",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "06bfa91c-66ba-4a0a-a5e7-74c5439b0715",
+    "producer_name": "Boschetto di Montiano",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "7c620636-5932-4d60-b60d-a1af2c8be0d7",
+    "producer_name": "Bottega Vinaia",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "b035b0ee-6913-47c5-baee-f8c844233ed7",
+    "producer_name": "Bottega Wines",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "d1b70e54-f71c-43b3-96d0-f03bfaf48f62",
+    "producer_name": "Brittany",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "2e0e72c4-ebd3-4a6f-a478-0f0bf5015bf2",
+    "producer_name": "Broccardo",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "fcb7be8a-27eb-473a-ad0e-c63a86e5fc2e",
+    "producer_name": "Bulk Service",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "9ca416f4-a6e3-4377-b791-f6093c9fecff",
+    "producer_name": "CASA COMERCI",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Dialect Imports",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "b9b77933-a333-4e4a-ab2a-a0c917193dc2",
+    "producer_name": "CHIAPPINI",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Dialect Imports",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "695db8e6-0af3-4b08-b9cb-7d0e70edd5ef",
+    "producer_name": "CHIARA CONDELLO",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Dialect Imports",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "14b45e8c-9aea-48c1-a3ac-3acab0e4d558",
+    "producer_name": "COND\u00c9",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Dialect Imports",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "27cc325e-102a-46e7-86d5-6097545362b4",
+    "producer_name": "Ca' Montebello",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "2af8976b-88be-4d1f-ac33-a4adc8f2d3c3",
+    "producer_name": "Ca' de' Rocchi",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "437e1403-157d-48bc-bc03-e18e4ac80790",
+    "producer_name": "Cala Rey",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "69cf225f-6858-4dc0-a7d1-a2bc6faea1f1",
+    "producer_name": "Calatroni",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "76abe8aa-71e5-43af-b570-186f122f1097",
+    "producer_name": "Campomaccione",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "e736ccb6-b4d5-4d1b-b3ee-b036bf42bd95",
+    "producer_name": "Canary Islands",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "a954bd07-c596-4c33-b80d-3973bf3ac8cf",
+    "producer_name": "Cantina Puiatti",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "79e62fd8-afee-4813-8380-85059f1b5583",
+    "producer_name": "Cantine San Giorgio",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "bf918054-0afa-4d03-bcf4-416306b9400c",
+    "producer_name": "Careers",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Consortium Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "6b909c17-9c78-49f3-86f3-a317c14edff9",
+    "producer_name": "Carlo Pellegrino",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "6379c84f-2049-466d-a996-7a8a2d5a9a2f",
+    "producer_name": "Casalbordino",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "578b7b23-f6c8-4606-b739-a278b12290c4",
+    "producer_name": "Castello Di Verrazzano",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "482510b0-7e61-4a58-b38b-30d56166da61",
+    "producer_name": "Castilla y Leon Region",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "027948e3-0e9c-48dd-b62d-3fe48dc36d5c",
+    "producer_name": "Catalunya Region",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "a2e88bdd-c578-4a65-99d5-1d4039ae2491",
+    "producer_name": "Cavit",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "124831a1-58f1-48d4-aeec-e169b29b862a",
+    "producer_name": "Celani Vineyards",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "4a94f4bc-4555-41b6-9bd6-7b86b0ea8b31",
+    "producer_name": "Champagne Andre Jacquart",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "bba6a72b-69b5-4857-bd8b-2b365bc14070",
+    "producer_name": "Champagne Boizel",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "2c686a7b-7700-495f-b698-240c72d2849b",
+    "producer_name": "Champagne Nicolas Feuillatte",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "6d4d15e9-4eb7-4175-997e-d868e3553a8a",
+    "producer_name": "Champagne Vollereaux",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "5c413348-ede2-42b5-9335-f0912ffc2866",
+    "producer_name": "Chateau De La Coste",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "37714296-e25c-410b-9d0d-31c1468a257a",
+    "producer_name": "Chateau De Montfort",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "8bea7802-7e22-4a85-a21e-bfd154ca02c7",
+    "producer_name": "Chateau Duhart Milon",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "d0065267-08c8-4e8d-a305-466fa2968a7d",
+    "producer_name": "Chateau Greysac",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "fe1cbe18-e8ea-467f-a401-b98c842d9ea9",
+    "producer_name": "Chateau Lafite Rothschild",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "c7bb5655-efab-401a-8764-4c7f301b3f62",
+    "producer_name": "Chateau Levangile",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "5437ebc7-addc-46e7-b0b7-ab0847c33bd5",
+    "producer_name": "Chateau Nuit des Dames",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "3708a063-5ad2-424c-abdc-68d5b72055ac",
+    "producer_name": "Chateau Petit Boyer",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "504cbc83-eb3e-41fb-a9a8-8a609c4681d2",
+    "producer_name": "Chic Barcelona",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "b4b92a3b-fa8d-42f3-a278-f66aa3e97c0f",
+    "producer_name": "Cipriani Drinks",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "517d7287-d923-47c6-8458-f4aedad1c16e",
+    "producer_name": "Clampett Cellars",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "d4527e52-0fd3-403b-91f8-ee3f04d0cb37",
+    "producer_name": "Cloud90",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "3c14450e-5e94-45eb-b938-0ca0fc20b911",
+    "producer_name": "Cocktails",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "e046369e-4241-478c-a16e-d68fae1761e7",
+    "producer_name": "Col Dorcia",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "49059f65-b672-49e4-b329-d80a63d3f053",
+    "producer_name": "Collevento 921",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "deb0b76d-a833-495e-b3b8-f5a381eb9881",
+    "producer_name": "Confetti",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "29dffb61-c8b7-4baf-a6c3-de8ead4c052c",
+    "producer_name": "Contact Address",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Vine N Ale Distributors",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "f237ab16-a0ca-43f3-a1b7-fcf01d640745",
+    "producer_name": "Contact Info",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "1382ebea-34c4-4dd0-ab84-75738950fe77",
+    "producer_name": "Conte Luca",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "95c5b03b-13f1-4543-95ec-31cac41945c7",
+    "producer_name": "Contri",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "b106d9d9-9df0-4f1f-b115-3585b575c901",
+    "producer_name": "Cordant",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "a60bf1df-b195-4311-9b77-9ca0642e4816",
+    "producer_name": "Corsica",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "99d2b9d6-9d2f-4e75-9d81-a446dc383af9",
+    "producer_name": "Costaross",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "ddb17a22-858f-44c1-a8fc-b14182f37b92",
+    "producer_name": "Cote Mas",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "43b0786d-762e-4c38-bb2d-704b34b18d60",
+    "producer_name": "Custom Engraved Gifts & Gear",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "a876df9a-ce79-4285-b9ea-22bce867c12d",
+    "producer_name": "Custom Engraved Glassware & Barrels",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "5f13b261-9545-4d13-821a-3720c901c45c",
+    "producer_name": "Custom Engraving",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "8b44ffdb-026b-45af-a6d9-e9cb52c3bc34",
+    "producer_name": "DIALECT IMPORTS",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Dialect Imports",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "20d8c3c8-c01f-489d-ac79-9d5fd774438c",
+    "producer_name": "DIVERSITAS",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Dialect Imports",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "cad8f2a9-5c26-49f7-89a9-5759cf4005cc",
+    "producer_name": "Dearden",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "21b6f7ed-6420-45a4-a584-786f6bcdb27b",
+    "producer_name": "Dilmoor",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "accbb272-840c-44e1-ba2b-b051ecf56eac",
+    "producer_name": "Domaine Bertagna",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "5c6e8ae6-c7af-4895-9aa6-3617c427007a",
+    "producer_name": "Domaine Coffinet Duvernay",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "8fef0fa6-0d63-4b75-922a-0f78e90b75d9",
+    "producer_name": "Domaine Fernand et Laurent Pillot",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "c8aad217-02eb-4231-a1c3-b0b730065613",
+    "producer_name": "Domaine Jean Michel Gerin",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "c49a4be3-7ea8-4a0d-b783-86cce6f0224b",
+    "producer_name": "Domaine Jolly et Fils",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "e5991ae6-9348-46e1-b304-8c63de343e7c",
+    "producer_name": "Domaine la Boutiniere",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "72525196-c1da-4f22-9e61-8a48f5cdf694",
+    "producer_name": "Don Genaro",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "718c7e32-0f67-409c-8924-4588ab9a14b2",
+    "producer_name": "Donna Sophia Montepulciano",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "a0bb170d-808e-4e74-9206-4135584e7b88",
+    "producer_name": "Donna Sophia Pecorino",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "ab1bf060-2abc-4ebf-9d95-f830e8b0846a",
+    "producer_name": "El Nacimiento Tequila Blanco",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "bf2ce3d4-c887-4029-9341-9cda3cfcc979",
+    "producer_name": "El Nacimiento Tequila Reposado",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "bbf2eeb8-e41c-4318-a225-439d5e082ba3",
+    "producer_name": "Emilia-Romagna",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "a0e9245a-e7ed-47a0-879f-e12f4786b4c6",
+    "producer_name": "Explore More",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "d0ae3c90-a9cf-4334-af12-5054b3e21914",
+    "producer_name": "FRANCESCA FIASCO",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Dialect Imports",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "9747b9f3-5205-4d89-a2ee-c8bc5060006a",
+    "producer_name": "Famiglia Zingarelli",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "4dfe697d-a0f4-4fdb-9ead-b944c913d373",
+    "producer_name": "Fazi Battaglia",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "8a225d0c-81bd-4e2d-b8d8-3541c1c79e03",
+    "producer_name": "Ferrari Trento",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "91792c9d-9c1b-47aa-aa75-2e5e4de1aac8",
+    "producer_name": "Filomena Selections",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "DF Rosati",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "cdc4b6fc-ebc7-468c-a709-8470ef609475",
+    "producer_name": "Finca Fella",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "ffb57ef6-063c-4b47-969a-d916516078d2",
+    "producer_name": "Flea",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "fef7e9d0-d7d4-4e2c-a90f-5035ba5a2609",
+    "producer_name": "Fontanafredda",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "fbee5bcb-9a7c-488e-9e37-8987b5ba3744",
+    "producer_name": "Fox Cave",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "c7c20d45-541e-46d1-bc35-453e9479731d",
+    "producer_name": "Fratelli Berlucchi",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "c72cb5f5-4db5-4ddd-8cdd-00423fea4eb6",
+    "producer_name": "Friuli Venezia-Giulia",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "233f9d79-aa95-47c2-b124-701a7316d20c",
+    "producer_name": "GRIFALCO",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Dialect Imports",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "f6c31409-8005-4bd7-8841-90bebea41205",
+    "producer_name": "GV Cellars",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "952170a6-9df1-4ebc-8e8a-8d1e21429149",
+    "producer_name": "Galicia Region",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "e5c98b35-6b47-418a-80f3-476aad67f070",
+    "producer_name": "Gallery",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "8991511f-a65f-4981-aee3-2a15ea98e883",
+    "producer_name": "Giarola",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "bb91bead-e46d-4888-9bd6-238a2ae5da33",
+    "producer_name": "Ginny\u2019s Estregin",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "b122ca62-82d8-4490-ad19-d2293a4e4457",
+    "producer_name": "Ginny\u2019s Gin",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "266b5c05-7655-4de3-9512-1a9f3f33ae88",
+    "producer_name": "Gran Sasso",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "2100bb8c-dd24-42a5-8470-1c42aea2d530",
+    "producer_name": "Gravel Pit",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "c2107662-74f5-439a-b757-4c5ece3e799d",
+    "producer_name": "Gurkha Bourbon",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "f3a2962c-20d8-4c2e-a95d-4b6e0a3b108f",
+    "producer_name": "High Heaven Vintners",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "b81f60c2-594a-4b8e-811f-164ad4823741",
+    "producer_name": "IUPPA",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Dialect Imports",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "2f16ee1c-4142-408a-8d19-508d052f709e",
+    "producer_name": "Imports",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Consortium Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "f06659bf-1e08-4a9d-bdfe-693355c0e40c",
+    "producer_name": "Invivo X Sjp",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "08a751a7-0c55-41b8-a7d0-ae1fe22c79b3",
+    "producer_name": "Italo Cescon",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "04466c75-0746-4e9a-af0e-ae91ce9dc1cf",
+    "producer_name": "Jannamico",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "783d709c-a374-470e-b97d-68673d8cb8cd",
+    "producer_name": "Jean Pierre Moueix",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "c2ce1538-b013-49e5-aebb-e041d2039b3d",
+    "producer_name": "Job Openings \u2197",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Maverick Beverage Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "bc762d78-689f-4a77-945b-3033d66fccb9",
+    "producer_name": "Jos\u00e9 Pastor Selections",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "DF Rosati",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "dc4f0a1a-f35b-4410-915d-64898e7fd2c6",
+    "producer_name": "Jura",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "9697832b-2470-4b32-83cb-a164c9027deb",
+    "producer_name": "KEPLINGER",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Dialect Imports",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "2c0ed465-b11b-42b6-93f7-d8e26d81120d",
+    "producer_name": "Killka",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "37bf6110-29f9-42b5-9064-97a6cda7386f",
+    "producer_name": "La Rioja",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "70a91bbb-4c22-4bc7-bb46-44d02f1cb610",
+    "producer_name": "La Togata",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "6841b6a6-b36f-4b31-94ee-ce7ae4edbc95",
+    "producer_name": "Lakewood Vineyards",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "d0e6df0f-5aae-4f83-927c-33095a020844",
+    "producer_name": "Les Legendes",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "5903cc7b-0a4e-43bd-b0c4-c31c85e0440e",
+    "producer_name": "Loire Valley",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "b9931cf6-c5c9-4367-8234-7844cedeb8ae",
+    "producer_name": "Losi",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "9fd60262-4754-4b0a-93c7-307c3bcd142c",
+    "producer_name": "Losito Guarini",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "836a8509-9737-41a0-8ce5-73828b33b944",
+    "producer_name": "Louis / Dressner",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "DF Rosati",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "386e693e-b64b-46aa-8b59-0743d10a112a",
+    "producer_name": "Lunetta",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "037778b4-76bb-4db3-8fa8-6f50ae8be824",
+    "producer_name": "MADONNA NERA",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Dialect Imports",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "a213763e-9240-462d-9e82-18b13f1d5e43",
+    "producer_name": "Maison Trimbach",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "b003fdad-67cd-4162-86f6-15c012ed2ae9",
+    "producer_name": "Maloof",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "DF Rosati",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "962e9ce1-7437-45cf-9aab-6cd606d39c1b",
+    "producer_name": "Marchese Luca Spinola",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "242a057e-5e66-4c8b-a20a-6dd0ce424555",
+    "producer_name": "Marchesi Fumanelli",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "8ca9f37e-d0ce-4882-b520-b8fbc92c5041",
+    "producer_name": "Marco Donati",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "da144637-038b-420d-b335-124dbff6c3a8",
+    "producer_name": "Martha's Wines",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "bd96a268-b0a3-4fcb-902b-92094c105d4c",
+    "producer_name": "Masca del Tacco",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "0dbd555a-725c-414c-a1e7-95ff7ff5485d",
+    "producer_name": "Melanson Vineyards",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "e4f6ce1f-d2ac-4296-ab17-42fa2e7d3b68",
+    "producer_name": "Mexico",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "61fd448b-7461-403d-936a-e0a95c4b9c6d",
+    "producer_name": "Mirror Wine",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "9a609300-0a4a-4935-b693-dacf540e4c44",
+    "producer_name": "Mon Frere",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "9ceec789-2abe-4865-99b2-6b5d9b6ac99c",
+    "producer_name": "Monte Schiavo",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "eaf9611d-008e-4036-9d4f-018062b7d17b",
+    "producer_name": "Mr. Tom's Gin Collection",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "c341a0aa-ed2f-4b79-86ac-66237691181b",
+    "producer_name": "Mr. Tom\u2019s Apple Pie Rum",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "2a4831b7-692f-4b83-a068-575ad135809e",
+    "producer_name": "Mr. Tom\u2019s Bourbon",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "042a43ad-1986-47c7-8b18-825a5cef2080",
+    "producer_name": "Mr. Tom\u2019s Bourbon Collection",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "424f42f5-0fec-4cd9-a6f8-3e32093035ca",
+    "producer_name": "Mr. Tom\u2019s Butterscotch Bourbon",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "0cd02118-b331-4272-b080-e605ec6573e2",
+    "producer_name": "Mr. Tom\u2019s Caffe Latte",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "20be6f6c-62d7-45e7-810c-beb7546262c2",
+    "producer_name": "Mr. Tom\u2019s Cinnamon Whiskey",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "d7449ee3-19af-4868-a14f-35d6fe1bf71d",
+    "producer_name": "Mr. Tom\u2019s Coconut Rum",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "82833fba-959a-4170-b118-7249cad5438d",
+    "producer_name": "Mr. Tom\u2019s Cream Liqueur Collection",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "478f761e-1bd6-494c-9764-01d2dc8877d9",
+    "producer_name": "Mr. Tom\u2019s Dark Rum",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "bb7f9371-f61c-4632-9057-e0fbcae182cd",
+    "producer_name": "Mr. Tom\u2019s Grapefruit Vodka",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "9eb04d1b-9552-429f-b488-8732367eafed",
+    "producer_name": "Mr. Tom\u2019s Habanero Honey Whiskey",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "c1e07854-4a29-4fac-a283-63594c909155",
+    "producer_name": "Mr. Tom\u2019s Hazelnut Vodka",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "e123ca73-bb53-43ea-ab76-4117f4801523",
+    "producer_name": "Mr. Tom\u2019s Key Lime Rum",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "2aea246c-1c48-4a11-a040-509f23a6866f",
+    "producer_name": "Mr. Tom\u2019s Orange Vodka",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "7bff0d15-5e23-4e90-a7fa-2e63a027c10f",
+    "producer_name": "Mr. Tom\u2019s Raspberry Mint Gin",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "6541a6b6-630e-4c0b-805a-962f24659a8e",
+    "producer_name": "Mr. Tom\u2019s Rum Collection",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "427d44c2-40a3-4846-bc4f-016f968b1fba",
+    "producer_name": "Mr. Tom\u2019s Spiced Rum",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "9369ecca-0a3d-4791-8b89-b86cc38f146b",
+    "producer_name": "Mr. Tom\u2019s Sugar Free Gin",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "354244ed-5780-4f8b-be3d-70a7c3925d30",
+    "producer_name": "Mr. Tom\u2019s Sugar Free Vodka",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "bf946f26-533d-4137-8fea-dcfd37bf01df",
+    "producer_name": "Mr. Tom\u2019s Vodka Collection",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "2483227e-3606-4905-a12f-2181eb8b95a2",
+    "producer_name": "Mr. Tom\u2019s Whiskey Collection",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "bf450766-1ec5-45bf-923d-79a929680c00",
+    "producer_name": "Mr. Tom\u2019s White Rum",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "b8095c77-e77c-474d-878d-54d03ba917a6",
+    "producer_name": "Mr.Tom'sGingerLimeFlavoredGin",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "c1b60bef-3b28-47c2-b4b0-ede338bf0d9e",
+    "producer_name": "Mr.Tom'sRaspberryMintFlavoredGin",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "b09ca330-e8c8-489c-a076-60d97b60616a",
+    "producer_name": "Mr.Tom'sSugar-FreeGin",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "bafad775-add4-4c6d-96f4-e1153552b215",
+    "producer_name": "NO RESULT",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Consortium Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "3ce54a2b-c4da-4bef-94b6-0b714d946d3e",
+    "producer_name": "Nevio",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "62f90b1b-2052-4eea-a4d0-61b1a7e0190c",
+    "producer_name": "Nino Ardevi",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "b018db5e-6782-4506-9ace-c8ede33b0831",
+    "producer_name": "Oltrepo Pavese",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "4355d75a-ee94-43e9-9f2a-47b3af90d6ad",
+    "producer_name": "Our Collections",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "73e3351c-f9be-4f9d-afdb-a40d362931af",
+    "producer_name": "Our Team",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "696094d0-7fe2-40bd-bbed-5b4e08329b17",
+    "producer_name": "PRESS KIT BEER AND WINE",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Vine N Ale Distributors",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "567daea4-4812-4e5f-af9c-e12cfbd500b9",
+    "producer_name": "Pakravan Papi",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "61bfe564-3e48-473b-ac8d-4b59efff78bc",
+    "producer_name": "Palate Vodka",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "08de3d73-b623-4f28-828e-fe97b93e067c",
+    "producer_name": "Partners",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "933d2cd9-b526-44b0-8a8a-199436386b5f",
+    "producer_name": "Paul Cheneau",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "776a00a2-af6c-4792-aad3-6f21621b1fae",
+    "producer_name": "Perlino",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "94b34f70-1bb7-49c7-80eb-e95fbf0c3f55",
+    "producer_name": "Pfaffl",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "c6ca6ef5-522a-4868-9f96-18ef5522a7e5",
+    "producer_name": "Pietranova",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "57cd2e8b-8dea-4899-82a3-0a148554cf8a",
+    "producer_name": "Planeta",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "0931c58a-5c74-4cee-9b08-b7b59362b97b",
+    "producer_name": "Poggio Le Volpi",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "40f13655-cb73-4803-b628-37958ccd959b",
+    "producer_name": "Poggio ai Mandorli",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "ea903241-2786-4b3c-b83a-f015bb1a90c8",
+    "producer_name": "Portillo Wines",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "b4bb0995-36c1-4b2b-9c95-e46a2d8c010b",
+    "producer_name": "Prima Materia",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "ae77a02f-6e7b-42cb-8939-bd5243da63b0",
+    "producer_name": "Principato",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "18063ffa-5b65-4dc5-94bb-cae5286c6fec",
+    "producer_name": "Private Label/Co-Packaging",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "46c6ba5e-a26e-4fad-9141-97fac4131772",
+    "producer_name": "Private Labels",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "ec84d693-142b-4e94-9d22-729c9a4c17fe",
+    "producer_name": "Producers",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Consortium Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "0088e273-7f36-4289-a40b-52e26aba73e2",
+    "producer_name": "Product / Service Categories",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Vine N Ale Distributors",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "e7d3904d-f210-41b6-9bb5-d71a8de0cd6b",
+    "producer_name": "Products",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "cd9c2593-5f40-436c-a05a-acfd7c616f82",
+    "producer_name": "Project M",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "35c1c4e3-0e0e-487e-af38-c08edea1d628",
+    "producer_name": "Project Name",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Vine N Ale Distributors",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "8f1d8564-490e-44d6-b918-4137bd9d7100",
+    "producer_name": "Pyros",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "248adfbc-d20d-4957-a0c1-c10bb8a514ce",
+    "producer_name": "Recanati",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "a13767c0-377a-4ca0-b6de-7ed7ee322ca4",
+    "producer_name": "Request A Tour",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "3a34e109-607f-4728-a2aa-059539cf5de8",
+    "producer_name": "Rhone Valley",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "8b0d0ffc-5c64-4f1d-8329-ddcfec1eb089",
+    "producer_name": "Rieussec",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "70886bc2-1dbd-4b81-8f52-b73cb1e9cc45",
+    "producer_name": "Rocca Delle Macie",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "09b614be-9278-4352-9185-8e0645e89da4",
+    "producer_name": "Roscato",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "adde22e0-f36c-47cf-b59d-cbad45da08cc",
+    "producer_name": "SORDO",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Dialect Imports",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "6b91a0a8-e05f-4ac4-80cf-998ed5ceb25e",
+    "producer_name": "Saget la Perriere",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "ae7f5478-5441-43ad-9dd2-2ffda2ed98e8",
+    "producer_name": "Santa Barbara",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "4ef514df-4a2f-4e1d-9448-64807cbc2c82",
+    "producer_name": "Saracina Vineyards",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "bb8faf3f-37ad-4f3d-8ae6-dd512c063032",
+    "producer_name": "Savoie",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "66c3c585-1d42-4021-abab-6ba311d7bb6d",
+    "producer_name": "SelectioNaturel",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "DF Rosati",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "bb317d03-983e-4b74-a5b7-fd45eca34dc7",
+    "producer_name": "Selection Massale",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "DF Rosati",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "347f64e2-29cf-4272-bbb2-8607cc675880",
+    "producer_name": "Sella Mosca",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "8195fe7d-c98c-4e4b-b11d-801dc897e8a2",
+    "producer_name": "Sicily \u2013 Calabria \u2013 Puglia",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "bcbecbfb-2a3b-49eb-896c-af9dca5261e6",
+    "producer_name": "Soalheiro",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "d61d0e55-3fcd-4a91-83ab-749a245868ac",
+    "producer_name": "Southwest",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "66220989-3a0c-41c0-82a9-6c6c6139fc55",
+    "producer_name": "St. Joris",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "79529496-7d87-4dee-8637-3ebf471226e3",
+    "producer_name": "Stingray Bay",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "c810d21c-f9cc-450f-a644-6a736813a990",
+    "producer_name": "Story",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Consortium Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "c8f2e3af-93ee-4b86-b663-895ef89ed0b6",
+    "producer_name": "Straccali",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "2d97a8b9-a5fd-4a57-baf5-901e3d860370",
+    "producer_name": "Super Glou",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "DF Rosati",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "d4c4777b-7f6b-4e5c-9cba-e56c9f422c49",
+    "producer_name": "Suzor",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "f597231e-5367-4fc3-843c-162e132d7fb4",
+    "producer_name": "Switzerland",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "d45d1f4a-e668-49df-b94a-76be85dce15f",
+    "producer_name": "TABARRINI",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Dialect Imports",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "c243565d-ddf4-4136-af6d-a77ac63ab172",
+    "producer_name": "TIBALDI",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Dialect Imports",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "581264c4-7e9b-4405-a324-f36def377b53",
+    "producer_name": "Tagaro",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "3e6c614a-589a-4caa-bff3-8a165d7bbaad",
+    "producer_name": "Taub Family Vineyards",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "1979467c-f721-4026-aef4-f5050b0ea817",
+    "producer_name": "Team",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "ff773698-193c-4f32-b1c2-595d0c55514b",
+    "producer_name": "Tenuta Lunelli",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "0e1b9375-9d9b-4381-94e2-a8011155ede6",
+    "producer_name": "Terres Blanches",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "DF Rosati",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "008e8737-f88c-44ce-8cff-4b07d24458da",
+    "producer_name": "Terrestrial Wine Co",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "DF Rosati",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "e774cd7f-6da7-415c-a154-33c6c6764891",
+    "producer_name": "Teruzzi",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "2ca34e3e-aae6-4ff0-94c6-53c1e8b3a79d",
+    "producer_name": "Thacher",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "29c875f4-6ee8-43b2-9cf4-af937d181ee1",
+    "producer_name": "The Levant",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "0af1f19a-34fd-4ac2-ac7f-6710f0ac8a3e",
+    "producer_name": "The Wager",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "12433dec-63d4-49cc-b97c-df81f8b6046f",
+    "producer_name": "Tinazzi Selezione Famiglia",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "fca64dee-9fbf-414a-9e8b-9cefc136be80",
+    "producer_name": "Tools",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Consortium Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "fc2c07ef-b862-4a5e-883d-bf89b4d46920",
+    "producer_name": "Trambusti",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "7b6a3dc2-45b9-46c0-8e1d-66854101e1a9",
+    "producer_name": "Travaglini",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "4854a349-f608-4dc2-a7af-97274bdb03ca",
+    "producer_name": "Trujillo",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "3790f98e-a313-46f5-b465-bd351720aedb",
+    "producer_name": "Tubeaux by Rocky Patel Display Includes 10 each",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "7a53c099-9879-4197-b3a8-038029c416a0",
+    "producer_name": "Tudernum",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "220a913b-ac90-4549-b1a6-9aabb690861a",
+    "producer_name": "Tuscan Ice",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "5e0d3c23-7f96-4aa4-ac83-81de948aee61",
+    "producer_name": "Umbria \u2013 Lazio",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "cd02c702-d728-49bd-a4d9-35c432273233",
+    "producer_name": "Urciuolo Vini",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "1441ebc2-0269-4802-89ff-da1fbd337a32",
+    "producer_name": "Useful links",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "b7d95a04-79ef-42c9-9683-a2c5e287120b",
+    "producer_name": "Valdemar Estates",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "2d0abb77-324e-45b5-96f6-ded056d1008b",
+    "producer_name": "Valdobbiadene",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "c491ccbb-b34c-49a0-ba65-d299bd2a2c79",
+    "producer_name": "Valle d\u2019Aosta",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "88e7681c-6f97-4287-a9fb-7bd58f4e8de9",
+    "producer_name": "Villa Loren",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "0ceab13f-dbc6-40e9-84ee-ec4f1f60f47b",
+    "producer_name": "Villa Pillo",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "a6269abb-4dea-4777-b773-d5890648db8a",
+    "producer_name": "Vina Los Vascos",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "b21386b0-6d1a-4ad2-bdd0-127bc6e684ba",
+    "producer_name": "Vine Cliff",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "4d21f3f4-90ef-44f9-a1f7-202b6985f265",
+    "producer_name": "Vinicola Serena",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Impero Wine Distributors South Florida",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "4478f4d9-c481-4757-b7e1-42855e66207c",
+    "producer_name": "WHO WE ARE",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Vine N Ale Distributors",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "7c073ddf-9667-4c28-b82e-ab85c9392f56",
+    "producer_name": "Willamette Valley",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Florida Wine Company",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "ddf7922f-235c-452e-88cb-5307d212dce5",
+    "producer_name": "Williams Humbert Sherries",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "15fcfcd5-63a4-4d09-a3fc-8c62bc12853e",
+    "producer_name": "Wine Producers",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Consortium Wine & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "ab7cc2bb-2573-4eef-a545-eb57fe369a92",
+    "producer_name": "Withers Winery",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Allocated Wine and Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "bcce1192-1291-46d0-94b9-db4ed2d2657a",
+    "producer_name": "Wix",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": "Premium World Wines",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "bc3c4833-ad61-4b3b-9fb2-6c21c86a4fa0",
+    "producer_name": "Yealands",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Palm Bay International",
+    "fl": {
+      "distributor": "Southern Glazer's Wine & Spirits",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  }
+]

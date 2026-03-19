@@ -10,11 +10,11 @@ Each importer represents a portfolio of 40–300 producers. Cracking one = batch
 
 | source_id | Name | URL | FL distributor | NY distributor | Status | Notes |
 |---|---|---|---|---|---|---|
-| `pasternak` | Pasternak Wine Imports | https://www.pasternakwine.com/wines | Southern Glazer's | Various | [ ] | Distributes all 50 states |
+| `pasternak` | Pasternak Wine Imports | https://www.pasternakwine.com/wines | Southern Glazer's | Various | [DONE] | Acquired by Esprit du Vin / Palm Bay International in Jan 2017. Domain parked. Portfolio now under palm_bay. |
 | `winebow` | Winebow Group | https://www.winebow.com/our-wines | Winebow FL | Winebow NY | [ ] | Also acts as its own distributor in FL, GA, NC, SC, DE, NJ, CT, MD, ID |
 | `skurnik` | Skurnik Wines & Spirits | https://www.skurnik.com/producers | Various | Empire Merchants (NY) | [ ] | 800+ producers, NY-heavy |
 | `frederick_wildman` | Frederick Wildman & Sons | https://www.frederickwildman.com/portfolio | Southern Glazer's | RNDC NY | [ ] | Strong French/Italian portfolio |
-| `palm_bay` | Palm Bay International | https://www.palmbayintl.com/wines | Southern Glazer's FL | Palm Bay NY division | [ ] | Italy, France, Argentina, NZ, Spain, Chile |
+| `palm_bay` | Palm Bay International | https://www.palmbay.com/wines/ | Southern Glazer's FL | Palm Bay NY division | [DONE] | Italy, France, Argentina, NZ, Spain, Chile. 51 producers scraped 2026-03-19. |
 | `kermit_lynch` | Kermit Lynch Wine Merchant | https://www.kermitlynch.com/our-wines | Various | Various | [ ] | France and Italy focus |
 | `folio` | Folio Fine Wine Partners | https://foliowine.com/our-wines | Southern Glazer's | Breakthru Beverage NY | [ ] | Family-owned producers |
 | `vineyard_brands` | Vineyard Brands | https://www.vineyardbrands.com/portfolio | Southern Glazer's | Winebow NY | [ ] | Large French/European portfolio |
@@ -37,6 +37,30 @@ Scrape their producer portfolios directly. These give you confirmed FL distribut
 | `breakthru_fl` | Breakthru Beverage FL | https://www.breakthrubev.com/brands | [ ] | Third largest national, 15 states |
 | `winebow_fl` | Winebow FL | https://www.winebow.com/states/florida | [ ] | Fine wine specialist, also importer |
 | `florida_fine_wine` | Florida Fine Wine & Spirits | https://floridafinewine.com | [ ] | FL boutique distributor |
+
+---
+
+## TIER 2B — Florida Boutique Distributors
+
+Smaller FL-licensed distributors, often specialising in fine/allocated wines not carried by the majors. Producers found here frequently lack an NY distributor — those records are flagged `needs_review: true` automatically. Scraped via `scrape_boutique_fl()`.
+
+| source_id | Name | URL | Status | Notes |
+|---|---|---|---|---|
+| `fl_wine_co` | Florida Wine Company | https://floridawinecompany.com/ | [ ] | |
+| `allocated_wine` | Allocated Wine and Spirits | https://allocatedws.com/ | [ ] | |
+| `consortium_wine` | Consortium Wine & Spirits | https://www.consortiumwines.com/ | [ ] | |
+| `maverick_bev` | Maverick Beverage Florida | https://www.maverickbev.com/ | [ ] | |
+| `cellar_wine` | Cellar Wine Distributors | (no website found) | [ ] | Licensed FL distributor, Medley FL |
+| `impero_wine` | Impero Wine Distributors South Florida | https://www.imperowinesouthflorida.com/ | [ ] | |
+| `premium_world` | Premium World Wines | https://www.premiumworldwines.com/ | [ ] | |
+| `vine_n_ale` | Vine N Ale Distributors | http://www.vinenale.com | [ ] | SSL cert expired — fetch with verify=False fallback |
+| `coastal_boutique` | Coastal Boutique Wine Distributors LLC | (no website found) | [ ] | Licensed FL distributor, Vero Beach FL |
+| `ck_french` | CK French Wine Imports LLC | (no website found) | [ ] | Licensed FL distributor, Apopka FL |
+| `centonze` | Centonze Company | (no website found) | [ ] | Licensed FL distributor, West Palm Beach FL |
+| `fl_happy_hours` | Florida Happy Hours Wine Distributors | https://floridahappyhourdistro.com/ | [ ] | |
+| `divino_imports` | Divino Imports & Distributors LLC | https://divinowinesmiami.com/ | [ ] | Miami-based |
+| `dialect_imports` | Dialect Imports | https://dialectimports.com/ | [ ] | FL office in Largo; national importer |
+| `df_rosati` | DF Rosati | https://www.dfrosati.com/ | [ ] | |
 
 ---
 
