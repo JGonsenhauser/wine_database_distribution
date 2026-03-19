@@ -190,6 +190,25 @@
     }
   },
   {
+    "producer_id": "41e9dac1-498f-4acc-8840-a086153a4c9a",
+    "producer_name": "Allan Scott",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "ee9653d4-7d6d-4121-b919-2ba94d0adc7d",
     "producer_name": "Alta Luna",
     "producer_country": null,
@@ -203,6 +222,25 @@
     },
     "ny": {
       "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "bc8e3448-7aa4-4bd6-9f62-bd4a287b2523",
+    "producer_name": "Altesino",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
       "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -225,6 +263,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "0675c2e4-643c-4cfa-9405-bf3e4522527e",
+    "producer_name": "Ancient Peaks",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -282,6 +339,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "c52f4ae9-0ff4-4d86-9206-d1463157a2c5",
+    "producer_name": "Anima Negra",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -361,6 +437,44 @@
     }
   },
   {
+    "producer_id": "b1a5d4ad-5117-4722-ad04-c52e69b6dff6",
+    "producer_name": "Arbikie Highland Estate",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "3329e14d-5490-4329-a341-4aa5e863ab72",
+    "producer_name": "Argiolas",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "a93015e9-d341-43f2-8e02-fda389747bc8",
     "producer_name": "Arizona",
     "producer_country": null,
@@ -377,6 +491,25 @@
       "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "ab7a5b1c-f4c6-4608-9287-bc50c0155b36",
+    "producer_name": "Ashton Hills",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -510,6 +643,44 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "eea53f51-8164-4076-b489-fbeccf82c84e",
+    "producer_name": "Barone Pizzini",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "152988a5-b478-405d-8e10-03ef9be94ff9",
+    "producer_name": "Beau Rivage",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -722,6 +893,63 @@
     }
   },
   {
+    "producer_id": "212a5a1f-d732-4e2a-8b03-f8fa68c25425",
+    "producer_name": "Bodega Garzon",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "0404d566-8d01-4704-afec-9ffd57b5a109",
+    "producer_name": "Bodega Y Vinedos Catena",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "834a87fc-5d5a-4def-b462-b6a7b4e5f3af",
+    "producer_name": "Bodegas Alto Moncayo",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "509c5751-5276-4d7b-bfb4-113344ec97cc",
     "producer_name": "Bodegas Callia",
     "producer_country": null,
@@ -754,6 +982,63 @@
     },
     "ny": {
       "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "7918ee27-00e8-451a-897b-17cd36815ca3",
+    "producer_name": "Bodegas Enrique Mendoza",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "05eaf770-0b85-4321-a6f9-49c7b1a80494",
+    "producer_name": "Bodegas Faustino",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "f67735a8-d880-4e7f-8d0f-ca1f40ffb8c9",
+    "producer_name": "Bodegas Portia",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
       "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -795,6 +1080,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "672f7b70-a743-4a91-9af0-2a6311f88d86",
+    "producer_name": "Bonpas",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -852,6 +1156,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "9c7b578d-f3a5-4767-b3af-fbfc7708a34d",
+    "producer_name": "Botromagno",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -1425,6 +1748,25 @@
     }
   },
   {
+    "producer_id": "e93f392b-2aec-4a14-baf7-0181afadd732",
+    "producer_name": "Casa Agricola",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "6379c84f-2049-466d-a996-7a8a2d5a9a2f",
     "producer_name": "Casalbordino",
     "producer_country": null,
@@ -1441,6 +1783,82 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "4056af8c-dfac-4dd2-9af9-f820554cfc35",
+    "producer_name": "Castellare",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "b038a9fb-9385-4836-b9af-f5fe64a83a81",
+    "producer_name": "Castello Collemassari",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "b0138314-9882-4502-83fe-b150a619c2e0",
+    "producer_name": "Castello Di Bossi",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "6bf2de73-ddce-4a7d-959c-2fab4cb1ae62",
+    "producer_name": "Castello Di Neive",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -1501,6 +1919,44 @@
     }
   },
   {
+    "producer_id": "461392eb-e87e-44c7-bed6-f869e19db649",
+    "producer_name": "Catena Bodega Y Vinedos",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "7a7c700a-364f-4619-84dc-a65c2ec74f4d",
+    "producer_name": "Catena Zapata",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "a2e88bdd-c578-4a65-99d5-1d4039ae2491",
     "producer_name": "Cavit",
     "producer_country": null,
@@ -1514,6 +1970,25 @@
     },
     "ny": {
       "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "79f5b76f-707c-4ad2-99df-989c9f7baa22",
+    "producer_name": "Cc Candidato",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
       "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -1615,6 +2090,63 @@
     }
   },
   {
+    "producer_id": "9dda73c2-6ce0-4dfa-9636-a0ad644f4c39",
+    "producer_name": "Chateau Batailley",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "7eea4e07-2379-4610-a7a8-4014888d4ada",
+    "producer_name": "Chateau Beau Site",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "bdfa39df-9095-49af-bcae-3a5bd72ac377",
+    "producer_name": "Chateau De Fontenille",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "5c413348-ede2-42b5-9335-f0912ffc2866",
     "producer_name": "Chateau De La Coste",
     "producer_country": null,
@@ -1647,6 +2179,63 @@
     },
     "ny": {
       "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "1426fcd1-05a8-4ac2-861a-7a54d23e0413",
+    "producer_name": "Chateau De Parenchere",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "a9e3e0dc-a2cd-4e9f-8c1c-8856a8cb3b5f",
+    "producer_name": "Chateau De Rouanne",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "f4c9a7e8-453c-4238-9204-f0e26a05ca05",
+    "producer_name": "Chateau De Saint Cosme",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
       "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -1710,6 +2299,44 @@
     }
   },
   {
+    "producer_id": "04e07485-6976-466c-bc5e-c95ea139826c",
+    "producer_name": "Chateau Laplagnotte Bellevue",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "256ba635-b427-4030-83bd-93c4d805eaea",
+    "producer_name": "Chateau Leden",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "c7bb5655-efab-401a-8764-4c7f301b3f62",
     "producer_name": "Chateau Levangile",
     "producer_country": null,
@@ -1764,6 +2391,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "8bcd7c9e-77ff-4202-a8d4-3dce80ea5cbf",
+    "producer_name": "Chateau Peyrat",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -1859,6 +2505,63 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "944a1bdd-0029-4e2c-ba31-2317b04d08c8",
+    "producer_name": "Clean Slate",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "640ce0d0-33be-4757-8d59-e1b46b22958d",
+    "producer_name": "Clonakilla",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "398c37d1-4e74-487b-82ef-2632d619141b",
+    "producer_name": "Clos Apalta",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -2185,6 +2888,25 @@
     }
   },
   {
+    "producer_id": "b78cd8e7-62d9-42ec-bb7c-1400921a5f79",
+    "producer_name": "Cooper Mountain Vineyards",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "b106d9d9-9df0-4f1f-b115-3585b575c901",
     "producer_name": "Cordant",
     "producer_country": null,
@@ -2220,6 +2942,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "3d20073d-3e76-4f1d-afdb-7585c1c28c0e",
+    "producer_name": "Corvidae Wine",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -2280,6 +3021,25 @@
     }
   },
   {
+    "producer_id": "adc682c4-6cbe-4e6a-b557-2f3d511752b8",
+    "producer_name": "Cousino Macul",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "b30505a4-8ddf-4035-a8b4-0c1efa5a9db2",
     "producer_name": "Credit Applications",
     "producer_country": null,
@@ -2296,6 +3056,25 @@
       "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "15cd8ba7-d547-4a97-8fe9-475a69ee288f",
+    "producer_name": "Croix Canon",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -2508,6 +3287,44 @@
     }
   },
   {
+    "producer_id": "a22fc9ed-9146-47fa-87d3-1cbe4a462b25",
+    "producer_name": "Dalrymple Vineyards",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "54053ff1-8534-4f90-94f3-80374651fea2",
+    "producer_name": "Damilano",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "cad8f2a9-5c26-49f7-89a9-5759cf4005cc",
     "producer_name": "Dearden",
     "producer_country": null,
@@ -2565,6 +3382,25 @@
     }
   },
   {
+    "producer_id": "ab7320e5-f0f3-481d-9c3f-bf4bb438d9d5",
+    "producer_name": "Di Majo Norante",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "21b6f7ed-6420-45a4-a584-786f6bcdb27b",
     "producer_name": "Dilmoor",
     "producer_country": null,
@@ -2603,6 +3439,25 @@
     }
   },
   {
+    "producer_id": "026f4bbc-cef9-4f46-a0dd-e315f107b908",
+    "producer_name": "Domaine Alain Chavy",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "accbb272-840c-44e1-ba2b-b051ecf56eac",
     "producer_name": "Domaine Bertagna",
     "producer_country": null,
@@ -2616,6 +3471,25 @@
     },
     "ny": {
       "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "bf28c986-12f0-427f-b3f7-3828bb3d0161",
+    "producer_name": "Domaine Blain Gagnard",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
       "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -2641,6 +3515,25 @@
     }
   },
   {
+    "producer_id": "46af30f5-bb1a-44e7-8fd7-e75d14ec5716",
+    "producer_name": "Domaine Elena De Mendoza",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "8fef0fa6-0d63-4b75-922a-0f78e90b75d9",
     "producer_name": "Domaine Fernand et Laurent Pillot",
     "producer_country": null,
@@ -2654,6 +3547,63 @@
     },
     "ny": {
       "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "f566e34d-c673-4726-87a5-95c25d8b450e",
+    "producer_name": "Domaine Fouassier",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "e21392f9-2c1a-4205-bbb4-a9fd70d24e71",
+    "producer_name": "Domaine Gagnard Delagrange",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "431b0aab-c08c-400e-9973-0f756c9bd992",
+    "producer_name": "Domaine Jean Grivot",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
       "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -2692,6 +3642,158 @@
     },
     "ny": {
       "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "1aaaf7c1-1e63-4059-928b-01396ecbd27c",
+    "producer_name": "Domaine Louis Moreau",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "0a2c19b2-8317-4e92-b7fa-34a953c6275d",
+    "producer_name": "Domaine Maire Fils",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "22721e0a-c0ef-45f3-a9fd-bca7e910a963",
+    "producer_name": "Domaine Michel Magnien Et Fils",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "ce0dd913-be45-430b-abd9-62d0c32b0702",
+    "producer_name": "Domaine Nico",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "20d8303e-8163-44f7-9c8d-2736b621cb87",
+    "producer_name": "Domaine Papagiannakos",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "9787d07a-3871-4300-b4ae-221311a1df15",
+    "producer_name": "Domaine Pierre Gelin",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "f60d32e8-52d2-481f-aec3-66084c0d43db",
+    "producer_name": "Domaine Tollot Beaut",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "7351986b-218e-4e52-a24b-59efac518fd4",
+    "producer_name": "Domaine Xavier Monnot",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
       "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -2774,6 +3876,44 @@
     }
   },
   {
+    "producer_id": "4528419b-74a8-4008-ac7a-f421658d2635",
+    "producer_name": "Duorum",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "61c9d379-d1d6-4583-bba9-bd03ca2f840e",
+    "producer_name": "El Enemigo",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "ab1bf060-2abc-4ebf-9d95-f830e8b0846a",
     "producer_name": "El Nacimiento Tequila Blanco",
     "producer_country": null,
@@ -2831,6 +3971,44 @@
     }
   },
   {
+    "producer_id": "5e923ca0-44e0-4ab5-8179-869555742f60",
+    "producer_name": "Emilio Hidalgo",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "863970ea-c81b-4b79-b464-6767dd11e3e3",
+    "producer_name": "Emotions De La Tour Blanche",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "b4e603cf-3ddb-40e4-8e7e-8d79228219fd",
     "producer_name": "Employment Opportunities",
     "producer_country": null,
@@ -2845,6 +4023,25 @@
     "ny": {
       "distributor": "Skurnik Wines & Spirits",
       "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "053af27d-e061-4684-bb9d-e2bd89e37e8e",
+    "producer_name": "Esk Valley",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
     }
@@ -2945,6 +4142,25 @@
     }
   },
   {
+    "producer_id": "4339d35a-e190-4905-ad40-1317693f5dd4",
+    "producer_name": "Famiglie",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "a251126e-25a5-47b3-a439-e1466e00762c",
     "producer_name": "Farming Practice:",
     "producer_country": null,
@@ -2959,6 +4175,25 @@
     "ny": {
       "distributor": "Skurnik Wines & Spirits",
       "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "2a6a0ccd-8a08-4d07-8d7e-15bd93fe0089",
+    "producer_name": "Fat Bastard",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
     }
@@ -2996,6 +4231,44 @@
     },
     "ny": {
       "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "2960be24-ecca-450f-bc2d-a55b9d05cd34",
+    "producer_name": "Feudi Del Pisciotto",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "5afcfadd-4c52-472e-ae3d-5afc9df036fc",
+    "producer_name": "Figuiere",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
       "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -3040,6 +4313,25 @@
     }
   },
   {
+    "producer_id": "0b6a9755-ce1a-465e-bc5c-80ed52fc68bf",
+    "producer_name": "Finca Valpiedra",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "ffb57ef6-063c-4b47-969a-d916516078d2",
     "producer_name": "Flea",
     "producer_country": null,
@@ -3078,6 +4370,25 @@
     }
   },
   {
+    "producer_id": "589b7a5c-bbb7-4f08-98bb-e3bde375aaba",
+    "producer_name": "Flora Lisa",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "fef7e9d0-d7d4-4e2c-a90f-5035ba5a2609",
     "producer_name": "Fontanafredda",
     "producer_country": null,
@@ -3091,6 +4402,25 @@
     },
     "ny": {
       "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "7e34d4ed-8b93-42bc-bab4-81fa913a23f4",
+    "producer_name": "Four Pillars",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
       "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -3113,6 +4443,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "40044e54-d05d-413a-8c6a-a691348d3799",
+    "producer_name": "Francois Montand",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -3189,6 +4538,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "f324c740-44f8-4a28-a229-7591fe71bd7d",
+    "producer_name": "Gaia",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -3287,6 +4655,25 @@
     }
   },
   {
+    "producer_id": "88362443-4729-4a61-b0ca-965a37a1c40a",
+    "producer_name": "Giuseppe Cortese",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "266b5c05-7655-4de3-9512-1a9f3f33ae88",
     "producer_name": "Gran Sasso",
     "producer_country": null,
@@ -3303,6 +4690,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "820bbac7-b486-44d8-8d5b-8df31ce2c234",
+    "producer_name": "Grattamacco",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -3344,6 +4750,44 @@
     }
   },
   {
+    "producer_id": "a6281b2d-51bf-494d-a978-59d15676dbdc",
+    "producer_name": "Henri Champliau",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "2dbc10aa-070d-4575-b774-a08189c753b8",
+    "producer_name": "Henschke",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "f3a2962c-20d8-4c2e-a95d-4b6e0a3b108f",
     "producer_name": "High Heaven Vintners",
     "producer_country": null,
@@ -3357,6 +4801,25 @@
     },
     "ny": {
       "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "b0e37234-bdec-407c-89ea-6965ff706726",
+    "producer_name": "High Note",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
       "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -3379,6 +4842,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "cf52470c-671c-458f-b9fb-eeacbea5ff71",
+    "producer_name": "Howard Park",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -3553,6 +5035,44 @@
     }
   },
   {
+    "producer_id": "5ef4c408-75f9-4c69-8a8f-7df7c09a1251",
+    "producer_name": "J Moreau Fils",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "ffe8dc90-2239-4479-854b-d438e03455fa",
+    "producer_name": "J Portugal Ramos",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "04466c75-0746-4e9a-af0e-ae91ce9dc1cf",
     "producer_name": "Jannamico",
     "producer_country": null,
@@ -3569,6 +5089,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "71968afe-67fb-47cc-9af8-bb569f50972d",
+    "producer_name": "Jansz Tasmania",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -3724,6 +5263,25 @@
     }
   },
   {
+    "producer_id": "c6dbba41-ca92-48da-801d-3ec712b745c4",
+    "producer_name": "La Doria",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "37bf6110-29f9-42b5-9064-97a6cda7386f",
     "producer_name": "La Rioja",
     "producer_country": null,
@@ -3762,6 +5320,44 @@
     }
   },
   {
+    "producer_id": "b8e8c742-e293-4f05-a36b-782532474953",
+    "producer_name": "La Toledana",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "b7de598d-ba20-45d4-b136-3e41e7e14c01",
+    "producer_name": "Laboure Roi",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "6841b6a6-b36f-4b31-94ee-ce7ae4edbc95",
     "producer_name": "Lakewood Vineyards",
     "producer_country": null,
@@ -3778,6 +5374,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "0cbadfd8-4004-44d8-8bcf-d3f1d9773fe0",
+    "producer_name": "Lapostolle",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -3819,6 +5434,63 @@
     }
   },
   {
+    "producer_id": "16dc80e6-57fd-4a0a-b0c8-e622f365a613",
+    "producer_name": "Librandi",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "689f0f29-52a2-49ec-bb28-b9e2cf8b1816",
+    "producer_name": "Licia",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "8fe4ad14-4ea1-42e3-87a8-8379de5fe482",
+    "producer_name": "Lini 910",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "7d1a36b3-75ab-4dec-81b7-6b1a32917a8b",
     "producer_name": "Liquid Insights",
     "producer_country": null,
@@ -3835,6 +5507,44 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "2604cfa3-ad3d-4037-bc94-a1b73c5c6682",
+    "producer_name": "Llenca Plana",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "4833e9de-a067-4605-8f8c-70f50b36de64",
+    "producer_name": "Lo Zoccolaio",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -3892,6 +5602,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "403dd608-2a74-4c0c-834d-599c3555eaf0",
+    "producer_name": "Los Dos",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -3971,6 +5700,25 @@
     }
   },
   {
+    "producer_id": "c3f47519-8692-4e8c-b280-ff81d6e5bb52",
+    "producer_name": "Lyma",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "037778b4-76bb-4db3-8fa8-6f50ae8be824",
     "producer_name": "MADONNA NERA",
     "producer_country": null,
@@ -4004,6 +5752,44 @@
     "ny": {
       "distributor": "Skurnik Wines & Spirits",
       "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "8aa502ae-54a2-482a-b55b-485a1ecdf015",
+    "producer_name": "Madfish",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "b0f3b0e9-cde8-4a04-ac94-5a5f96f58c1b",
+    "producer_name": "Maison Chanzy",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
     }
@@ -4101,6 +5887,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "29ab1c73-8f0e-40ee-9ccf-e365e8ed745b",
+    "producer_name": "Marsuret",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -4237,6 +6042,25 @@
     }
   },
   {
+    "producer_id": "eb7fb4ad-70f3-4288-9a4d-8543f0d2bbd6",
+    "producer_name": "Mirabeau",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "61fd448b-7461-403d-936a-e0a95c4b9c6d",
     "producer_name": "Mirror Wine",
     "producer_country": null,
@@ -4275,6 +6099,44 @@
     }
   },
   {
+    "producer_id": "b2513078-4fb4-44e5-b76f-c79f321ebda8",
+    "producer_name": "Mob",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "ce306a2c-9469-4991-be8b-252831860ad6",
+    "producer_name": "Mommessin",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "9a609300-0a4a-4935-b693-dacf540e4c44",
     "producer_name": "Mon Frere",
     "producer_country": null,
@@ -4310,6 +6172,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "7a7c7313-c622-4ec2-b92a-1f481701bb8f",
+    "producer_name": "Morgante",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -4845,6 +6726,25 @@
     }
   },
   {
+    "producer_id": "0be6a0f3-67e3-4da8-8203-e7d171b79ea7",
+    "producer_name": "Nardini",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "d95eea1e-8da0-44f4-8e43-52f3981bfc2e",
     "producer_name": "National Portfolio",
     "producer_country": null,
@@ -4859,6 +6759,25 @@
     "ny": {
       "distributor": "Skurnik Wines & Spirits",
       "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "f37f2074-139f-493b-b995-063e23ae9092",
+    "producer_name": "Nautilus Estate",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
     }
@@ -5016,6 +6935,25 @@
     }
   },
   {
+    "producer_id": "b15446e7-86ff-4052-9a6a-e8bb86347756",
+    "producer_name": "Nicosia",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "62f90b1b-2052-4eea-a4d0-61b1a7e0190c",
     "producer_name": "Nino Ardevi",
     "producer_country": null,
@@ -5032,6 +6970,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "179bd685-f00d-47a1-ad62-d3ce1e33edd1",
+    "producer_name": "Noblesse De Lagrange",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -5130,6 +7087,25 @@
     }
   },
   {
+    "producer_id": "a1055eef-66b8-4cd3-88dd-e73c6cdd9095",
+    "producer_name": "One Stone Cellars",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "280a7159-468e-4005-b8e8-9dbee77eb2e0",
     "producer_name": "Order Online",
     "producer_country": null,
@@ -5225,6 +7201,25 @@
     }
   },
   {
+    "producer_id": "9ea8bb3e-f5e5-446e-9578-671570b76788",
+    "producer_name": "Oxford Landing",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "696094d0-7fe2-40bd-bbed-5b4e08329b17",
     "producer_name": "PRESS KIT BEER AND WINE",
     "producer_country": null,
@@ -5282,6 +7277,25 @@
     }
   },
   {
+    "producer_id": "3d321e23-d4f7-41a9-a76b-b027bb68a450",
+    "producer_name": "Palladio",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "08de3d73-b623-4f28-828e-fe97b93e067c",
     "producer_name": "Partners",
     "producer_country": null,
@@ -5314,6 +7328,25 @@
     },
     "ny": {
       "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "95d0118e-1d81-4ad5-b144-b9933d478dab",
+    "producer_name": "Paxton",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
       "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -5358,6 +7391,25 @@
     }
   },
   {
+    "producer_id": "85da93fb-282c-4b6d-b5e7-e304e7f1c529",
+    "producer_name": "Pecchenino",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "5d4ebee9-575d-4210-b63c-438f8c22c206",
     "producer_name": "Pennsylvania",
     "producer_country": null,
@@ -5393,6 +7445,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "2e94ada5-bb1d-42c3-b6cc-5172a1c6d90c",
+    "producer_name": "Pewsey Vale Vineyard",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -5434,6 +7505,44 @@
     }
   },
   {
+    "producer_id": "faa728c5-9b7c-4891-b541-ed8bd83353cf",
+    "producer_name": "Pievalta",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "036a04b2-9765-4adb-a00b-b13dfe24c540",
+    "producer_name": "Pikes",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "57cd2e8b-8dea-4899-82a3-0a148554cf8a",
     "producer_name": "Planeta",
     "producer_country": null,
@@ -5447,6 +7556,63 @@
     },
     "ny": {
       "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "7ac64d28-2ad8-4c95-89c6-d5a7e461a2fc",
+    "producer_name": "Podere Forte",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "91c367cc-654c-4c31-83d9-28ac611a7171",
+    "producer_name": "Podere Prospero",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "84147590-bb44-4855-87e3-12e61a14ec6c",
+    "producer_name": "Poggio Di Sotto",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
       "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -5472,6 +7638,25 @@
     }
   },
   {
+    "producer_id": "1af8547a-d63d-40b5-b8c3-fc8087cd0d0e",
+    "producer_name": "Poggio Scalette",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "40f13655-cb73-4803-b628-37958ccd959b",
     "producer_name": "Poggio ai Mandorli",
     "producer_country": null,
@@ -5491,6 +7676,25 @@
     }
   },
   {
+    "producer_id": "efb2b0ca-7f92-41f1-bedf-a3228f3224ee",
+    "producer_name": "Poli Distillery",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "ebae8401-ee85-49c9-b178-64c6ca7ad951",
     "producer_name": "Policies & Announcements",
     "producer_country": null,
@@ -5505,6 +7709,25 @@
     "ny": {
       "distributor": "Empire Merchants",
       "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "c7355b2e-5ef7-400b-8f95-c179de24bfbe",
+    "producer_name": "Ponga",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
     }
@@ -5580,6 +7803,25 @@
     },
     "ny": {
       "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "d0a479ac-82cd-470b-9cff-109c84cfff77",
+    "producer_name": "Prager",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
       "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -5852,6 +8094,44 @@
     }
   },
   {
+    "producer_id": "fb4ebfb5-e2ec-49ff-ae8e-869c7798e2fa",
+    "producer_name": "Quinta De Chocapalha",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "bdd7912f-5963-4d2a-835c-4c44d7af4aca",
+    "producer_name": "Quinta De Foz De Arouce",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "248adfbc-d20d-4957-a0c1-c10bb8a514ce",
     "producer_name": "Recanati",
     "producer_country": null,
@@ -5985,6 +8265,25 @@
     }
   },
   {
+    "producer_id": "f6750d37-a4f1-4862-82b3-6ba46aa2f022",
+    "producer_name": "Ringbolt",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "70886bc2-1dbd-4b81-8f52-b73cb1e9cc45",
     "producer_name": "Rocca Delle Macie",
     "producer_country": null,
@@ -6004,6 +8303,44 @@
     }
   },
   {
+    "producer_id": "f5add974-c9b9-49e7-8d83-842f98920a3a",
+    "producer_name": "Rocca Di Frassinello",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "5b89d0c3-8be8-4fd9-8a37-e61464f2e50e",
+    "producer_name": "Root1",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "09b614be-9278-4352-9185-8e0645e89da4",
     "producer_name": "Roscato",
     "producer_country": null,
@@ -6017,6 +8354,25 @@
     },
     "ny": {
       "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "51180d3a-4b06-4b47-992f-0ae2853545d2",
+    "producer_name": "Rudi Pichler",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
       "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -6137,6 +8493,44 @@
     }
   },
   {
+    "producer_id": "09ffda0f-9b1a-40fd-b6b0-c036c07ce14a",
+    "producer_name": "San Giorgio",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "e47101b0-1e43-448f-ab6b-4f97827ffdb4",
+    "producer_name": "Sansonina",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "ae7f5478-5441-43ad-9dd2-2ffda2ed98e8",
     "producer_name": "Santa Barbara",
     "producer_country": null,
@@ -6191,6 +8585,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "ef4918f6-9df1-4dd9-a00f-f70bb9b94c6f",
+    "producer_name": "Segla",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -6270,6 +8683,25 @@
     }
   },
   {
+    "producer_id": "94e1a7a2-1c12-4b8e-8781-e30f34b89365",
+    "producer_name": "Shaw Smith",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "5ffc5c6c-c96e-4ebe-a400-4b35c958ccc2",
     "producer_name": "Shop Proof\u00ae",
     "producer_country": null,
@@ -6305,6 +8737,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "735a4d72-bfb7-4677-a511-7de8abe23403",
+    "producer_name": "Simonet",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -6403,6 +8854,25 @@
     }
   },
   {
+    "producer_id": "dcd47bb4-f205-45a9-afa2-1ee7d6176cfa",
+    "producer_name": "St Kilda",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "66220989-3a0c-41c0-82a9-6c6c6139fc55",
     "producer_name": "St. Joris",
     "producer_country": null,
@@ -6419,6 +8889,44 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "31f00295-b90b-4e8a-b6d9-38f1931666ba",
+    "producer_name": "Stadt Krems",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "a52461b1-3383-4b05-8833-ce09c1d5760c",
+    "producer_name": "Stella",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -6473,6 +8981,25 @@
     },
     "ny": {
       "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "84431012-d1dc-4165-839a-7d7675d4f2f3",
+    "producer_name": "Suavia",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
       "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
@@ -6612,6 +9139,25 @@
     }
   },
   {
+    "producer_id": "df538f05-9fa9-4837-b344-6b6d0576a5cd",
+    "producer_name": "Szigeti",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "d45d1f4a-e668-49df-b94a-76be85dce15f",
     "producer_name": "TABARRINI",
     "producer_country": null,
@@ -6740,6 +9286,25 @@
     "ny": {
       "distributor": "Skurnik Wines & Spirits",
       "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "a7b21dcf-6aef-4c4b-956c-969476ebce29",
+    "producer_name": "Terranoble",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
     }
@@ -6878,6 +9443,63 @@
     }
   },
   {
+    "producer_id": "5cdb16f5-c2e6-45b5-93c6-e2494d4568c6",
+    "producer_name": "Tiefenbrunner",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "9a8f2de8-eaff-4487-9c28-8022d7af92ea",
+    "producer_name": "Tilia",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "eeeb1d52-4df5-470f-8c76-e2b389325d15",
+    "producer_name": "Timo Mayer",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "12433dec-63d4-49cc-b97c-df81f8b6046f",
     "producer_name": "Tinazzi Selezione Famiglia",
     "producer_country": null,
@@ -6894,6 +9516,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "3759bfae-ec4d-4acd-aa6d-331ed64b3c14",
+    "producer_name": "Tolpuddle Vineyard",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -6951,6 +9592,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "8f9e6e62-ed8d-43a3-a3e4-2f73761fc739",
+    "producer_name": "Tramin",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -7087,6 +9747,44 @@
     }
   },
   {
+    "producer_id": "31ada6a6-b189-4be1-8a2f-ecddbd7d8fec",
+    "producer_name": "Twin Islands",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "7d09245f-936c-470d-8abd-11c538e41841",
+    "producer_name": "Two Paddocks",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "5e0d3c23-7f96-4aa4-ac83-81de948aee61",
     "producer_name": "Umbria \u2013 Lazio",
     "producer_country": null,
@@ -7201,6 +9899,25 @@
     }
   },
   {
+    "producer_id": "88dc8e17-7d73-4d31-9d94-2317a4997346",
+    "producer_name": "Valle Reale",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "c491ccbb-b34c-49a0-ba65-d299bd2a2c79",
     "producer_name": "Valle d\u2019Aosta",
     "producer_country": null,
@@ -7217,6 +9934,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "5f5a7360-6bce-4de1-a043-0a902c8df29c",
+    "producer_name": "Vasse Felix",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -7277,6 +10013,25 @@
     }
   },
   {
+    "producer_id": "dd4bf7cd-655a-4752-a619-372fc0a47fa7",
+    "producer_name": "Villa Maria",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "0ceab13f-dbc6-40e9-84ee-ec4f1f60f47b",
     "producer_name": "Villa Pillo",
     "producer_country": null,
@@ -7293,6 +10048,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "b6738adc-e94d-4f82-8203-8c61d8c4af53",
+    "producer_name": "Vina Bujanda",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -7391,6 +10165,25 @@
     }
   },
   {
+    "producer_id": "0a71a0b3-5d22-440a-aec7-0e23903530c3",
+    "producer_name": "Vulcanica",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "4478f4d9-c481-4757-b7e1-42855e66207c",
     "producer_name": "WHO WE ARE",
     "producer_country": null,
@@ -7407,6 +10200,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "855fe440-e3c8-43a4-913b-9f81476bb973",
+    "producer_name": "Wanderlust Spirits",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -7462,6 +10274,25 @@
     "ny": {
       "distributor": "USA Wine Imports",
       "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "110c18a5-3aa7-44b5-8eab-7d2e2b430772",
+    "producer_name": "Wildly",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
     }
@@ -7524,6 +10355,25 @@
     }
   },
   {
+    "producer_id": "6d008295-d318-4d17-948d-34fc6017d546",
+    "producer_name": "Wine Soul",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "a90629e7-2d9e-4106-b9e8-3bf36c323c34",
     "producer_name": "Wisconsin",
     "producer_country": null,
@@ -7581,6 +10431,44 @@
     }
   },
   {
+    "producer_id": "d3153b8a-7017-4eee-be9d-15721ddcb138",
+    "producer_name": "Y Series",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "ed1fff63-3f8d-4c13-ba54-6d43c284cb79",
+    "producer_name": "Yalumba",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "bc3c4833-ad61-4b3b-9fb2-6c21c86a4fa0",
     "producer_name": "Yealands",
     "producer_country": null,
@@ -7594,6 +10482,44 @@
     },
     "ny": {
       "distributor": "Palm Bay International",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "5569a2b7-1bb1-4694-bdd9-e934dcf81935",
+    "producer_name": "Zardetto",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "b5e6252e-d258-44bb-a562-b2cb04fe8c97",
+    "producer_name": "Zenato",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": "Winebow",
+    "fl": {
+      "distributor": "Winebow",
+      "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    },
+    "ny": {
+      "distributor": "Winebow",
       "confidence": "high",
       "last_verified": "2026-03-19",
       "needs_review": false
