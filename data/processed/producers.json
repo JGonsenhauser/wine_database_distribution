@@ -69,8 +69,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -183,8 +183,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -323,6 +323,25 @@
     }
   },
   {
+    "producer_id": "8b4cca56-006c-4e5e-9d07-2a046da179d6",
+    "producer_name": "Appellation:",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "ce0dc2de-bbea-421b-8b90-30da103d880d",
     "producer_name": "Aquilini Family Vinyards",
     "producer_country": null,
@@ -354,8 +373,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -373,8 +392,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -532,6 +551,25 @@
     }
   },
   {
+    "producer_id": "d9957365-b2b1-47c2-b803-49420f3060e3",
+    "producer_name": "Become A Customer",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "2b49ff7d-ac98-46cf-9dcf-c9d11d0eec5f",
     "producer_name": "Benefits",
     "producer_country": null,
@@ -624,6 +662,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "7a256399-d8ef-4b44-b16b-1032a163c5b3",
+    "producer_name": "Bitters",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -848,8 +905,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -924,8 +981,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -1019,8 +1076,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -1038,8 +1095,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -1209,8 +1266,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -1285,8 +1342,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Empire Merchants",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -1323,8 +1380,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -1729,6 +1786,44 @@
     }
   },
   {
+    "producer_id": "b6ba181b-5178-44a6-acd5-6214a6b44501",
+    "producer_name": "Cider",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "d81cacef-fdec-4ee7-be3f-63dbf3c8edbc",
+    "producer_name": "Cider Variety:",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "b4b92a3b-fa8d-42f3-a278-f66aa3e97c0f",
     "producer_name": "Cipriani Drinks",
     "producer_country": null,
@@ -1781,6 +1876,25 @@
     "ny": {
       "distributor": "Palm Bay International",
       "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "1f696107-27bf-490c-b031-64e87f526eb7",
+    "producer_name": "Cocktail Recipes",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": false
     }
@@ -1843,6 +1957,25 @@
     }
   },
   {
+    "producer_id": "054f5336-6077-4453-92f5-3c335e16e8ac",
+    "producer_name": "Color:",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "df848bae-c83a-4afa-82b4-32256ebddaf7",
     "producer_name": "Colorado",
     "producer_country": null,
@@ -1855,10 +1988,29 @@
       "needs_review": false
     },
     "ny": {
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "cf5eab91-53cf-4618-b09c-804301679b41",
+    "producer_name": "Community",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
       "distributor": null,
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    },
+    "ny": {
+      "distributor": "Empire Merchants",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -1900,6 +2052,25 @@
     }
   },
   {
+    "producer_id": "593c81ee-e7a0-422e-8002-174c51031a9e",
+    "producer_name": "Connecticut",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "29dffb61-c8b7-4baf-a6c3-de8ead4c052c",
     "producer_name": "Contact Address",
     "producer_country": null,
@@ -1931,10 +2102,29 @@
       "needs_review": false
     },
     "ny": {
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "fb8a2c4a-3087-4898-88e7-edf17bd09bfd",
+    "producer_name": "Contact UsLet\u2019s Socialize!DepartmentsNewsletter",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
       "distributor": null,
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    },
+    "ny": {
+      "distributor": "Empire Merchants",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -1950,8 +2140,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -2071,6 +2261,25 @@
     }
   },
   {
+    "producer_id": "44239f6e-ea05-44d9-9ea2-7356157b3b6b",
+    "producer_name": "Country:",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "b30505a4-8ddf-4035-a8b4-0c1efa5a9db2",
     "producer_name": "Credit Applications",
     "producer_country": null,
@@ -2083,8 +2292,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -2102,8 +2311,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -2166,6 +2375,25 @@
     }
   },
   {
+    "producer_id": "2822ec89-db12-4f6f-b599-d90935c12859",
+    "producer_name": "Customer Login",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Empire Merchants",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "79bbc2d1-b3b5-43d5-a691-034e78057b50",
     "producer_name": "Customer Service",
     "producer_country": null,
@@ -2178,8 +2406,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Empire Merchants",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -2220,6 +2448,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "79ebb9d5-1be5-4064-81e4-d15f5e14a681",
+    "producer_name": "DEI Mission Statement",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -2292,10 +2539,29 @@
       "needs_review": false
     },
     "ny": {
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "9db0110c-54b0-41ec-9c52-d7f95e968cdf",
+    "producer_name": "Departments",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
       "distributor": null,
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    },
+    "ny": {
+      "distributor": "Empire Merchants",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -2565,6 +2831,25 @@
     }
   },
   {
+    "producer_id": "b4e603cf-3ddb-40e4-8e7e-8d79228219fd",
+    "producer_name": "Employment Opportunities",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "35f9514e-eae4-4114-aa10-baeefbadc3c5",
     "producer_name": "Executive Leadership",
     "producer_country": null,
@@ -2577,10 +2862,29 @@
       "needs_review": false
     },
     "ny": {
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "eb7eb2bf-ab2e-4099-8880-af26117441c9",
+    "producer_name": "Existing Customers",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
       "distributor": null,
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    },
+    "ny": {
+      "distributor": "Empire Merchants",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -2636,6 +2940,25 @@
     "ny": {
       "distributor": "Palm Bay International",
       "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "a251126e-25a5-47b3-a439-e1466e00762c",
+    "producer_name": "Farming Practice:",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": false
     }
@@ -3090,10 +3413,29 @@
       "needs_review": false
     },
     "ny": {
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "97573345-05ee-4901-a5d0-c4b77bed994d",
+    "producer_name": "Import Partners",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
       "distributor": null,
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -3116,6 +3458,25 @@
     }
   },
   {
+    "producer_id": "b9851769-b42e-4f09-a620-8b56143b5e84",
+    "producer_name": "Indiana",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "7a5f5cde-0a90-4d5e-8a37-95b3dc55b818",
     "producer_name": "Insights hub",
     "producer_country": null,
@@ -3132,6 +3493,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "8e20a8d3-d2c4-4ca3-b39c-3ff76713b6f1",
+    "producer_name": "Interviews",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -3306,6 +3686,25 @@
     }
   },
   {
+    "producer_id": "0b03a74a-042d-46b7-b7f7-72499422faef",
+    "producer_name": "Kentucky",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "2c0ed465-b11b-42b6-93f7-d8e26d81120d",
     "producer_name": "Killka",
     "producer_country": null,
@@ -3401,6 +3800,25 @@
     }
   },
   {
+    "producer_id": "9d99d4d7-9788-4856-a3a6-1aff4f0312e0",
+    "producer_name": "Let\u2019s Socialize!",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Empire Merchants",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "7d1a36b3-75ab-4dec-81b7-6b1a32917a8b",
     "producer_name": "Liquid Insights",
     "producer_country": null,
@@ -3436,6 +3854,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "0ee709f4-81f7-4b8f-a265-710ba0377e5a",
+    "producer_name": "Login",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "USA Wine Imports",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -3550,6 +3987,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "5f798435-e0ea-4a1e-ad82-909326a75c4b",
+    "producer_name": "MORE INFORMATION",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -3679,8 +4135,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -3736,8 +4192,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -3774,8 +4230,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -3812,8 +4268,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -4370,6 +4826,44 @@
     }
   },
   {
+    "producer_id": "9ef54bd8-dfdb-48be-a238-3cb5e0493a06",
+    "producer_name": "NOTICE",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "USA Wine Imports",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "d95eea1e-8da0-44f4-8e43-52f3981bfc2e",
+    "producer_name": "National Portfolio",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "d7ec18e2-4b83-478f-8b43-53ad62e8ef79",
     "producer_name": "Nevada",
     "producer_country": null,
@@ -4382,8 +4876,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -4408,6 +4902,25 @@
     }
   },
   {
+    "producer_id": "c6086499-4000-4e28-9b4e-5efeb6678eb3",
+    "producer_name": "New Customer",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Empire Merchants",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "654ceac9-3fdf-40ca-b001-e5a0ee4150a6",
     "producer_name": "New Customers",
     "producer_country": null,
@@ -4420,10 +4933,29 @@
       "needs_review": false
     },
     "ny": {
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "1334e722-8736-475e-b56d-61294e2df718",
+    "producer_name": "New Jersey",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
       "distributor": null,
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -4503,6 +5035,82 @@
     }
   },
   {
+    "producer_id": "7b189f13-471a-4c42-bb25-309309cc9605",
+    "producer_name": "Non Alcoholic Spirits",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "c217be59-3305-462b-ae59-f0e7fbb5dc06",
+    "producer_name": "Non Alcoholic Wine",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "39716121-fd02-4574-96bb-4c61089175aa",
+    "producer_name": "Ohio",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "593b6758-8498-42ca-a7c0-d83671d6153b",
+    "producer_name": "Oil & Vinegar",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "b018db5e-6782-4506-9ace-c8ede33b0831",
     "producer_name": "Oltrepo Pavese",
     "producer_country": null,
@@ -4522,6 +5130,44 @@
     }
   },
   {
+    "producer_id": "280a7159-468e-4005-b8e8-9dbee77eb2e0",
+    "producer_name": "Order Online",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Empire Merchants",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "856c90cb-01d7-4a7a-b33b-5026184e7e2d",
+    "producer_name": "Our Brands",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Empire Merchants",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "4355d75a-ee94-43e9-9f2a-47b3af90d6ad",
     "producer_name": "Our Collections",
     "producer_country": null,
@@ -4538,6 +5184,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "45ada773-1f03-448f-a433-7039fcaa1b57",
+    "producer_name": "Our Suppliers",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Empire Merchants",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -4655,6 +5320,25 @@
     }
   },
   {
+    "producer_id": "9f05aa8e-3af0-4983-85bb-c3789a9e5682",
+    "producer_name": "Pay An Invoice",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "5d1dda20-1c5a-4ac8-962e-89e493807bde",
     "producer_name": "Pay Online",
     "producer_country": null,
@@ -4667,8 +5351,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Empire Merchants",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -4686,8 +5370,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -4807,6 +5491,25 @@
     }
   },
   {
+    "producer_id": "ebae8401-ee85-49c9-b178-64c6ca7ad951",
+    "producer_name": "Policies & Announcements",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Empire Merchants",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "3b9789e9-e929-464f-b59e-03f2a468efe1",
     "producer_name": "PortfolioAspect Fine WineTrident Emerging Brands",
     "producer_country": null,
@@ -4819,10 +5522,48 @@
       "needs_review": false
     },
     "ny": {
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "ec40645a-70aa-49a7-a406-ae2b6bf2a48a",
+    "producer_name": "PortfolioOur BrandsOur Suppliers",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
       "distributor": null,
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    },
+    "ny": {
+      "distributor": "Empire Merchants",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "c52ed79b-a6e9-4bc5-84f1-108e71b59405",
+    "producer_name": "PortfolioTrendingWinesSpiritsSakeCiderSpecialty",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -4840,6 +5581,44 @@
     "ny": {
       "distributor": "Palm Bay International",
       "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "19f2baa4-9795-48bd-9a96-623379072391",
+    "producer_name": "Press Queries",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "2b61d469-82ce-41f5-95c4-8336813546eb",
+    "producer_name": "Press and Reviews",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": false
     }
@@ -4921,6 +5700,25 @@
     }
   },
   {
+    "producer_id": "e3e610ff-4a0a-4083-a8ac-a65a83cc7fbc",
+    "producer_name": "Producer:",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "ec84d693-142b-4e94-9d22-729c9a4c17fe",
     "producer_name": "Producers",
     "producer_country": null,
@@ -4933,8 +5731,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -5016,6 +5814,25 @@
     }
   },
   {
+    "producer_id": "df8c255c-bfdd-427a-8465-da45db08d1e6",
+    "producer_name": "Provisions",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "8f1d8564-490e-44d6-b918-4137bd9d7100",
     "producer_name": "Pyros",
     "producer_country": null,
@@ -5054,6 +5871,25 @@
     }
   },
   {
+    "producer_id": "266aa3a4-e732-4065-abc0-b1f463367435",
+    "producer_name": "Region:",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "a13767c0-377a-4ca0-b6de-7ed7ee322ca4",
     "producer_name": "Request A Tour",
     "producer_country": null,
@@ -5070,6 +5906,44 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "ae3c686f-fa71-4381-a2db-e3be6dfd1f1c",
+    "producer_name": "Reset Password",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "USA Wine Imports",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "c696210c-d4c6-4915-b5e3-a8d1cd2d3b63",
+    "producer_name": "Rhode Island",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -5187,6 +6061,25 @@
     }
   },
   {
+    "producer_id": "888eb884-6568-4b71-a25c-acdcae5c450c",
+    "producer_name": "SITE NAVIGATION",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "adde22e0-f36c-47cf-b59d-cbad45da08cc",
     "producer_name": "SORDO",
     "producer_country": null,
@@ -5220,6 +6113,25 @@
     "ny": {
       "distributor": "Palm Bay International",
       "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "f3b752b0-dd51-487a-a26c-6bc21491510e",
+    "producer_name": "Sake",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": false
     }
@@ -5427,8 +6339,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -5450,6 +6362,44 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "19be9424-4d55-4e79-b3b3-d5812b2ceee9",
+    "producer_name": "Specialty",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "a3112467-bc10-4f8f-ac27-65628bccefb0",
+    "producer_name": "Squarespace",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "USA Wine Imports",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -5548,6 +6498,25 @@
     }
   },
   {
+    "producer_id": "2adb07b6-4fb6-4cd7-92f1-6977c95c910f",
+    "producer_name": "Supplier Login",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Empire Merchants",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "0fb903bf-706e-4912-9d6a-4186d1b80221",
     "producer_name": "Suppliers overview",
     "producer_country": null,
@@ -5621,6 +6590,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "b9e35c69-3632-4001-b59b-9515a193ccfe",
+    "producer_name": "Syrups",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -5733,6 +6721,25 @@
     "ny": {
       "distributor": "Palm Bay International",
       "confidence": "high",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "cf2506ad-33c9-4db6-bd6d-30ff83fc1b74",
+    "producer_name": "Terms of Use",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": false
     }
@@ -5852,6 +6859,25 @@
     }
   },
   {
+    "producer_id": "3c025728-6a90-4b67-90f6-5d6246aa45b0",
+    "producer_name": "Themify WordPress Themes",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Empire Merchants",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "12433dec-63d4-49cc-b97c-df81f8b6046f",
     "producer_name": "Tinazzi Selezione Famiglia",
     "producer_country": null,
@@ -5887,6 +6913,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "7f02398e-bbf2-4cc3-847f-9573265672b8",
+    "producer_name": "Trade Resources",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -5928,6 +6973,25 @@
     }
   },
   {
+    "producer_id": "c01b1375-e290-40e6-8cdc-3d0bf577eb30",
+    "producer_name": "Trending",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "fe61f231-8367-4258-b534-13978f47f479",
     "producer_name": "Trident Emerging Brands",
     "producer_country": null,
@@ -5940,8 +7004,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -6039,6 +7103,25 @@
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    }
+  },
+  {
+    "producer_id": "b4f75702-6cf1-40f2-9d75-349ccaacbaa0",
+    "producer_name": "UnfilteredEventsInterviewsGermanyFranceUSASpirits",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -6156,6 +7239,25 @@
     }
   },
   {
+    "producer_id": "1b34fd3b-2cb6-49ac-b82c-c445f71529d6",
+    "producer_name": "View our Price Guides",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "88e7681c-6f97-4287-a9fb-7bd58f4e8de9",
     "producer_name": "Villa Loren",
     "producer_country": null,
@@ -6251,6 +7353,25 @@
     }
   },
   {
+    "producer_id": "dcbd1ecd-62a9-4e77-8aeb-f0f5517b0f9a",
+    "producer_name": "Vintage:",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
     "producer_id": "f8fd5d3a-0218-4492-a209-0d5b981a9287",
     "producer_name": "Virginia",
     "producer_country": null,
@@ -6263,8 +7384,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
@@ -6301,10 +7422,48 @@
       "needs_review": false
     },
     "ny": {
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    }
+  },
+  {
+    "producer_id": "9d405829-fac2-48a6-b412-2488d4867338",
+    "producer_name": "Watch our Videos",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
       "distributor": null,
       "confidence": "low",
       "last_verified": "2026-03-19",
       "needs_review": true
+    },
+    "ny": {
+      "distributor": "Skurnik Wines & Spirits",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
+    }
+  },
+  {
+    "producer_id": "a1ec5dbc-997e-4116-9fd8-d05035d57147",
+    "producer_name": "Welcome",
+    "producer_country": null,
+    "producer_region": null,
+    "importer_name": null,
+    "fl": {
+      "distributor": null,
+      "confidence": "low",
+      "last_verified": "2026-03-19",
+      "needs_review": true
+    },
+    "ny": {
+      "distributor": "USA Wine Imports",
+      "confidence": "medium",
+      "last_verified": "2026-03-19",
+      "needs_review": false
     }
   },
   {
@@ -6377,8 +7536,8 @@
       "needs_review": false
     },
     "ny": {
-      "distributor": null,
-      "confidence": "low",
+      "distributor": "Breakthru Beverage New York",
+      "confidence": "medium",
       "last_verified": "2026-03-19",
       "needs_review": true
     }
