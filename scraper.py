@@ -718,13 +718,76 @@ def scrape_vineyard_brands(conn) -> tuple:
 
 def scrape_kysela(conn) -> tuple:
     """
-    Kysela Pere et Fils — kyselawine.com now redirects to a consumer retailer
-    (timelesswines.com). Site no longer carries portfolio data.
-    Returns 0 by design until a working portfolio URL is found.
+    Kysela Pere et Fils — producer list at kysela.com/producers/producer.html.
+    414 producer slugs including beer/spirits/sake — filter those out (26 non-wine).
+    FL distributor: Southern Glazer's Wine & Spirits
+    NY distributor: Empire Merchants
+    Note: kyselawine.com is the wrong domain (redirects to a consumer retailer).
+          The correct importer site is kysela.com.
     """
-    print("Scraping: Kysela Pere et Fils — site unavailable (kyselawine.com -> timelesswines.com retail redirect)")
-    print("  NOTE: kyselawine.com now redirects to a consumer wine shop. No producer portfolio accessible.")
-    return (0, 0, 0, ["kyselawine.com redirects to timelesswines.com consumer shop — no portfolio data available"])
+    print("Scraping: Kysela Pere et Fils [strategy: kysela.com/producers/producer.html]")
+    source_name = "kysela"
+    importer_name = "Kysela Pere et Fils"
+    base = "https://www.kysela.com"
+    url = f"{base}/producers/producer.html"
+    fl_dist = "Southern Glazer's Wine & Spirits"
+    ny_dist = "Empire Merchants"
+    errors = []
+    found = added = updated = 0
+
+    # Slug keywords that indicate non-wine (beer, spirits, sake, cider)
+    NON_WINE_SLUGS = {
+        "brew", "brewing", "beer", "spirit", "spirits", "whiskey", "whisky",
+        "vodka", "gin", "rum", "tequila", "cider", "sake", "mezcal", "rtd",
+        "malt", "brewery",
+    }
+
+    importer_id = upsert_importer(conn, importer_name, base)
+
+    r = fetch(url)
+    if not r or r.status_code != 200:
+        errors.append(f"fetch failed: {r.status_code if r else 'no response'}")
+        return (0, 0, 0, errors)
+
+    page = BeautifulSoup(r.text, "html.parser")
+    seen = {}  # slug -> name
+    skipped_nonwine = 0
+
+    for a in page.find_all("a", href=True):
+        href = a.get("href", "")
+        m = re.search(r'/producers/([a-z0-9\-]+)\.html', href)
+        if not m:
+            continue
+        slug = m.group(1)
+        if slug in ("producer", "index", "") or slug in seen:
+            continue
+        # Skip non-wine producers
+        slug_words = set(slug.replace("-", " ").split())
+        if slug_words & NON_WINE_SLUGS:
+            skipped_nonwine += 1
+            continue
+        raw = a.get_text(strip=True)
+        name = raw if (raw and 3 <= len(raw) <= 80) else _slug_to_name(slug)
+        seen[slug] = name
+
+    print(f"  Kysela: {len(seen)} wine producers ({skipped_nonwine} non-wine skipped)")
+
+    for slug, name in seen.items():
+        found += 1
+        pid = upsert_producer(conn, name)
+        for state, dist in [("FL", fl_dist), ("NY", ny_dist)]:
+            action, _ = upsert_distribution(
+                conn, pid, importer_id, state, dist,
+                f"{base}/producers/{slug}.html",
+                source_name, confidence="high",
+                notes="Kysela Pere et Fils portfolio via kysela.com/producers/producer.html"
+            )
+            if action == "added": added += 1
+            elif action == "updated": updated += 1
+
+    conn.commit()
+    print(f"  Kysela: found={found}, added={added}, updated={updated}")
+    return (found, added, updated, errors)
 
 
 def scrape_wine_traditions(conn) -> tuple:
@@ -1034,6 +1097,72 @@ def scrape_wilson_daniels(conn) -> tuple:
 
     conn.commit()
     print(f"  Wilson Daniels: found={found}, added={added}, updated={updated}")
+    return (found, added, updated, errors)
+
+
+def scrape_jorge_ordonez(conn) -> tuple:
+    """
+    Jorge Ordonez Selections — Spanish importer. wineries.php has 26 producers
+    with links to winery.php?wineryID=N. Page is latin-1 encoded.
+    FL distributor: Southern Glazer's Wine & Spirits
+    NY distributor: Empire Merchants
+    """
+    print("Scraping: Jorge Ordonez Selections [strategy: wineries.php anchor links]")
+    source_name = "jorge_ordonez"
+    importer_name = "Jorge Ordonez Selections"
+    base = "https://www.jorgeordonezselections.com"
+    url = f"{base}/wineries.php"
+    fl_dist = "Southern Glazer's Wine & Spirits"
+    ny_dist = "Empire Merchants"
+    errors = []
+    found = added = updated = 0
+
+    importer_id = upsert_importer(conn, importer_name, base)
+
+    r = fetch(url)
+    if not r or r.status_code != 200:
+        errors.append(f"fetch failed: {r.status_code if r else 'no response'}")
+        return (0, 0, 0, errors)
+
+    # Page is windows-1252; requests may auto-detect wrongly — force correct encoding
+    try:
+        text = r.content.decode("windows-1252")
+    except Exception:
+        text = r.text
+
+    page = BeautifulSoup(text, "html.parser")
+    seen = {}  # wineryID -> name
+
+    for a in page.find_all("a", href=True):
+        href = a.get("href", "")
+        m = re.search(r'winery\.php\?wineryID=(\d+)', href)
+        if not m:
+            continue
+        wid = m.group(1)
+        if wid in seen:
+            continue
+        raw = a.get_text(strip=True)
+        if not raw or len(raw) < 3 or len(raw) > 80:
+            continue
+        seen[wid] = raw
+
+    print(f"  Jorge Ordonez: {len(seen)} wineries")
+
+    for wid, name in seen.items():
+        found += 1
+        pid = upsert_producer(conn, name)
+        for state, dist in [("FL", fl_dist), ("NY", ny_dist)]:
+            action, _ = upsert_distribution(
+                conn, pid, importer_id, state, dist,
+                f"{base}/winery.php?wineryID={wid}",
+                source_name, confidence="high",
+                notes="Jorge Ordonez Selections via wineries.php"
+            )
+            if action == "added": added += 1
+            elif action == "updated": updated += 1
+
+    conn.commit()
+    print(f"  Jorge Ordonez: found={found}, added={added}, updated={updated}")
     return (found, added, updated, errors)
 
 
@@ -2141,6 +2270,7 @@ SOURCE_MAP = {
     "prestige_wine":    lambda conn: scrape_prestige_wine(conn),
     "vine_connections": lambda conn: scrape_vine_connections(conn),
     "wilson_daniels":   lambda conn: scrape_wilson_daniels(conn),
+    "jorge_ordonez":    lambda conn: scrape_jorge_ordonez(conn),
 }
 
 

@@ -94,12 +94,13 @@ High-value importers carrying allocated/prestige producers. Scraped directly via
 
 | source_id | Name | URL | FL distributor | NY distributor | Status | Notes |
 |---|---|---|---|---|---|---|
-| `kysela` | Kysela Pere et Fils | https://www.kyselawine.com | Southern Glazer's | Empire Merchants | [DONE] | kyselawine.com now redirects to consumer retailer timelesswines.com — portfolio inaccessible. 0 producers. |
+| `kysela` | Kysela Pere et Fils | https://www.kysela.com | Southern Glazer's | Empire Merchants | [DONE] | 388 wine producers added 2026-03-19 via /producers/producer.html (26 non-wine filtered). Correct domain is kysela.com not kyselawine.com. |
 | `wine_traditions` | Wine Traditions | https://winetraditions.com | Southern Glazer's | Empire Merchants | [DONE] | 70 producers added 2026-03-19 via /portfolio/?type=wines |
 | `polaner` | Polaner Selections | https://www.polanerselections.com | Southern Glazer's | RNDC New York | [DONE] | 316 producers added 2026-03-19 via /producers anchor links |
 | `prestige_wine` | Prestige Wine Imports | https://www.prestigewineimports.com | Southern Glazer's | Empire Merchants | [DONE] | 12 brands added 2026-03-19 via /brands/ slug regex |
 | `vine_connections` | Vine Connections | https://www.vineconnections.com | Southern Glazer's | Empire Merchants | [DONE] | 18 producers added 2026-03-19 via homepage /{type}-wine/{slug}/ links |
 | `wilson_daniels` | Wilson Daniels | https://wilsondaniels.com | Southern Glazer's | Wilson Daniels (self) | [DONE] | 58 producers added 2026-03-19 (DRC, Faiveley, Leflaive, Gosset, etc.). All regional pages return same global portfolio — JS-filtered client-side. |
+| `jorge_ordonez` | Jorge Ordonez Selections | https://www.jorgeordonezselections.com | Southern Glazer's | Empire Merchants | [DONE] | 26 Spanish producers added 2026-03-19 via wineries.php. Site is latin-1 encoded. |
 
 ---
 
