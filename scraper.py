@@ -586,18 +586,39 @@ def scrape_frederick_wildman(conn) -> tuple:
             continue
 
         raw_text = a.get_text(strip=True)
-        # Anchor text format: "Country, RegionProducer Name" or just "Producer Name"
-        # Strip leading geographic prefix: one or two comma-separated geo tokens before
-        # the first capitalized proper name that isn't a known country/region word.
-        # Simple approach: remove leading "Word, Word" or "Word Word, Word" prefixes.
-        name = re.sub(
-            r'^(?:[A-Z][a-zA-Z\s]+,\s*[A-Z][a-zA-Z\s\u00C0-\u024F]+?)(?=[A-Z][a-z])',
-            '', raw_text
-        ).strip()
+        # Wildman anchor text format: "Country, Region NameProducer Name" where the
+        # region name runs directly into the producer name with NO space.
+        # Strategy: strip everything up to and including the LAST region/country token.
+        # Region tokens always end without space before the producer proper noun.
+        # Step 1: remove "Country, " prefix (e.g. "France, " or "South Africa, ")
+        name = re.sub(r'^[A-Z][A-Za-z\s\u00C0-\u024F]{2,30},\s*', '', raw_text).strip()
+        # Step 2: strip any remaining leading region words that are glued to the name.
+        # Known region words that appear as prefixes without space:
+        _WILDMAN_REGION_PREFIXES = [
+            "Cotes de Provence", "Cotes du Rhone", "Chateauneuf du Pape",
+            "Provence", "Burgundy", "Bordeaux", "Alsace", "Loire Valley",
+            "Loire", "Rhone Valley", "Rhone", "Beaujolais", "Languedoc",
+            "Roussillon", "Jura", "Savoie", "Champagne",
+            "Tuscany", "Piedmont", "Veneto", "Sicily", "Campania",
+            "Rioja", "Priorat", "Penedes", "Rias Baixas",
+            "Mendoza", "Napa Valley", "Napa", "Sonoma",
+            "Willamette Valley", "Stellenbosch", "Barossa Valley",
+        ]
+        for prefix in sorted(_WILDMAN_REGION_PREFIXES, key=len, reverse=True):
+            if name.startswith(prefix) and len(name) > len(prefix):
+                remainder = name[len(prefix):]
+                # Only strip if the remainder starts with a capital (i.e. directly glued)
+                if remainder and remainder[0].isupper():
+                    name = remainder.strip()
+                    break
+                # Or starts with a space followed by capital — normal region label, skip entry
+                elif remainder.startswith(" ") and len(remainder.strip()) < 20:
+                    name = ""  # pure region label — discard
+                    break
         if not name:
-            name = _slug_to_name(slug)  # fallback to slug conversion
+            continue  # skip pure region labels entirely
 
-        # Final validation
+        # Final validation — fallback to slug if something went wrong
         if len(name) < 3 or len(name) > 80:
             name = _slug_to_name(slug)
 
@@ -972,6 +993,9 @@ def scrape_generic_importer(conn, source_name: str, importer_name: str, url: str
             continue
         # Reject URL query strings, encoded paths, and other non-name junk
         if name.startswith("?") or "=" in name or "%" in name or name.startswith("/") or "http" in name:
+            continue
+        # Reject label fields (ending with colon) and known non-producer words
+        if name.endswith(":") or re.match(r"^(Provisions?|Products?|Producers?|Press|Private\s|Project\s)", name):
             continue
         # Filter out obviously non-producer text
         skip_words = ["home", "about", "contact", "portfolio", "wines", "spirits",
@@ -1436,6 +1460,7 @@ def scrape_boutique_fl(conn, source_name: str, company_name: str,
         r"\bJuly\b|\bAugust\b|\bSeptember\b|\bOctober\b|\bNovember\b|\bDecember\b",
         r"\d{4}",                           # year (blog dates)
         r":\s+[A-Z].*[a-z]{5}",            # "Title: Subtitle" blog pattern
+        r":\s*$|^.*:$",                     # any string ending with colon (label fields)
         # Wine product-name format: "Wine Name - Producer - Region"
         r"\w.+ - \w.+ - \w",
         # "New" followed by capital = new-arrival product description
@@ -1446,7 +1471,40 @@ def scrape_boutique_fl(conn, source_name: str, company_name: str,
         r"Where to Buy",
         r"Become a",
         r"Our Portfolio",
+        # Generic English words that are never producer names
+        r"^(?:Provisions?|Products?|Producers?|Press|Private\s|Project\s|Provisions)$",
+        # Concatenated nav: "Portfolio" directly followed by a capital word
+        r"^Portfolio[A-Z]",
+        # Pay / invoice / site-admin links
+        r"^Pay\s+(An?\s+)?", r"^Press\s+(Kit|Quer)",
+        # ALL-CAPS strings > 4 words (press kit, alert banners)
+        r"^[A-Z][A-Z\s&]{20,}$",
     ]
+
+    # Additional exact-match noise words (permanent blocklist)
+    NOISE_EXACT.update({
+        "press and reviews", "provisions", "region", "producer", "producers",
+        "products", "product", "private labels", "private label/co-packaging",
+        "product / service categories", "project name", "project m",
+        "loire valley", "rhone valley", "barossa valley", "napa valley",
+        "willamette valley", "champagne region",
+        "appellation", "color", "country", "farming practice", "vintage",
+        # Nav / site-structure words
+        "partners", "pennsylvania", "policies & announcements", "policies",
+        "pay an invoice", "pay online", "press queries", "press kit",
+        "press kit beer and wine",
+        # US states (appear as filter labels on distributor sites)
+        "alabama", "alaska", "arizona", "arkansas", "california", "colorado",
+        "connecticut", "delaware", "florida", "georgia", "hawaii", "idaho",
+        "illinois", "indiana", "iowa", "kansas", "kentucky", "louisiana",
+        "maine", "maryland", "massachusetts", "michigan", "minnesota",
+        "mississippi", "missouri", "montana", "nebraska", "nevada",
+        "new hampshire", "new jersey", "new mexico", "new york",
+        "north carolina", "north dakota", "ohio", "oklahoma", "oregon",
+        "pennsylvania", "rhode island", "south carolina", "south dakota",
+        "tennessee", "texas", "utah", "vermont", "virginia", "washington",
+        "west virginia", "wisconsin", "wyoming",
+    })
 
     def _is_valid_name(txt: str) -> bool:
         if not txt or len(txt) < 3 or len(txt) > 75:
