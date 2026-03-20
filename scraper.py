@@ -716,6 +716,327 @@ def scrape_vineyard_brands(conn) -> tuple:
     print(f"  Vineyard Brands: found={found}, added={added}, updated={updated}")
     return (found, added, updated, errors)
 
+def scrape_kysela(conn) -> tuple:
+    """
+    Kysela Pere et Fils — kyselawine.com now redirects to a consumer retailer
+    (timelesswines.com). Site no longer carries portfolio data.
+    Returns 0 by design until a working portfolio URL is found.
+    """
+    print("Scraping: Kysela Pere et Fils — site unavailable (kyselawine.com -> timelesswines.com retail redirect)")
+    print("  NOTE: kyselawine.com now redirects to a consumer wine shop. No producer portfolio accessible.")
+    return (0, 0, 0, ["kyselawine.com redirects to timelesswines.com consumer shop — no portfolio data available"])
+
+
+def scrape_wine_traditions(conn) -> tuple:
+    """
+    Wine Traditions — WordPress site with producers at /portfolio/?type=wines.
+    Extracts anchor links whose href contains /portfolio/wines/.
+    FL distributor: Southern Glazer's Wine & Spirits
+    NY distributor: Empire Merchants
+    """
+    print("Scraping: Wine Traditions [strategy: /portfolio/?type=wines anchor links]")
+    source_name = "wine_traditions"
+    importer_name = "Wine Traditions"
+    base = "https://winetraditions.com"
+    url = f"{base}/portfolio/?type=wines"
+    fl_dist = "Southern Glazer's Wine & Spirits"
+    ny_dist = "Empire Merchants"
+    errors = []
+    found = added = updated = 0
+
+    importer_id = upsert_importer(conn, importer_name, base)
+
+    r = fetch(url)
+    if not r or r.status_code != 200:
+        errors.append(f"fetch failed: {r.status_code if r else 'no response'}")
+        return (0, 0, 0, errors)
+
+    page = BeautifulSoup(r.text, "html.parser")
+    seen = {}  # href -> name
+
+    for a in page.find_all("a", href=True):
+        href = a.get("href", "")
+        if "/portfolio/wines/" not in href and "/portfolio/wine/" not in href:
+            continue
+        raw = a.get_text(strip=True)
+        if not raw or len(raw) < 3 or len(raw) > 80:
+            continue
+        if href in seen:
+            continue
+        seen[href] = raw
+
+    print(f"  Wine Traditions: {len(seen)} unique producers")
+
+    for href, name in seen.items():
+        found += 1
+        pid = upsert_producer(conn, name)
+        link = href if href.startswith("http") else f"{base}{href}"
+        for state, dist in [("FL", fl_dist), ("NY", ny_dist)]:
+            action, _ = upsert_distribution(
+                conn, pid, importer_id, state, dist,
+                link, source_name, confidence="high",
+                notes="Wine Traditions portfolio via /portfolio/?type=wines"
+            )
+            if action == "added": added += 1
+            elif action == "updated": updated += 1
+
+    conn.commit()
+    print(f"  Wine Traditions: found={found}, added={added}, updated={updated}")
+    return (found, added, updated, errors)
+
+
+def scrape_polaner(conn) -> tuple:
+    """
+    Polaner Selections — server-rendered producer list at /producers.
+    Extracts anchor links to /producers/{slug}/ and uses anchor text as name.
+    FL distributor: Southern Glazer's Wine & Spirits
+    NY distributor: RNDC New York
+    """
+    print("Scraping: Polaner Selections [strategy: /producers anchor links]")
+    source_name = "polaner"
+    importer_name = "Polaner Selections"
+    base = "https://www.polanerselections.com"
+    url = f"{base}/producers"
+    fl_dist = "Southern Glazer's Wine & Spirits"
+    ny_dist = "RNDC New York"
+    errors = []
+    found = added = updated = 0
+
+    importer_id = upsert_importer(conn, importer_name, base)
+
+    r = fetch(url)
+    if not r or r.status_code != 200:
+        errors.append(f"fetch failed: {r.status_code if r else 'no response'}")
+        return (0, 0, 0, errors)
+
+    page = BeautifulSoup(r.text, "html.parser")
+    seen = {}  # slug -> name
+
+    for a in page.find_all("a", href=True):
+        href = a.get("href", "")
+        m = re.search(r'/producers/([^/]+)/?$', href)
+        if not m:
+            continue
+        slug = m.group(1)
+        if slug in ("", "index"):
+            continue
+        raw = a.get_text(strip=True)
+        if not raw or len(raw) < 3 or len(raw) > 80:
+            raw = _slug_to_name(slug)
+        if slug not in seen:
+            seen[slug] = raw
+
+    print(f"  Polaner: {len(seen)} unique producers")
+
+    for slug, name in seen.items():
+        found += 1
+        pid = upsert_producer(conn, name)
+        for state, dist in [("FL", fl_dist), ("NY", ny_dist)]:
+            action, _ = upsert_distribution(
+                conn, pid, importer_id, state, dist,
+                f"{base}/producers/{slug}/",
+                source_name, confidence="high",
+                notes="Polaner Selections portfolio via /producers"
+            )
+            if action == "added": added += 1
+            elif action == "updated": updated += 1
+
+    conn.commit()
+    print(f"  Polaner: found={found}, added={added}, updated={updated}")
+    return (found, added, updated, errors)
+
+
+def scrape_prestige_wine(conn) -> tuple:
+    """
+    Prestige Wine Imports — /brands/ page with hrefs containing /brand/{slug}/.
+    FL distributor: Southern Glazer's Wine & Spirits
+    NY distributor: Empire Merchants
+    """
+    print("Scraping: Prestige Wine Imports [strategy: /brands/ href regex]")
+    source_name = "prestige_wine"
+    importer_name = "Prestige Wine Imports"
+    base = "https://www.prestigewineimports.com"
+    url = f"{base}/brands/"
+    fl_dist = "Southern Glazer's Wine & Spirits"
+    ny_dist = "Empire Merchants"
+    errors = []
+    found = added = updated = 0
+
+    importer_id = upsert_importer(conn, importer_name, base)
+
+    r = fetch(url)
+    if not r or r.status_code != 200:
+        errors.append(f"fetch failed: {r.status_code if r else 'no response'}")
+        return (0, 0, 0, errors)
+
+    slugs = set(re.findall(r'/brand/([a-z0-9\-]+)/', r.text))
+    slugs.discard("")
+
+    # Also try anchor text for each slug
+    page = BeautifulSoup(r.text, "html.parser")
+    slug_to_name = {}
+    for a in page.find_all("a", href=True):
+        href = a.get("href", "")
+        m = re.search(r'/brand/([a-z0-9\-]+)/', href)
+        if not m:
+            continue
+        slug = m.group(1)
+        raw = a.get_text(strip=True)
+        if slug not in slug_to_name and raw and 3 <= len(raw) <= 80:
+            slug_to_name[slug] = raw
+
+    print(f"  Prestige Wine: {len(slugs)} brand slugs")
+
+    for slug in slugs:
+        name = slug_to_name.get(slug, _slug_to_name(slug))
+        found += 1
+        pid = upsert_producer(conn, name)
+        for state, dist in [("FL", fl_dist), ("NY", ny_dist)]:
+            action, _ = upsert_distribution(
+                conn, pid, importer_id, state, dist,
+                f"{base}/brand/{slug}/",
+                source_name, confidence="high",
+                notes="Prestige Wine Imports portfolio via /brands/"
+            )
+            if action == "added": added += 1
+            elif action == "updated": updated += 1
+
+    conn.commit()
+    print(f"  Prestige Wine: found={found}, added={added}, updated={updated}")
+    return (found, added, updated, errors)
+
+
+def scrape_vine_connections(conn) -> tuple:
+    """
+    Vine Connections — homepage links with pattern /{type}-wine/{producer}/.
+    Covers Argentine, Chilean, and other regional wine sections.
+    FL distributor: Southern Glazer's Wine & Spirits
+    NY distributor: Empire Merchants
+    """
+    print("Scraping: Vine Connections [strategy: homepage /{type}-wine/{slug}/ links]")
+    source_name = "vine_connections"
+    importer_name = "Vine Connections"
+    base = "https://www.vineconnections.com"
+    fl_dist = "Southern Glazer's Wine & Spirits"
+    ny_dist = "Empire Merchants"
+    errors = []
+    found = added = updated = 0
+
+    importer_id = upsert_importer(conn, importer_name, base)
+
+    r = fetch(base)
+    if not r or r.status_code != 200:
+        errors.append(f"fetch failed: {r.status_code if r else 'no response'}")
+        return (0, 0, 0, errors)
+
+    page = BeautifulSoup(r.text, "html.parser")
+    seen = {}  # slug -> name
+
+    # Pattern: /{anything}-wine/{producer-slug}/ or /{country}/{producer-slug}/
+    WINE_PATH_RE = re.compile(r'^/([a-z\-]+-wine|wines?)/([a-z0-9\-]+)/?$')
+
+    for a in page.find_all("a", href=True):
+        href = a.get("href", "")
+        # Strip domain if absolute
+        path = href.replace(base, "").rstrip("/")
+        m = WINE_PATH_RE.match(path + "/")
+        if not m:
+            continue
+        slug = m.group(2)
+        if slug in ("", "index", "wines", "wine"):
+            continue
+        raw = a.get_text(strip=True)
+        name = raw if (raw and 3 <= len(raw) <= 80) else _slug_to_name(slug)
+        if slug not in seen:
+            seen[slug] = name
+
+    print(f"  Vine Connections: {len(seen)} unique producers")
+
+    for slug, name in seen.items():
+        found += 1
+        pid = upsert_producer(conn, name)
+        for state, dist in [("FL", fl_dist), ("NY", ny_dist)]:
+            action, _ = upsert_distribution(
+                conn, pid, importer_id, state, dist,
+                f"{base}/{slug}/",
+                source_name, confidence="medium",
+                notes="Vine Connections portfolio via homepage wine links"
+            )
+            if action == "added": added += 1
+            elif action == "updated": updated += 1
+
+    conn.commit()
+    print(f"  Vine Connections: found={found}, added={added}, updated={updated}")
+    return (found, added, updated, errors)
+
+
+def scrape_wilson_daniels(conn) -> tuple:
+    """
+    Wilson Daniels — scrapes all regional portfolio pages for /winery/{slug}/ links.
+    FL distributor: Southern Glazer's Wine & Spirits
+    NY distributor: Wilson Daniels (self-distributes in NY)
+    """
+    print("Scraping: Wilson Daniels [strategy: regional /portfolio/{region}/ pages]")
+    source_name = "wilson_daniels"
+    importer_name = "Wilson Daniels"
+    base = "https://wilsondaniels.com"
+    fl_dist = "Southern Glazer's Wine & Spirits"
+    ny_dist = "Wilson Daniels"
+    errors = []
+    found = added = updated = 0
+
+    importer_id = upsert_importer(conn, importer_name, base)
+
+    REGIONS = [
+        "france", "italy", "spain", "usa",
+        "new-zealand", "portugal", "hungary", "california",
+    ]
+
+    seen = {}  # slug -> name
+    for region in REGIONS:
+        url = f"{base}/portfolio/{region}/"
+        time.sleep(1)
+        r = fetch(url)
+        if not r or r.status_code != 200:
+            errors.append(f"region {region}: {r.status_code if r else 'no response'}")
+            continue
+        page = BeautifulSoup(r.text, "html.parser")
+        for a in page.find_all("a", href=True):
+            href = a.get("href", "")
+            m = re.search(r'/winery/([a-z0-9\-]+)/?', href)
+            if not m:
+                continue
+            slug = m.group(1)
+            if slug in seen:
+                continue
+            raw = a.get_text(strip=True)
+            # Anchor text may have sub-label: "Domaine Leflaive, Puligny-Montrachet"
+            # Take only the primary name before any comma
+            primary = raw.split(",")[0].strip() if raw else ""
+            name = primary if (primary and 3 <= len(primary) <= 80) else _slug_to_name(slug)
+            seen[slug] = name
+        print(f"    {region}: running total {len(seen)}")
+
+    print(f"  Wilson Daniels: {len(seen)} unique producers across all regions")
+
+    for slug, name in seen.items():
+        found += 1
+        pid = upsert_producer(conn, name)
+        for state, dist in [("FL", fl_dist), ("NY", ny_dist)]:
+            action, _ = upsert_distribution(
+                conn, pid, importer_id, state, dist,
+                f"{base}/winery/{slug}/",
+                source_name, confidence="high",
+                notes="Wilson Daniels portfolio via regional pages"
+            )
+            if action == "added": added += 1
+            elif action == "updated": updated += 1
+
+    conn.commit()
+    print(f"  Wilson Daniels: found={found}, added={added}, updated={updated}")
+    return (found, added, updated, errors)
+
+
 def scrape_pasternak(conn) -> tuple:
     """
     Pasternak Wine Imports — domain parked since 2017 acquisition by Palm Bay.
@@ -1812,6 +2133,14 @@ SOURCE_MAP = {
     "usa_wine_imports": lambda conn: scrape_boutique_fl(
         conn, "usa_wine_imports", "USA Wine Imports",
         "https://www.usawineimports.com", state="NY"),
+
+    # ── Phase 6 — Boutique Fine Wine Importers ────────────────────────────────
+    "kysela":           lambda conn: scrape_kysela(conn),
+    "wine_traditions":  lambda conn: scrape_wine_traditions(conn),
+    "polaner":          lambda conn: scrape_polaner(conn),
+    "prestige_wine":    lambda conn: scrape_prestige_wine(conn),
+    "vine_connections": lambda conn: scrape_vine_connections(conn),
+    "wilson_daniels":   lambda conn: scrape_wilson_daniels(conn),
 }
 
 

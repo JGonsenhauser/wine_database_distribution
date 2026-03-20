@@ -88,6 +88,21 @@ Systematic but requires cross-referencing. Use for validation and to find import
 
 ---
 
+## PHASE 6 — Boutique Fine Wine Importers
+
+High-value importers carrying allocated/prestige producers. Scraped directly via dedicated functions to fill the ~720 producers that failed discovery queue lookup.
+
+| source_id | Name | URL | FL distributor | NY distributor | Status | Notes |
+|---|---|---|---|---|---|---|
+| `kysela` | Kysela Pere et Fils | https://www.kyselawine.com | Southern Glazer's | Empire Merchants | [DONE] | kyselawine.com now redirects to consumer retailer timelesswines.com — portfolio inaccessible. 0 producers. |
+| `wine_traditions` | Wine Traditions | https://winetraditions.com | Southern Glazer's | Empire Merchants | [DONE] | 70 producers added 2026-03-19 via /portfolio/?type=wines |
+| `polaner` | Polaner Selections | https://www.polanerselections.com | Southern Glazer's | RNDC New York | [DONE] | 316 producers added 2026-03-19 via /producers anchor links |
+| `prestige_wine` | Prestige Wine Imports | https://www.prestigewineimports.com | Southern Glazer's | Empire Merchants | [DONE] | 12 brands added 2026-03-19 via /brands/ slug regex |
+| `vine_connections` | Vine Connections | https://www.vineconnections.com | Southern Glazer's | Empire Merchants | [DONE] | 18 producers added 2026-03-19 via homepage /{type}-wine/{slug}/ links |
+| `wilson_daniels` | Wilson Daniels | https://wilsondaniels.com | Southern Glazer's | Wilson Daniels (self) | [DONE] | 58 producers added 2026-03-19 (DRC, Faiveley, Leflaive, Gosset, etc.). All regional pages return same global portfolio — JS-filtered client-side. |
+
+---
+
 ## TIER 5 — Aggregator / Cross-Reference Sources
 
 Use these to fill gaps, not as primary sources. Lower confidence scores.
