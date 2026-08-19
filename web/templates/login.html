@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Login — WineRoutes{% endblock %}
+
+{% block content %}
+<div class="login-wrap">
+  <div class="login-box">
+    <h1><span>WineRoutes</span></h1>
+    <p>Sign in to look up who imports and distributes a producer</p>
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+    {% for category, message in messages %}
+    <div class="flash flash-{{ category }}" style="margin-bottom:16px; padding:8px 12px; border-radius:6px;">{{ message }}</div>
+    {% endfor %}
+    {% endwith %}
+
+    <form method="POST" action="{{ url_for('auth.login') }}">
+      <label for="username">Username</label>
+      <input type="text" id="username" name="username" autocomplete="username" autofocus required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" autocomplete="current-password" required>
+
+      <button type="submit" class="btn" style="margin-top:8px;">Sign In</button>
+    </form>
+  </div>
+</div>
+{% endblock %}

@@ -1,5 +1,15 @@
 # Data Sources — Priority Queue
 
+**Florida first.** New York is parked until FL routes are high-confidence and contactable. Do not default a Florida distributor to Southern Glazer's or Breakthru from an importer book.
+
+**National-first, then Florida (preferred):** seed the top ~150 US wine importers, scrape their producer books (importer only), then confirm Florida presence against the official ABT brand-registrant extract (`data/raw/fl_brand_registrants.csv`). Command: `python -m wineroutes national-first --seed --crossref`. A `fl_registrant:` tag means they are licensed to put wine into Florida. Do **not** invent a FL distributor from that match — distributor comes from a state book, a brand/PASS record, or an explicit FL where-to-buy page.
+
+**FL-premises TTB list (supplement):** `data/raw/fl_ttb_importers.csv` — smaller Florida-based houses. `python ingest/scrape_fl_importers.py --ingest --discover 40 --scrape 50`.
+
+Mark `[DONE]` only when a source actually yielded records. Yield 0 because of JS/login is `[BLOCKED]`, not `[DONE]`.
+
+Smaller FL houses not yet attached to producers: `data/raw/fl_distributors_unscraped.txt` (from DABT wholesale lists). Prefer wine specialists over beer/spirits-only names. Ingest via the dashboard **Upload** page or `write_candidates`.
+
 The agent works through this list top to bottom. Each source has a `source_id`, priority tier, expected yield, and status. Mark `[DONE]` when exhausted. Mark `[PARTIAL]` if scraped but not fully complete.
 
 ---
@@ -10,19 +20,50 @@ Each importer represents a portfolio of 40–300 producers. Cracking one = batch
 
 | source_id | Name | URL | FL distributor | NY distributor | Status | Notes |
 |---|---|---|---|---|---|---|
-| `pasternak` | Pasternak Wine Imports | https://www.pasternakwine.com/wines | Southern Glazer's | Various | [DONE] | Acquired by Esprit du Vin / Palm Bay International in Jan 2017. Domain parked. Portfolio now under palm_bay. |
+| `pasternak` | Pasternak Wine Imports | https://www.pasternakwine.com/wines | Southern Glazer's | Palm Bay International | [PARTIAL] | Domain parked since 2017 acquisition. Wayback Machine never archived the site (always 1747-char error page). TTB COLA connection reset. DDG returned 0 results. Importer record exists in DB with 0 producers — genuinely unrecoverable without manual research. |
 | `winebow` | Winebow Group | https://www.winebow.com/our-wines | Winebow FL | Winebow NY | [DONE] | 154 producers scraped 2026-03-19. Self-distributes in FL and NY. Page cap 120 prevents timeout. |
-| `skurnik` | Skurnik Wines & Spirits | https://www.skurnik.com/producers | Various | Empire Merchants (NY) | [PARTIAL] | JS-rendered site — generic scraper got 0. Need dedicated scraper. skurnik_ny (distribution page) got 44 producers via scrape_boutique_fl. |
-| `frederick_wildman` | Frederick Wildman & Sons | https://www.frederickwildman.com/portfolio | Southern Glazer's | RNDC NY | [PARTIAL] | JS-rendered site — generic scraper got 0. Need dedicated scraper. |
+| `skurnik` | Skurnik Wines & Spirits | https://www.skurnik.com/wp-sitemap-posts-producer-{1..3}.xml | Southern Glazer's | Skurnik (self) | [DONE] | 1,835 producers added 2026-03-20 via WP producer sitemap (3 pages × 1000/1000/835 slugs). |
+| `frederick_wildman` | Frederick Wildman & Sons | https://www.frederickwildman.com/portfolio | (importer only) | — | [PARTIAL] | Playwright 2026-08-17 recovered the book as **importer-only** (no invented FL SG). Names cleaned of country/region prefixes. |
 | `palm_bay` | Palm Bay International | https://www.palmbay.com/wines/ | Southern Glazer's FL | Palm Bay NY division | [DONE] | Italy, France, Argentina, NZ, Spain, Chile. 71 producers scraped 2026-03-19. |
 | `kermit_lynch` | Kermit Lynch Wine Merchant | https://www.kermitlynch.com/our-wines | Various | Various | [ ] | France and Italy focus |
-| `folio` | Folio Fine Wine Partners | https://foliowine.com/our-wines | Southern Glazer's | Breakthru Beverage NY | [PARTIAL] | JS-rendered site — generic scraper got 0. Need dedicated scraper. |
-| `vineyard_brands` | Vineyard Brands | https://www.vineyardbrands.com/portfolio | Southern Glazer's | Winebow NY | [PARTIAL] | JS-rendered site — generic scraper got 0. Need dedicated scraper. |
+| `folio` | Folio Fine Wine Partners | https://foliowine.com/our-wines | (importer only) | — | [PARTIAL] | Playwright 2026-08-17 recovered brands as importer-only. |
+| `vineyard_brands` | Vineyard Brands | https://www.vineyardbrands.com/portfolio | (importer only) | — | [PARTIAL] | Playwright 2026-08-17 recovered listing as importer-only. |
 | `martine_saunier` | Martine's Wines | https://martineswines.com/producers | Various | Various | [ ] | Boutique French/European |
-| `vias` | Vias Imports | https://viasimports.com/portfolio | Southern Glazer's | Empire/RNDC NY | [ ] | Italian specialist |
+| `vias` | Vias Imports | https://viasimports.com/portfolio | (importer only) | — | [BLOCKED] | Playwright 2026-08-17 still 0. See Phase 7 row. |
 | `dalla_terra` | Dalla Terra Winery Direct | https://www.dallaterra.com/producers | Various | Various | [ ] | Italian family estates |
 | `indie_wineries` | Indie Wineries | https://www.indiewineries.com | Various | Various | [ ] | |
 | `banville_jones` | Banville & Jones Wine Co | https://banvilleandjones.com/portfolio | Various | Various | [ ] | |
+
+---
+
+## PHASE 7 — New National Importers (added 2026-03-20)
+
+| source_id | Name | URL | FL distributor | NY distributor | Status | Notes |
+|---|---|---|---|---|---|---|
+| `louis_dressner` | Louis/Dressner Selections | https://www.louisdressner.com/producers | Southern Glazer's | Empire Merchants | [DONE] | 139 producers added 2026-03-20 via /producers anchor links. |
+| `broadbent` | Broadbent Selections | https://broadbent.com/our-wines-producers/?result_type=producer | Southern Glazer's | Empire Merchants | [DONE] | 44 producers added 2026-03-20 via h2 headings on portfolio page. |
+| `eric_solomon` | Eric Solomon / European Cellars | https://www.europeancellars.com/producers/ | Southern Glazer's | Skurnik Wines & Spirits | [DONE] | 40 producers added 2026-03-20 via /producer/{slug}/ anchor links. Anchor text has trailing "Region, Country" stripped. |
+| `quintessential` | Quintessential Wines | https://www.quintessentialwines.com/wineries/ | Southern Glazer's | RNDC New York | [DONE] | 56 producers added 2026-03-20 via /wineries/{country}/{slug}/ anchor links. |
+| `north_berkeley` | North Berkeley Imports | https://www.northberkeleyimports.com/wordpress/wine-portfolio/ | Southern Glazer's | Empire Merchants | [DONE] | 124 producers added 2026-03-20 via /project/{slug}/ anchor links. |
+| `winesellers` | Winesellers Ltd | https://www.winesellersltd.com/portfolio/ | Southern Glazer's | Empire Merchants | [DONE] | 57 brands added 2026-03-20 via /brand/{slug}/ hrefs on /portfolio/. |
+| `kobrand` | Kobrand Corporation | https://www.kobrandwineandspirits.com/wp-sitemap-posts-brand-page-1.xml | Southern Glazer's | Breakthru Beverage New York | [DONE] | 68 wine brands added 2026-03-20 via WP brand-page sitemap (17 spirits slugs filtered). |
+| `deutsch` | Deutsch Family Wine & Spirits | https://www.deutschfamily.com/our-brands/ | Southern Glazer's | Southern Glazer's | [DONE] | 21 brands added 2026-03-20 via h3 headings (Josh Cellars, yellow tail, Fleurs De Prairie, Barone Fini, etc.). |
+| `t_edward` | T. Edward Wines & Spirits | https://www.tedwardwines.com/products.json | Southern Glazer's | Empire Merchants | [DONE] | 164 producers added 2026-03-20 via Shopify products.json vendor field (648 products → 170 raw vendors → 164 after legal entity filter). |
+| `rosenthal` | Rosenthal Wine Merchant | https://www.rosenthalwine.com/ | Southern Glazer's | Empire Merchants | [PARTIAL] | SSL connection timeout on all attempts including verify=False. Site unreachable. |
+| `weygandt` | Weygandt-Metzler | https://www.weygandt.com/ | Southern Glazer's | Weygandt-Metzler | [PARTIAL] | Site shows "Launching Soon" — no portfolio accessible. |
+| `martines` | Martine's Wines | https://martineswines.com/producers | Southern Glazer's | Skurnik Wines & Spirits | [PARTIAL] | SSLv3 handshake failure on all attempts — old TLS not supported by Python 3.14. Try with curl or downgraded TLS. |
+| `vias` | Vias Imports | https://viasimports.com/portfolio | (importer only) | — | [BLOCKED] | Playwright 2026-08-17 still 0 (SPA/TLS). Do not mark DONE. |
+| `dalla_terra` | Dalla Terra Winery Direct | https://www.dallaterra.com/producers | Southern Glazer's | Winebow | [PARTIAL] | All URLs return 4073-char placeholder page (site under construction). |
+| `empson` | Empson USA | https://empsonusa.com/ | (importer only) | — | [PARTIAL] | Playwright 2026-08-17 recovered portfolio as importer-only. |
+| `banfi` | Banfi Vintners | https://www.banfivintners.com/ | Southern Glazer's | Empire Merchants | [PARTIAL] | Site appears hijacked with Indonesian spam content. |
+| `terlato` | Terlato Wines International | https://www.terlatowines.com/ | Southern Glazer's | RNDC New York | [PARTIAL] | 403 Forbidden on all attempts. |
+| `stacole` | Stacole Fine Wines | https://www.stacole.com/ | Stacole Fine Wines | Unknown | [PARTIAL] | Domain appears hijacked with unrelated content. |
+| `prestige_bev` | Prestige Beverage Group | https://www.prestigebeverage.com/ | Various | Various | [PARTIAL] | Site shows news/events only — no producer portfolio accessible on any path. |
+| `billington` | Billington Wines | https://www.billingtonwines.com/ | (importer only) | — | [BLOCKED] | Playwright 2026-08-17 still 0. |
+| `vintage_point` | Vintage Point | https://www.vintagepoint.com/ | Southern Glazer's | Empire Merchants | [PARTIAL] | SSL connection timeout on all attempts. |
+| `haus_alpenz` | Haus Alpenz | https://www.hausalpenz.com/ | Southern Glazer's | Empire Merchants | [PARTIAL] | Redirects to alpenz.com which loops (301→301→...). |
+| `fruit_of_vines` | Fruit of the Vines | https://fruitofthevines.com/ | Various | Various | [PARTIAL] | SSL connection timeout on all attempts. |
+| `neal_rosenthal` | Neal Rosenthal Selections | https://www.madebyhand.net/ | Southern Glazer's | Empire Merchants | [PARTIAL] | All URLs return 114 chars (JS-only SPA). |
 
 ---
 
@@ -32,7 +73,7 @@ Scrape their producer portfolios directly. These give you confirmed FL distribut
 
 | source_id | Name | URL | Status | Notes |
 |---|---|---|---|---|
-| `sglazers_fl` | Southern Glazer's FL portfolio | https://www.southernglazers.com/wines | [DONE] | 29 producers added 2026-03-19. Site only shows top portfolio — not full 1,178. |
+| `sglazers_fl` | Southern Glazer's FL portfolio | https://www.southernglazers.com/wines | [BLOCKED] | Public site is a tiny slice. All previous FL SG rows were importer defaults and were nulled 2026-08-17. |
 | `rndc_fl` | RNDC Florida | https://www.rndc-usa.com/brands/wine | [DONE] | 0 extracted — JS-rendered brand grid |
 | `breakthru_fl` | Breakthru Beverage FL | https://www.breakthrubev.com/brands | [DONE] | 33 producers added 2026-03-19 via /brands/portfolio/ |
 | `winebow_fl` | Winebow FL | https://www.winebow.com/states/florida | [DONE] | 0 extracted — state page has no portfolio grid |

@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% block title %}Upload portfolio — WineRoutes{% endblock %}
+
+{% block content %}
+<div class="upload-wrap">
+  <h1>Ingest a reviewed book</h1>
+  <p class="lead">
+    Admin only. Users send lists to jonathan@agenthaus.io
+    (subject: new importer/distributor list). After you review the file,
+    ingest it here. This writes the reference table. Users cannot edit rows.
+  </p>
+
+  {% if not preview %}
+  <form method="POST" action="{{ url_for('views.upload_portfolio') }}" enctype="multipart/form-data">
+    <label for="org_type">This file is a</label>
+    <select name="org_type" id="org_type">
+      <option value="distributor">Florida distributor portfolio</option>
+      <option value="importer">Importer portfolio</option>
+    </select>
+
+    <label for="org_name">Organization name</label>
+    <input type="text" name="org_name" id="org_name" required
+           placeholder="ACE Wine and Spirits">
+
+    <label class="check">
+      <input type="checkbox" name="self_distributes">
+      This organization also distributes these wines in Florida (self-dist)
+    </label>
+
+    <label for="portfolio">File</label>
+    <input type="file" name="portfolio" id="portfolio" required
+           accept=".pdf,.csv,.tsv,.txt,.xlsx,.xlsm">
+
+    <button type="submit" class="btn">Preview names</button>
+  </form>
+  {% if parse_warnings %}
+  <p class="upload-meta">{{ parse_warnings | join(' ') }}</p>
+  {% endif %}
+  {% endif %}
+
+  {% if preview %}
+  <p class="upload-meta">
+    {{ preview.filename }} · {{ preview.source_format }} ·
+    {{ preview.names | length }} producers for
+    <strong>{{ preview.org_name }}</strong>
+    ({{ preview.org_type }}{% if preview.self_distributes %}, self-dist FL{% endif %})
+  </p>
+  {% if parse_warnings %}
+  <p class="upload-meta">{{ parse_warnings | join(' ') }}</p>
+  {% endif %}
+  <ol class="preview-list">
+    {% for name in preview.names %}
+    <li>{{ name }}</li>
+    {% endfor %}
+  </ol>
+  <form method="POST" action="{{ url_for('views.commit_upload') }}" style="display:inline;">
+    <input type="hidden" name="token" value="{{ preview.token }}">
+    <button type="submit" class="btn">Ingest {{ preview.names | length }} producers</button>
+  </form>
+  <a href="{{ url_for('views.upload_portfolio') }}" class="btn secondary">Cancel</a>
+  {% endif %}
+</div>
+{% endblock %}

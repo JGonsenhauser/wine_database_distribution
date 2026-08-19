@@ -1,0 +1,24 @@
+# Lessons
+
+- WineRoutes is a lookup guide, not a store. Users view importer + state distributor. They do not edit rows or see prices. New books come by email to jonathan@agenthaus.io, subject `new importer/distributor list`, then Jonathan reviews and admin-ingests.
+- Dual-state row count is not coverage. A FL row with a null or inferred Southern Glazer's name still counted as "covered."
+- `upsert_producer` never called `validate_producer_name`. One-off scripts each reinvented INSERT. New writes go through `wineroutes.store.write_candidates`.
+- Importer-default FL majors (SG / Breakthru) are the accuracy problem, not spelling variants. Do not invent those assignments from an importer book.
+- 958 "missing a state" is mostly 818 producers with **no distribution row** (identity expansion + junk), not 958 one-state routes.
+- `pyproject.toml` was still the Karpathy torch project. Deps live in the wine stack now.
+- Portfolio uploads must preview before commit. Single-word names are allowed only on human-confirmed books.
+- Florida first. Do not spend the next cycle on NY.
+- Generic HTML/Playwright extractors with `allow_single_word=True` will ingest nav chrome (`About Us`, `Logo`, `PORTFOLIO`). Confirm names from the page, or post-filter hard.
+- Zero FL Southern Glazer's rows came from southernglazers.com. Importer-default majors are not evidence.
+- FL brand-registrant 4011 names the importer/PASS, not the wholesaler. Never auto-assign a Florida distributor from that file.
+- An importer alias (`Skurnik Wines NY`) is still the same house. Where-to-buy must treat shared stems as self, or `/trade` pages assign the importer as the FL distributor.
+- `clear_low_evidence_fl_majors` must keep `fl_wheretobuy` rows. Wildman's Florida page naming Southern Glazer's is real evidence.
+- Jinja will escape `&#9650;` and show the entity. Use the real ▲ character.
+- Do not substring-match region aliases inside names. `Baden` inside `Badenhorst` assigned South Africa to Germany.
+- `Champagne` on a name is an appellation, not a house style. Strip it and put Champagne in `producer_region`.
+- Quoted cuvée + IGT/DOC/grape (`"Seta" Toscana IGT`) is a label, not a producer. `'A Vita` is an estate — keep it.
+- Do not invent country/region from the name. Page text or a stored region that maps to one country is evidence. Blank is better than a guess.
+- A spirit/sake sitemap slug can collide with a wine estate (`Pax`). Never delete a wine-book name because a beer/spirit slug matches.
+- Blank-country lookup must use a live search heading, not DuckDuckGo HTML (it returns empty). Fan out `web_search` agents per shard; write country only when the heading is a winery and names one country.
+- Region duplicates are spelling/Valley/accent twins only. Loire → Loire Valley is a merge. Chablis → Burgundy, Oregon → Willamette, Pomerol → Bordeaux, Sonoma Valley → Sonoma are not. When dropping an alias, UPDATE the producer onto the surviving region (merge the estate row if the same name already sits there).
+- Bordeaux commune lists must store Pauillac / Pomerol / Saint-Émilion, not generic Bordeaux. `write_candidates` COALESCE will not upgrade an existing "Bordeaux" row — a classified book has to overwrite the broader label. Match Ch. / Château / hyphen variants so Lafite is not inserted twice; keep Château Pétrus when the file says Petrus.

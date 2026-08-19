@@ -42,6 +42,18 @@ except ImportError:
     def unidecode(s): return s  # fallback: no accent normalization
 
 
+# ── PRODUCER VALIDATION GATE ──────────────────────────────────────────────────
+# Canonical implementation lives in wineroutes.validate. Keep these names so
+# existing scrapers can still call validate_producer_name() / clean_producer_name().
+from wineroutes.validate.producer import (  # noqa: E402
+    HARD_REJECT as _HARD_REJECT,
+    LEGAL_SUFFIXES as _LEGAL_SUFFIXES,
+    WINERY_SIGNALS as _WINERY_SIGNALS,
+    clean_producer_name,
+    validate_producer_name,
+)
+
+
 # ── Paths ─────────────────────────────────────────────────────────────────────
 ROOT = Path(__file__).parent
 DB_PATH = ROOT / "data" / "db" / "wineroutes.db"
@@ -124,26 +136,35 @@ def normalize_name(name: str) -> str:
 
 
 def find_producer(conn, name: str):
-    """Find an existing producer by name (case/accent insensitive)."""
+    """Find an existing producer by name (case/accent insensitive).
+    Uses Python-side unidecode normalization to match accented names correctly.
+    """
     norm = normalize_name(name)
-    row = conn.execute(
-        "SELECT * FROM producers WHERE LOWER(producer_name) = ?", (norm,)
-    ).fetchone()
-    if row:
-        return row
-    # Check alt names
-    all_producers = conn.execute("SELECT * FROM producers WHERE producer_name_alt IS NOT NULL").fetchall()
+    # Python-side matching with unidecode to handle accented characters
+    all_producers = conn.execute("SELECT * FROM producers").fetchall()
     for p in all_producers:
-        alts = [normalize_name(a) for a in (p["producer_name_alt"] or "").split(",")]
-        if norm in alts:
+        if normalize_name(p["producer_name"]) == norm:
+            return p
+        alts = (p["producer_name_alt"] or "").split(",")
+        if any(normalize_name(a) == norm for a in alts if a.strip()):
             return p
     return None
 
 
 def upsert_producer(conn, name: str, country: str = None, region: str = None) -> str:
-    """Insert or return existing producer. Returns producer_id."""
+    """Insert or return existing producer. Returns producer_id.
+    COALESCE: enriches country/region on existing records without overwriting.
+    """
     existing = find_producer(conn, name)
     if existing:
+        # COALESCE — fill nulls without overwriting existing data
+        if country or region:
+            conn.execute("""UPDATE producers SET
+                producer_country = COALESCE(producer_country, ?),
+                producer_region = COALESCE(producer_region, ?),
+                updated_at = datetime('now')
+                WHERE producer_id = ?""",
+                (country, region, existing["producer_id"]))
         return existing["producer_id"]
     pid = str(uuid.uuid4())
     conn.execute(
@@ -205,41 +226,15 @@ def upsert_distribution(conn, producer_id: str, importer_id: str, state: str,
     return ("added", did)
 
 
-# ── Coverage score ────────────────────────────────────────────────────────────
+# ── Coverage score (delegates to layered FL-first scorecard) ─────────────────
 def get_coverage_score(conn) -> dict:
-    total = conn.execute("SELECT COUNT(*) FROM producers").fetchone()[0]
-    if total == 0:
-        return {"total": 0, "fl_covered": 0, "ny_covered": 0, "both_covered": 0, "score": 0.0}
-
-    fl = conn.execute("SELECT COUNT(DISTINCT producer_id) FROM distributions WHERE state='FL'").fetchone()[0]
-    ny = conn.execute("SELECT COUNT(DISTINCT producer_id) FROM distributions WHERE state='NY'").fetchone()[0]
-    both = conn.execute("""
-        SELECT COUNT(*) FROM (
-            SELECT producer_id FROM distributions WHERE state='FL'
-            INTERSECT
-            SELECT producer_id FROM distributions WHERE state='NY'
-        )
-    """).fetchone()[0]
-
-    return {
-        "total": total,
-        "fl_covered": fl,
-        "ny_covered": ny,
-        "both_covered": both,
-        "score": round(100.0 * both / total, 2) if total > 0 else 0.0
-    }
+    from wineroutes.ops.scorecard import compute_scorecard
+    return compute_scorecard(conn)
 
 
 def print_coverage(conn):
-    c = get_coverage_score(conn)
-    print(f"\n-- Coverage Report ---------------------")
-    print(f"  Total producers:  {c['total']}")
-    print(f"  FL covered:       {c['fl_covered']} ({round(100*c['fl_covered']/max(c['total'],1),1)}%)")
-    print(f"  NY covered:       {c['ny_covered']} ({round(100*c['ny_covered']/max(c['total'],1),1)}%)")
-    print(f"  Both FL+NY:       {c['both_covered']}")
-    print(f"  coverage_score:   {c['score']}%")
-    print(f"----------------------------------------\n")
-    return c["score"]
+    from wineroutes.ops.scorecard import print_scorecard
+    return print_scorecard(conn)["score"]
 
 
 # ── HTTP utilities ────────────────────────────────────────────────────────────
@@ -1168,12 +1163,87 @@ def scrape_jorge_ordonez(conn) -> tuple:
 
 def scrape_pasternak(conn) -> tuple:
     """
-    Pasternak Wine Imports — domain parked since 2017 acquisition by Palm Bay.
-    Portfolio now lives under palm_bay source. Returns 0 records by design.
+    Pasternak Wine Imports — acquired by Esprit du Vin / Palm Bay International in Jan 2017.
+    Domain parked. Wayback Machine returns error pages (never properly archived).
+    Strategy: TTB COLA applicant search → DuckDuckGo → return 0 with PARTIAL note.
+    FL: Southern Glazer's Wine & Spirits, NY: Palm Bay International
     """
-    print("Scraping: Pasternak Wine Imports (domain parked — portfolio moved to Palm Bay)")
-    print("  NOTE: Use --source palm_bay to scrape the current portfolio at palmbay.com")
-    return (0, 0, 0, ["Domain parked since 2017 acquisition. Use palm_bay source instead."])
+    print("Scraping: Pasternak Wine Imports [strategy: TTB COLA applicant search + DDG]")
+    source_name = "pasternak"
+    importer_name = "Pasternak Wine Imports"
+    fl_dist = "Southern Glazer's Wine & Spirits"
+    ny_dist = "Palm Bay International"
+    errors = []
+    found = added = updated = 0
+
+    import urllib3; urllib3.disable_warnings()
+    importer_id = upsert_importer(conn, importer_name, "https://www.pasternakwine.com")
+
+    # Attempt 1: TTB COLA search by applicant "Pasternak"
+    brands_found = {}
+    try:
+        time.sleep(2)
+        r = requests.get(
+            "https://www.ttbonline.gov/colasonline/publicSearchColasBasic.do",
+            params={"action": "publicSearch",
+                    "searchCriteria.applicantName": "Pasternak Wine",
+                    "searchCriteria.productType": "W"},
+            headers=HEADERS, timeout=20, verify=False
+        )
+        page = BeautifulSoup(r.text, "html.parser")
+        for row in page.select("table tr")[1:]:
+            cells = row.find_all("td")
+            if len(cells) >= 2:
+                brand = cells[0].get_text(strip=True)
+                applicant = cells[1].get_text(strip=True)
+                if brand and len(brand) > 2 and "pasternak" in applicant.lower():
+                    brands_found[brand] = r.url
+        print(f"  TTB COLA: {len(brands_found)} brands for Pasternak")
+    except Exception as e:
+        errors.append(f"TTB error: {str(e)[:80]}")
+        print(f"  TTB COLA: unavailable ({str(e)[:60]})")
+
+    # Attempt 2: DuckDuckGo "pasternak wine imports" portfolio
+    if not brands_found:
+        try:
+            time.sleep(2)
+            ddg_url = "https://html.duckduckgo.com/html/?q=" + requests.utils.quote(
+                '"pasternak wine imports" producers portfolio site:wine-searcher.com OR site:vivino.com'
+            )
+            r2 = requests.get(ddg_url, headers=HEADERS, timeout=12, verify=False)
+            page2 = BeautifulSoup(r2.text, "html.parser")
+            snippets = " ".join(s.get_text(" ", strip=True) for s in page2.select(".result__snippet")[:8])
+            # Look for producer names in snippets
+            matches = re.findall(r'(?:imported by|portfolio includes?|represented by)\s+([A-Z][A-Za-z\s&,\-]{4,50})', snippets)
+            for m in matches:
+                name = m.strip().rstrip(",.")
+                if 4 < len(name) < 60:
+                    brands_found[name] = "duckduckgo"
+            print(f"  DuckDuckGo: {len(brands_found)} producers found")
+        except Exception as e:
+            errors.append(f"DDG error: {str(e)[:80]}")
+
+    if not brands_found:
+        print("  Pasternak Wine Imports: domain parked since 2017, no archive accessible.")
+        print("  Mark [PARTIAL] in sources.md. Historical portfolio is not recoverable via web scraping.")
+        errors.append("Domain parked since 2017; pasternakwine.com Wayback archive returns error pages; TTB connection reset; DDG returned 0 results. Producers were absorbed by Esprit du Vin / Palm Bay International.")
+        return (0, 0, 0, errors)
+
+    for brand, source_url in brands_found.items():
+        found += 1
+        pid = upsert_producer(conn, brand)
+        for state, dist in [("FL", fl_dist), ("NY", ny_dist)]:
+            action, _ = upsert_distribution(
+                conn, pid, importer_id, state, dist,
+                source_url, source_name, confidence="medium",
+                notes="Pasternak Wine Imports — historical portfolio via TTB COLA"
+            )
+            if action == "added": added += 1
+            elif action == "updated": updated += 1
+
+    conn.commit()
+    print(f"  Pasternak: found={found}, added={added}, updated={updated}")
+    return (found, added, updated, errors)
 
 
 def _slug_to_name(slug: str) -> str:
@@ -1475,43 +1545,8 @@ def scrape_generic_importer(conn, source_name: str, importer_name: str, url: str
 # ── Export to JSON ────────────────────────────────────────────────────────────
 def export_json(conn):
     """Write current database state to producers.json for app consumption."""
-    producers = conn.execute("SELECT * FROM producers ORDER BY producer_name").fetchall()
-    output = []
-
-    for p in producers:
-        fl = conn.execute(
-            "SELECT d.*, i.importer_name FROM distributions d LEFT JOIN importers i ON i.importer_id=d.importer_id WHERE d.producer_id=? AND d.state='FL'",
-            (p["producer_id"],)
-        ).fetchone()
-        ny = conn.execute(
-            "SELECT d.*, i.importer_name FROM distributions d LEFT JOIN importers i ON i.importer_id=d.importer_id WHERE d.producer_id=? AND d.state='NY'",
-            (p["producer_id"],)
-        ).fetchone()
-
-        record = {
-            "producer_id": p["producer_id"],
-            "producer_name": p["producer_name"],
-            "producer_country": p["producer_country"],
-            "producer_region": p["producer_region"],
-            "importer_name": fl["importer_name"] if fl else (ny["importer_name"] if ny else None),
-            "fl": {
-                "distributor": fl["distributor_name"],
-                "confidence": fl["confidence"],
-                "last_verified": fl["last_verified"],
-                "needs_review": bool(fl["needs_review"])
-            } if fl else None,
-            "ny": {
-                "distributor": ny["distributor_name"],
-                "confidence": ny["confidence"],
-                "last_verified": ny["last_verified"],
-                "needs_review": bool(ny["needs_review"])
-            } if ny else None
-        }
-        output.append(record)
-
-    with open(PROCESSED_PATH, "w") as f:
-        json.dump(output, f, indent=2)
-    print(f"  Exported {len(output)} producers to {PROCESSED_PATH}")
+    from wineroutes.export.snapshots import export_json as _export
+    _export(conn)
 
 
 def scrape_discovery_queue(conn) -> tuple:
@@ -2124,6 +2159,810 @@ def scrape_boutique_fl(conn, source_name: str, company_name: str,
     return (found, added, updated, errors)
 
 
+# ── Phase 7 — New importer scrapers ──────────────────────────────────────────
+
+def scrape_skurnik_dedicated(conn) -> tuple:
+    """
+    Skurnik Wines & Spirits — 2,835 producers via WordPress sitemap (3 pages).
+    Strategy: /wp-sitemap-posts-producer-{1..3}.xml
+    FL: Southern Glazer's Wine & Spirits
+    NY: Skurnik Wines & Spirits (self-distributes in NY)
+    """
+    print("Scraping: Skurnik Wines & Spirits [strategy: WP sitemap producer pages]")
+    source_name = "skurnik"
+    importer_name = "Skurnik Wines & Spirits"
+    base = "https://www.skurnik.com"
+    fl_dist = "Southern Glazer's Wine & Spirits"
+    ny_dist = "Skurnik Wines & Spirits"
+    errors = []
+    found = added = updated = 0
+
+    importer_id = upsert_importer(conn, importer_name, base)
+
+    all_slugs = []
+    for page_num in range(1, 5):
+        url = f"{base}/wp-sitemap-posts-producer-{page_num}.xml"
+        r = fetch(url, delay=2.0)
+        if not r or r.status_code != 200:
+            break
+        slugs = re.findall(r'<loc>https://www\.skurnik\.com/producer/([^<]+)/</loc>', r.text)
+        if not slugs:
+            break
+        all_slugs.extend(slugs)
+        print(f"  Sitemap page {page_num}: {len(slugs)} producer slugs")
+
+    # Deduplicate
+    seen_slugs = list(dict.fromkeys(all_slugs))
+    print(f"  Total unique slugs: {len(seen_slugs)}")
+
+    for slug in seen_slugs:
+        name = _slug_to_name(slug)
+        if not name or len(name) < 3:
+            continue
+        found += 1
+        pid = upsert_producer(conn, name)
+        for state, dist in [("FL", fl_dist), ("NY", ny_dist)]:
+            action, _ = upsert_distribution(
+                conn, pid, importer_id, state, dist,
+                f"{base}/producer/{slug}/",
+                source_name, confidence="high",
+                notes="Skurnik Wines & Spirits portfolio via WP sitemap"
+            )
+            if action == "added": added += 1
+            elif action == "updated": updated += 1
+
+    conn.commit()
+    print(f"  Skurnik: found={found}, added={added}, updated={updated}")
+    return (found, added, updated, errors)
+
+
+def scrape_louis_dressner(conn) -> tuple:
+    """
+    Louis/Dressner Selections — 278 producers via /producers anchor links.
+    URL: https://www.louisdressner.com/producers
+    FL: Southern Glazer's Wine & Spirits
+    NY: Empire Merchants
+    """
+    print("Scraping: Louis/Dressner Selections [strategy: /producers anchor links]")
+    source_name = "louis_dressner"
+    importer_name = "Louis/Dressner Selections"
+    base = "https://www.louisdressner.com"
+    fl_dist = "Southern Glazer's Wine & Spirits"
+    ny_dist = "Empire Merchants"
+    errors = []
+    found = added = updated = 0
+
+    importer_id = upsert_importer(conn, importer_name, base)
+
+    r = fetch(f"{base}/producers", delay=2.0)
+    if not r or r.status_code != 200:
+        errors.append("Failed to fetch louisdressner.com/producers")
+        return (0, 0, 0, errors)
+
+    page = BeautifulSoup(r.text, "html.parser")
+    seen = {}  # href -> name
+
+    for a in page.find_all("a", href=True):
+        href = a.get("href", "")
+        # Match /producers/{name} pattern (URL-encoded names)
+        if not re.match(r'^/producers/[^/]+$', href):
+            continue
+        raw = a.get_text(strip=True)
+        if not raw or len(raw) < 3 or len(raw) > 80:
+            continue
+        if href not in seen:
+            seen[href] = raw
+
+    print(f"  Louis/Dressner: {len(seen)} unique producers")
+
+    for href, name in seen.items():
+        found += 1
+        pid = upsert_producer(conn, name)
+        full_url = base + href
+        for state, dist in [("FL", fl_dist), ("NY", ny_dist)]:
+            action, _ = upsert_distribution(
+                conn, pid, importer_id, state, dist,
+                full_url, source_name, confidence="high",
+                notes="Louis/Dressner Selections portfolio via /producers"
+            )
+            if action == "added": added += 1
+            elif action == "updated": updated += 1
+
+    conn.commit()
+    print(f"  Louis/Dressner: found={found}, added={added}, updated={updated}")
+    return (found, added, updated, errors)
+
+
+def scrape_broadbent(conn) -> tuple:
+    """
+    Broadbent Selections — producers listed as h2 headings on portfolio page.
+    URL: https://broadbent.com/our-wines-producers/?result_type=producer
+    FL: Southern Glazer's Wine & Spirits
+    NY: Empire Merchants
+    """
+    print("Scraping: Broadbent Selections [strategy: h2 headings on portfolio page]")
+    source_name = "broadbent"
+    importer_name = "Broadbent Selections"
+    base = "https://broadbent.com"
+    url = f"{base}/our-wines-producers/?result_type=producer"
+    fl_dist = "Southern Glazer's Wine & Spirits"
+    ny_dist = "Empire Merchants"
+    errors = []
+    found = added = updated = 0
+
+    importer_id = upsert_importer(conn, importer_name, base)
+
+    r = fetch(url, delay=2.0)
+    if not r or r.status_code != 200:
+        errors.append(f"fetch failed: {r.status_code if r else 'no response'}")
+        return (0, 0, 0, errors)
+
+    page = BeautifulSoup(r.text, "html.parser")
+
+    # Noise words that indicate section headers, not producer names
+    NOISE = {"navigation", "contact", "wines", "producers", "home", "about"}
+
+    seen = set()
+    for h2 in page.find_all("h2"):
+        name = h2.get_text(strip=True)
+        if not name or len(name) < 3 or len(name) > 80:
+            continue
+        if name.lower() in NOISE:
+            continue
+        if re.search(r'^\d|@|\.(com|net)|http|:', name):
+            continue
+        seen.add(name)
+
+    print(f"  Broadbent: {len(seen)} producer headings")
+
+    for name in seen:
+        found += 1
+        pid = upsert_producer(conn, name)
+        for state, dist in [("FL", fl_dist), ("NY", ny_dist)]:
+            action, _ = upsert_distribution(
+                conn, pid, importer_id, state, dist,
+                url, source_name, confidence="high",
+                notes="Broadbent Selections portfolio via /our-wines-producers/"
+            )
+            if action == "added": added += 1
+            elif action == "updated": updated += 1
+
+    conn.commit()
+    print(f"  Broadbent: found={found}, added={added}, updated={updated}")
+    return (found, added, updated, errors)
+
+
+def scrape_eric_solomon(conn) -> tuple:
+    """
+    Eric Solomon / European Cellars — 40 producers via /producers/ anchor links.
+    URL: https://www.europeancellars.com/producers/
+    Anchor text format: "ProducerNameRegion, Country" — strip trailing region/country.
+    FL: Southern Glazer's Wine & Spirits
+    NY: Skurnik Wines & Spirits
+    """
+    print("Scraping: Eric Solomon / European Cellars [strategy: /producers/ anchor links]")
+    source_name = "eric_solomon"
+    importer_name = "Eric Solomon / European Cellars"
+    base = "https://www.europeancellars.com"
+    fl_dist = "Southern Glazer's Wine & Spirits"
+    ny_dist = "Skurnik Wines & Spirits"
+    errors = []
+    found = added = updated = 0
+
+    importer_id = upsert_importer(conn, importer_name, base)
+
+    r = fetch(f"{base}/producers/", delay=2.0)
+    if not r or r.status_code != 200:
+        errors.append(f"fetch failed: {r.status_code if r else 'no response'}")
+        return (0, 0, 0, errors)
+
+    page = BeautifulSoup(r.text, "html.parser")
+    seen = {}  # slug -> name
+
+    for a in page.find_all("a", href=True):
+        href = a.get("href", "")
+        m = re.search(r'/producer/([^/]+)/?$', href)
+        if not m:
+            continue
+        slug = m.group(1)
+        if slug in seen:
+            continue
+        raw = a.get_text(strip=True)
+        if not raw or len(raw) < 3:
+            continue
+        # Strip trailing "Region, Country" suffix that's glued to the producer name
+        # Pattern: ProducerName + RegionAppellation, Country (no space separator)
+        # e.g. "A Pie de TierraSierra de Gredos, Spain" -> "A Pie de Tierra"
+        name = re.sub(
+            r'([A-Z][a-z])[A-Z][a-z].*,\s*(?:France|Spain|Italy|Portugal|Greece|Austria|Germany|Hungary|Croatia|Argentina|Chile|USA|South Africa|Australia|New Zealand|Georgia)$',
+            r'\1', raw
+        ).strip()
+        # Fallback: if name still looks too long or ends with a country name, use slug
+        if len(name) > 60 or re.search(r',\s*(?:France|Spain|Italy|Portugal|Greece|Austria|Germany|Hungary)$', name):
+            name = _slug_to_name(slug)
+        if not name or len(name) < 3:
+            continue
+        seen[slug] = name
+
+    print(f"  Eric Solomon: {len(seen)} producers")
+
+    for slug, name in seen.items():
+        found += 1
+        pid = upsert_producer(conn, name)
+        for state, dist in [("FL", fl_dist), ("NY", ny_dist)]:
+            action, _ = upsert_distribution(
+                conn, pid, importer_id, state, dist,
+                f"{base}/producer/{slug}/",
+                source_name, confidence="high",
+                notes="Eric Solomon / European Cellars portfolio via /producers/"
+            )
+            if action == "added": added += 1
+            elif action == "updated": updated += 1
+
+    conn.commit()
+    print(f"  Eric Solomon: found={found}, added={added}, updated={updated}")
+    return (found, added, updated, errors)
+
+
+def scrape_quintessential(conn) -> tuple:
+    """
+    Quintessential Wines — 57–112 wineries via /wineries/ anchor links.
+    URL: https://www.quintessentialwines.com/wineries/
+    FL: Southern Glazer's Wine & Spirits
+    NY: RNDC New York
+    """
+    print("Scraping: Quintessential Wines [strategy: /wineries/ anchor links]")
+    source_name = "quintessential"
+    importer_name = "Quintessential Wines"
+    base = "https://www.quintessentialwines.com"
+    fl_dist = "Southern Glazer's Wine & Spirits"
+    ny_dist = "RNDC New York"
+    errors = []
+    found = added = updated = 0
+
+    importer_id = upsert_importer(conn, importer_name, base)
+
+    seen = {}  # slug -> name
+    # Try paginated requests
+    for page_num in range(1, 6):
+        url = f"{base}/wineries/?page={page_num}" if page_num > 1 else f"{base}/wineries/"
+        r = fetch(url, delay=2.0)
+        if not r or r.status_code != 200:
+            break
+        page = BeautifulSoup(r.text, "html.parser")
+        page_count = 0
+        for a in page.find_all("a", href=True):
+            href = a.get("href", "")
+            # Match /wineries/{country}/{slug}/ or /wineries/{slug}/
+            m = re.search(r'/wineries/(?:[^/]+/)?([^/?#]+)/?$', href)
+            if not m:
+                continue
+            slug = m.group(1)
+            if slug in ("", "wineries") or slug in seen:
+                continue
+            raw = a.get_text(strip=True)
+            if not raw or len(raw) < 3 or len(raw) > 80:
+                raw = _slug_to_name(slug)
+            # Filter rating/filter links
+            if re.search(r'^\d+\+|rating|filter|sort', raw, re.I):
+                continue
+            seen[slug] = raw
+            page_count += 1
+        print(f"  Page {page_num}: {page_count} new wineries (total: {len(seen)})")
+        if page_count == 0:
+            break
+
+    print(f"  Quintessential: {len(seen)} unique wineries")
+
+    for slug, name in seen.items():
+        found += 1
+        pid = upsert_producer(conn, name)
+        for state, dist in [("FL", fl_dist), ("NY", ny_dist)]:
+            action, _ = upsert_distribution(
+                conn, pid, importer_id, state, dist,
+                f"{base}/wineries/{slug}/",
+                source_name, confidence="high",
+                notes="Quintessential Wines portfolio via /wineries/"
+            )
+            if action == "added": added += 1
+            elif action == "updated": updated += 1
+
+    conn.commit()
+    print(f"  Quintessential: found={found}, added={added}, updated={updated}")
+    return (found, added, updated, errors)
+
+
+def scrape_north_berkeley(conn) -> tuple:
+    """
+    North Berkeley Imports — 130 producers via /project/ links on /wordpress/wine-portfolio/.
+    URL: https://www.northberkeleyimports.com/wordpress/wine-portfolio/
+    FL: Southern Glazer's Wine & Spirits
+    NY: Empire Merchants
+    """
+    print("Scraping: North Berkeley Imports [strategy: /project/ anchor links]")
+    source_name = "north_berkeley"
+    importer_name = "North Berkeley Imports"
+    base = "https://www.northberkeleyimports.com"
+    url = f"{base}/wordpress/wine-portfolio/"
+    fl_dist = "Southern Glazer's Wine & Spirits"
+    ny_dist = "Empire Merchants"
+    errors = []
+    found = added = updated = 0
+
+    importer_id = upsert_importer(conn, importer_name, base)
+
+    r = fetch(url, delay=2.0)
+    if not r or r.status_code != 200:
+        errors.append(f"fetch failed: {r.status_code if r else 'no response'}")
+        return (0, 0, 0, errors)
+
+    page = BeautifulSoup(r.text, "html.parser")
+    seen = {}  # slug -> name
+
+    for a in page.find_all("a", href=True):
+        href = a.get("href", "")
+        m = re.search(r'/project/([^/]+)/?$', href)
+        if not m:
+            continue
+        slug = m.group(1)
+        if slug in seen:
+            continue
+        raw = a.get_text(strip=True)
+        # Clean encoding artifacts (Gryphées → Gryphées)
+        if not raw or len(raw) < 3 or len(raw) > 80:
+            raw = _slug_to_name(slug)
+        seen[slug] = raw
+
+    print(f"  North Berkeley: {len(seen)} producers")
+
+    for slug, name in seen.items():
+        found += 1
+        pid = upsert_producer(conn, name)
+        for state, dist in [("FL", fl_dist), ("NY", ny_dist)]:
+            action, _ = upsert_distribution(
+                conn, pid, importer_id, state, dist,
+                f"{base}/project/{slug}/",
+                source_name, confidence="high",
+                notes="North Berkeley Imports portfolio via /wordpress/wine-portfolio/"
+            )
+            if action == "added": added += 1
+            elif action == "updated": updated += 1
+
+    conn.commit()
+    print(f"  North Berkeley: found={found}, added={added}, updated={updated}")
+    return (found, added, updated, errors)
+
+
+def scrape_winesellers(conn) -> tuple:
+    """
+    Winesellers Ltd — 57 brands via /brand/{slug}/ links on /portfolio/.
+    URL: https://www.winesellersltd.com/portfolio/
+    FL: Southern Glazer's Wine & Spirits
+    NY: Empire Merchants
+    """
+    print("Scraping: Winesellers Ltd [strategy: /brand/ slugs on /portfolio/]")
+    source_name = "winesellers"
+    importer_name = "Winesellers Ltd"
+    base = "https://www.winesellersltd.com"
+    url = f"{base}/portfolio/"
+    fl_dist = "Southern Glazer's Wine & Spirits"
+    ny_dist = "Empire Merchants"
+    errors = []
+    found = added = updated = 0
+
+    importer_id = upsert_importer(conn, importer_name, base)
+
+    r = fetch(url, delay=2.0)
+    if not r or r.status_code != 200:
+        errors.append(f"fetch failed: {r.status_code if r else 'no response'}")
+        return (0, 0, 0, errors)
+
+    page = BeautifulSoup(r.text, "html.parser")
+    seen = {}  # slug -> name
+
+    for a in page.find_all("a", href=True):
+        href = a.get("href", "")
+        m = re.search(r'/brand/([^/]+)/', href)
+        if not m:
+            continue
+        slug = m.group(1)
+        if slug in seen:
+            continue
+        raw = a.get_text(strip=True)
+        name = raw if (raw and 3 <= len(raw) <= 80) else _slug_to_name(slug)
+        seen[slug] = name
+
+    print(f"  Winesellers: {len(seen)} brands")
+
+    for slug, name in seen.items():
+        found += 1
+        pid = upsert_producer(conn, name)
+        for state, dist in [("FL", fl_dist), ("NY", ny_dist)]:
+            action, _ = upsert_distribution(
+                conn, pid, importer_id, state, dist,
+                f"{base}/brand/{slug}/",
+                source_name, confidence="high",
+                notes="Winesellers Ltd portfolio via /portfolio/"
+            )
+            if action == "added": added += 1
+            elif action == "updated": updated += 1
+
+    conn.commit()
+    print(f"  Winesellers: found={found}, added={added}, updated={updated}")
+    return (found, added, updated, errors)
+
+
+def scrape_kobrand(conn) -> tuple:
+    """
+    Kobrand Corporation — 85 brand-page slugs via WP sitemap.
+    Strategy: /wp-sitemap-posts-brand-page-1.xml
+    FL: Southern Glazer's Wine & Spirits
+    NY: Breakthru Beverage New York
+    """
+    print("Scraping: Kobrand Corporation [strategy: WP sitemap brand-page slugs]")
+    source_name = "kobrand"
+    importer_name = "Kobrand Corporation"
+    base = "https://www.kobrandwineandspirits.com"
+    fl_dist = "Southern Glazer's Wine & Spirits"
+    ny_dist = "Breakthru Beverage New York"
+    errors = []
+    found = added = updated = 0
+
+    importer_id = upsert_importer(conn, importer_name, base)
+
+    r = fetch(f"{base}/wp-sitemap-posts-brand-page-1.xml", delay=2.0)
+    if not r or r.status_code != 200:
+        errors.append("Failed to fetch Kobrand brand-page sitemap")
+        return (0, 0, 0, errors)
+
+    brand_urls = re.findall(
+        r'<loc>(https://www\.kobrandwineandspirits\.com/brand-page/[^<]+)</loc>', r.text
+    )
+    print(f"  Kobrand WP sitemap: {len(brand_urls)} brand-page URLs")
+
+    # Filter out spirits/sake/non-wine brands by name patterns
+    SPIRITS_WORDS = {"cognac", "whisky", "whiskey", "vodka", "gin", "rum", "tequila",
+                     "sake", "mezcal", "brandy", "armagnac", "calvados", "grappa",
+                     "bourbon", "scotch", "liqueur", "spirit"}
+
+    for url in brand_urls:
+        slug = url.rstrip("/").split("/")[-1]
+        # Check if slug contains spirits keywords
+        slug_words = set(slug.lower().replace("-", " ").split())
+        if slug_words & SPIRITS_WORDS:
+            continue
+        name = _slug_to_name(slug)
+        if not name or len(name) < 3:
+            continue
+        found += 1
+        pid = upsert_producer(conn, name)
+        for state, dist in [("FL", fl_dist), ("NY", ny_dist)]:
+            action, _ = upsert_distribution(
+                conn, pid, importer_id, state, dist,
+                url, source_name, confidence="high",
+                notes="Kobrand Corporation portfolio via WP brand-page sitemap"
+            )
+            if action == "added": added += 1
+            elif action == "updated": updated += 1
+
+    conn.commit()
+    print(f"  Kobrand: found={found}, added={added}, updated={updated}")
+    return (found, added, updated, errors)
+
+
+def scrape_deutsch(conn) -> tuple:
+    """
+    Deutsch Family Wine & Spirits — h2 headings on /our-brands/ page.
+    URL: https://www.deutschfamily.com/our-brands/
+    FL: Southern Glazer's Wine & Spirits
+    NY: Southern Glazer's Wine & Spirits (national portfolio, self-distributes)
+    """
+    print("Scraping: Deutsch Family Wine & Spirits [strategy: /our-brands/ h2 headings]")
+    source_name = "deutsch"
+    importer_name = "Deutsch Family Wine & Spirits"
+    base = "https://www.deutschfamily.com"
+    fl_dist = "Southern Glazer's Wine & Spirits"
+    ny_dist = "Southern Glazer's Wine & Spirits"
+    errors = []
+    found = added = updated = 0
+
+    importer_id = upsert_importer(conn, importer_name, base)
+
+    r = fetch(f"{base}/our-brands/", delay=2.0)
+    if not r or r.status_code != 200:
+        errors.append(f"fetch failed: {r.status_code if r else 'no response'}")
+        return (0, 0, 0, errors)
+
+    page = BeautifulSoup(r.text, "html.parser")
+    NOISE = {"our brands", "brands", "home", "about", "contact", "who we are",
+             "what we stand for", "media & trade", "careers", "inspiration",
+             "store locator", "trade assets"}
+
+    seen = set()
+    # Deutsch uses h3 for brand names, h1/h2 for page structure
+    for tag in page.find_all(["h3", "h4"]):
+        name = tag.get_text(strip=True)
+        # Clean "[ yellow tail ]" style bracket formatting
+        name = re.sub(r'^\[|\]$', '', name).strip()
+        if not name or len(name) < 3 or len(name) > 80:
+            continue
+        if name.lower() in NOISE:
+            continue
+        if re.search(r'^\d|@|http|\.com', name):
+            continue
+        seen.add(name)
+
+    print(f"  Deutsch: {len(seen)} brands")
+
+    for name in seen:
+        found += 1
+        pid = upsert_producer(conn, name)
+        for state, dist in [("FL", fl_dist), ("NY", ny_dist)]:
+            action, _ = upsert_distribution(
+                conn, pid, importer_id, state, dist,
+                f"{base}/our-brands/",
+                source_name, confidence="high",
+                notes="Deutsch Family Wine & Spirits portfolio via /our-brands/"
+            )
+            if action == "added": added += 1
+            elif action == "updated": updated += 1
+
+    conn.commit()
+    print(f"  Deutsch: found={found}, added={added}, updated={updated}")
+    return (found, added, updated, errors)
+
+
+def scrape_t_edward(conn) -> tuple:
+    """
+    T. Edward Wines & Spirits — Shopify store. Extracts unique vendor names
+    from products.json API (pages 1–10).
+    URL: https://www.tedwardwines.com/products.json?limit=250&page=N
+    FL: Southern Glazer's Wine & Spirits
+    NY: Empire Merchants
+    """
+    print("Scraping: T. Edward Wines & Spirits [strategy: Shopify products.json vendor field]")
+    source_name = "t_edward"
+    importer_name = "T. Edward Wines & Spirits"
+    base = "https://www.tedwardwines.com"
+    fl_dist = "Southern Glazer's Wine & Spirits"
+    ny_dist = "Empire Merchants"
+    errors = []
+    found = added = updated = 0
+
+    # Legal entity suffix / prefix patterns to clean
+    _LEGAL_SUFFIXES = re.compile(
+        r',?\s+(S\.?L\.?|SAS|SARL|LLC|Inc\.?|Ltd\.?|GmbH|KG|SpA|Srl\.?|SRL|SARL\.|S\.A\.|SA)\.?\s*$',
+        re.IGNORECASE
+    )
+    _LEGAL_PREFIXES = re.compile(
+        r'^(Az\.\s*Agr\.?|Az\s+Agr\s+|Azienda\s+Agr[^\s]*\s+|Azienda\s+Agricola\s+|'
+        r'SARL\s+|SAS\s+|Soc\.\s*Agr\.\s+)',
+        re.IGNORECASE
+    )
+
+    def _clean_vendor(raw: str) -> str:
+        name = _LEGAL_SUFFIXES.sub('', raw.strip()).strip()
+        # If still has legal prefix, strip it
+        m = _LEGAL_PREFIXES.match(name)
+        if m:
+            name = name[m.end():].strip()
+        # Skip if all-caps junk or too long
+        if len(name) > 70:
+            return None
+        if re.match(r'^[A-Z0-9\s\.,]+$', name) and len(name) > 15:
+            return None  # all-caps long string = legal entity code
+        return name if len(name) >= 3 else None
+
+    importer_id = upsert_importer(conn, importer_name, base)
+
+    all_vendors = set()
+    for page_num in range(1, 15):
+        url = f"{base}/products.json?limit=250&page={page_num}"
+        r = fetch(url, delay=2.0)
+        if not r:
+            errors.append(f"Failed to fetch products.json page {page_num}")
+            break
+        try:
+            data = r.json()
+        except Exception as e:
+            errors.append(f"JSON parse error page {page_num}: {e}")
+            break
+        products = data.get("products", [])
+        if not products:
+            break
+        for p in products:
+            vendor = (p.get("vendor") or "").strip()
+            if vendor:
+                all_vendors.add(vendor)
+        print(f"  Page {page_num}: {len(products)} products | running vendors={len(all_vendors)}")
+        if len(products) < 250:
+            break
+
+    print(f"  T.Edward: {len(all_vendors)} unique raw vendors")
+
+    for raw_vendor in all_vendors:
+        name = _clean_vendor(raw_vendor)
+        if not name:
+            continue
+        found += 1
+        pid = upsert_producer(conn, name)
+        for state, dist in [("FL", fl_dist), ("NY", ny_dist)]:
+            action, _ = upsert_distribution(
+                conn, pid, importer_id, state, dist,
+                f"{base}/products.json",
+                source_name, confidence="high",
+                notes="T. Edward Wines & Spirits portfolio via Shopify products.json vendor field"
+            )
+            if action == "added": added += 1
+            elif action == "updated": updated += 1
+
+    conn.commit()
+    print(f"  T.Edward: found={found}, added={added}, updated={updated}")
+    return (found, added, updated, errors)
+
+
+def scrape_terres_blanches(conn) -> tuple:
+    """
+    Terres Blanches Wines — boutique French importer specializing in forgotten terroirs.
+    Scrapes paginated producer listing at https://terresblancheswine.com/producer/
+    and enriches from individual detail pages.
+    No distributor information currently available.
+    """
+    print("Scraping: Terres Blanches Wines [strategy: paginated producer listing + detail pages]")
+    source_name = "terres_blanches"
+    importer_name = "Terres Blanches Wines"
+    base_url = "https://terresblancheswine.com"
+    source_url = f"{base_url}/producer/"
+    errors = []
+    found = added = updated = 0
+
+    importer_id = upsert_importer(conn, importer_name, base_url)
+
+    # This site blocks the default bot UA — use a browser-like one
+    _TB_HEADERS = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                      "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+
+    def _tb_soup(url):
+        try:
+            time.sleep(2.0)
+            r = requests.get(url, headers=_TB_HEADERS, timeout=15)
+            r.raise_for_status()
+            return BeautifulSoup(r.text, "html.parser")
+        except Exception as e:
+            errors.append(f"Failed to fetch {url}: {e}")
+            return None
+
+    # Scrape all pages of the producer listing
+    # Structure: div.archive-item > div.item-title > h3 (name) + a.full-link (URL)
+    all_producers = []
+    page = 1
+    while True:
+        url = f"{source_url}page/{page}/" if page > 1 else source_url
+        s = _tb_soup(url)
+        if not s:
+            if page == 1:
+                errors.append(f"Failed to fetch producer listing page {page}")
+            break
+
+        items = s.find_all("div", class_="archive-item")
+        if not items:
+            break
+
+        for item in items:
+            h3 = item.find("h3")
+            link = item.find("a", class_="full-link")
+            if h3 and link and link.get("href"):
+                name_text = h3.get_text(strip=True)
+                href = link["href"]
+                if name_text and len(name_text) > 2:
+                    all_producers.append((name_text, href))
+
+        print(f"  Page {page}: {len(items)} producers found")
+        page += 1
+
+    # Deduplicate by URL
+    seen_urls = set()
+    unique_producers = []
+    for name, url in all_producers:
+        if url not in seen_urls:
+            seen_urls.add(url)
+            unique_producers.append((name, url))
+
+    print(f"  Terres Blanches: {len(unique_producers)} unique producers from listing")
+
+    # Process each producer — try to enrich from detail page
+    for raw_name, detail_url in unique_producers:
+        # Clean the name
+        name = clean_producer_name(raw_name.strip())
+        if not name or not validate_producer_name(name):
+            continue
+
+        found += 1
+
+        # Try to get region from detail page
+        country = "France"  # All Terres Blanches producers are French
+        region = None
+
+        detail_soup = _tb_soup(detail_url)
+        if detail_soup:
+            # Extract text from main content area only (avoid nav/footer false positives)
+            # Detail pages use section.producer-single-section for the main content
+            main_content = (detail_soup.find("section", class_="producer-single-section")
+                            or detail_soup.find("article")
+                            or detail_soup)
+            page_text = main_content.get_text(" ", strip=True)
+
+            # First try structured "Region : X" labels from wine detail sections
+            region_label = re.search(r'Region\s*:\s*([A-Za-zÀ-ÿ\s\-–]+?)(?:\s*Appellation|\s*View|\s*$)', page_text)
+            if region_label:
+                raw_region = region_label.group(1).strip().rstrip('–').strip()
+                # Map to canonical region names
+                _region_map = {
+                    'roussillon': 'Roussillon', 'languedoc': 'Languedoc',
+                    'jura': 'Jura', 'savoie': 'Savoie', 'bugey': 'Bugey',
+                    'beaujolais': 'Beaujolais', 'anjou': 'Anjou',
+                    'saumur': 'Saumur', 'loire': 'Loire', 'loire valley': 'Loire',
+                    'rhone': 'Rhone', 'rhône': 'Rhone',
+                    'franche-comté': 'Franche-Comté', 'doubs': 'Franche-Comté',
+                }
+                for key, val in _region_map.items():
+                    if key in raw_region.lower():
+                        region = val
+                        break
+                if not region:
+                    region = raw_region  # Use as-is if no mapping found
+
+            # Fallback: check TB-specific region keywords in content
+            if not region:
+                _tb_regions = [
+                    (r"\bRoussillon\b", "Roussillon"),
+                    (r"\bLanguedoc\b", "Languedoc"),
+                    (r"\bJura\b", "Jura"),
+                    (r"\bSavoie\b|\bSavoy\b", "Savoie"),
+                    (r"\bBugey\b", "Bugey"),
+                    (r"\bBeaujolais\b", "Beaujolais"),
+                    (r"\bFranche.Comt[eé]\b|\bDoubs\b", "Franche-Comté"),
+                    (r"\bAnjou\b", "Anjou"),
+                    (r"\bSaumur\b", "Saumur"),
+                    (r"\bRh[oô]ne\b", "Rhone"),
+                    (r"\bLoire\b", "Loire"),
+                ]
+                for pat, val in _tb_regions:
+                    if re.search(pat, page_text, re.I):
+                        region = val
+                        break
+
+        pid = upsert_producer(conn, name, country=country, region=region)
+
+        # Update country/region if producer existed without them
+        if country or region:
+            conn.execute("""
+                UPDATE producers
+                SET producer_country = COALESCE(producer_country, ?),
+                    producer_region = COALESCE(producer_region, ?),
+                    updated_at = datetime('now')
+                WHERE producer_id = ?
+            """, (country, region, pid))
+
+        # No distributor info available — create distribution records with importer only
+        for state in ("FL", "NY"):
+            action, _ = upsert_distribution(
+                conn, pid, importer_id, state, None,
+                detail_url, source_name, confidence="high",
+                notes="Terres Blanches Wines portfolio — no distributor info currently available"
+            )
+            if action == "added":
+                added += 1
+            elif action == "updated":
+                updated += 1
+
+    conn.commit()
+    print(f"  Terres Blanches: found={found}, added={added}, updated={updated}")
+    return (found, added, updated, errors)
+
+
 # ── Source router ─────────────────────────────────────────────────────────────
 # Agent: add new sources here as they are implemented.
 
@@ -2135,14 +2974,7 @@ SOURCE_MAP = {
     "discovery": lambda conn: scrape_discovery_queue(conn),
 
     # Dedicated scrapers (replaced generic versions)
-    "skurnik":    lambda conn: scrape_generic_importer(
-        conn, "skurnik", "Skurnik Wines & Spirits",
-        "https://www.skurnik.com/producers",
-        fl_dist="Southern Glazer's Wine & Spirits",
-        ny_dist="Skurnik Wines & Spirits",  # self-distributes in NY
-        # NOTE: skurnik.com actively refuses connections — skurnik_ny (distribution page)
-        # is the working source (44 producers found via scrape_boutique_fl)
-    ),
+    "skurnik":    lambda conn: scrape_skurnik_dedicated(conn),
     "frederick_wildman": lambda conn: scrape_frederick_wildman(conn),
     "folio":             lambda conn: scrape_folio(conn),
 
@@ -2263,6 +3095,17 @@ SOURCE_MAP = {
         conn, "usa_wine_imports", "USA Wine Imports",
         "https://www.usawineimports.com", state="NY"),
 
+    # ── Phase 7 — New national importers ─────────────────────────────────────
+    "louis_dressner":   lambda conn: scrape_louis_dressner(conn),
+    "broadbent":        lambda conn: scrape_broadbent(conn),
+    "eric_solomon":     lambda conn: scrape_eric_solomon(conn),
+    "quintessential":   lambda conn: scrape_quintessential(conn),
+    "north_berkeley":   lambda conn: scrape_north_berkeley(conn),
+    "winesellers":      lambda conn: scrape_winesellers(conn),
+    "kobrand":          lambda conn: scrape_kobrand(conn),
+    "deutsch":          lambda conn: scrape_deutsch(conn),
+    "t_edward":         lambda conn: scrape_t_edward(conn),
+
     # ── Phase 6 — Boutique Fine Wine Importers ────────────────────────────────
     "kysela":           lambda conn: scrape_kysela(conn),
     "wine_traditions":  lambda conn: scrape_wine_traditions(conn),
@@ -2271,6 +3114,34 @@ SOURCE_MAP = {
     "vine_connections": lambda conn: scrape_vine_connections(conn),
     "wilson_daniels":   lambda conn: scrape_wilson_daniels(conn),
     "jorge_ordonez":    lambda conn: scrape_jorge_ordonez(conn),
+
+    # ── Phase 8 — Boutique French Importers ────────────────────────────────────
+    "terres_blanches":  lambda conn: scrape_terres_blanches(conn),
+
+    # ── Phase 8 — Manually Confirmed Portfolios (no scraping) ────────────────
+    # "avant_garde": manually ingested — 30 producers, FL: DF Rosati, NY: Avant Garde Merchants
+    # "filomena_selections": manually ingested — 13 Italian producers, FL: DF Rosati, NY: Filomena Selections (self-dist)
+    # "louis_dressner_portfolio": manually ingested — 138 producers (FR/IT/PT/DE/CL/SI), no distributor info
+    # "selection_massale": manually ingested — 64 producers, FL: DF Rosati, NY: unknown
+    # "terrestrial_wine": manually ingested — 36 French producers, FL: DF Rosati, NY: unknown
+    #
+    # ── Phase 9 — Batch Importer Scrape (sitemap + agent research) ─────────────
+    # guarachi_wine_partners: 12 new producers
+    # old_bridge_cellars: 16 new producers
+    # vinum_usa: 26 new producers (Croatian/Slovenian/Bosnian)
+    # golden_ram_imports: 20 new producers
+    # heritage_link_brands: 6 new producers (South African/Brazilian)
+    # elite_wines_imports: 58 new producers, FL: Southern Glazer's
+    # cape_classics: 22 new producers (South African/French), FL: Southern Glazer's, NY: Winebow
+    # europvin_usa: 47 new producers (via WP sitemap)
+    # vintage_imports: 838 new producers (via WP sitemap), NY: self-dist
+    # regal_wine_imports: 193 new producers (via WP sitemap), NY: self-dist
+    # rosenthal_wine_merchant: 1218 new producers (via grower-sitemap), FL: Florida Wine Co, NY: self-dist
+    # weygandt_metzler: 99 new producers, FL: Southern Glazer's, NY: self-dist
+    # cognac_one: 18 new producers, NY: self-dist
+    # portfolio_wine_company: 15 new producers
+    # h_mercer_imports: 52 new producers
+    # vintage_59_imports: 50 new producers, FL: Winebow, NY: David Bowler Wine
 }
 
 

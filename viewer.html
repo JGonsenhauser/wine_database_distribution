@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WineRoutes — Producer Database Viewer</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/sql-wasm.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0f1117; color: #e4e4e7; }
+
+  .header { background: linear-gradient(135deg, #1a1025 0%, #0f1117 100%); border-bottom: 1px solid #27272a; padding: 20px 32px; }
+  .header h1 { font-size: 22px; font-weight: 600; color: #f4f4f5; display: flex; align-items: center; gap: 12px; }
+  .header h1 span { color: #a855f7; }
+  .header .stats { display: flex; gap: 24px; margin-top: 10px; font-size: 13px; color: #a1a1aa; }
+  .header .stats .stat-val { font-size: 20px; font-weight: 700; color: #f4f4f5; }
+  .header .stats .stat-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }
+
+  .controls { padding: 16px 32px; background: #18181b; border-bottom: 1px solid #27272a; display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+  .controls input, .controls select { background: #27272a; border: 1px solid #3f3f46; color: #e4e4e7; padding: 8px 12px; border-radius: 6px; font-size: 14px; outline: none; }
+  .controls input:focus, .controls select:focus { border-color: #a855f7; }
+  .controls input[type="text"] { width: 320px; }
+  .controls select { min-width: 140px; }
+  .controls .btn { background: #a855f7; color: white; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-size: 13px; font-weight: 500; }
+  .controls .btn:hover { background: #9333ea; }
+  .controls .btn.secondary { background: #27272a; border: 1px solid #3f3f46; }
+  .controls .btn.secondary:hover { background: #3f3f46; }
+  .result-count { font-size: 13px; color: #71717a; margin-left: auto; }
+
+  .table-wrap { overflow-x: auto; padding: 0 32px 32px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 13px; }
+  thead th { background: #18181b; color: #a1a1aa; text-transform: uppercase; font-size: 11px; letter-spacing: 0.5px; font-weight: 600; padding: 10px 12px; text-align: left; border-bottom: 1px solid #27272a; position: sticky; top: 0; cursor: pointer; user-select: none; }
+  thead th:hover { color: #e4e4e7; }
+  thead th.sorted { color: #a855f7; }
+  thead th.no-sort { cursor: default; }
+  tbody tr { border-bottom: 1px solid #1e1e22; }
+  tbody tr:hover { background: #1c1c24; }
+  tbody tr.selected { background: #1a1025; }
+  td { padding: 10px 12px; vertical-align: top; max-width: 250px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  td.producer-name { font-weight: 500; color: #f4f4f5; white-space: normal; }
+  td .badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 11px; font-weight: 500; }
+  td .badge-high { background: #14532d; color: #4ade80; }
+  td .badge-medium { background: #422006; color: #fb923c; }
+  td .badge-low { background: #450a0a; color: #f87171; }
+  td .country-flag { margin-right: 4px; }
+
+  .pagination { display: flex; justify-content: center; align-items: center; gap: 8px; padding: 16px 32px; }
+  .pagination button { background: #27272a; border: 1px solid #3f3f46; color: #e4e4e7; padding: 6px 14px; border-radius: 6px; cursor: pointer; font-size: 13px; }
+  .pagination button:hover { background: #3f3f46; }
+  .pagination button:disabled { opacity: 0.3; cursor: default; }
+  .pagination span { color: #71717a; font-size: 13px; }
+
+  .loading { text-align: center; padding: 80px 0; color: #71717a; font-size: 16px; }
+  .loading .spinner { display: inline-block; width: 32px; height: 32px; border: 3px solid #27272a; border-top-color: #a855f7; border-radius: 50%; animation: spin 0.8s linear infinite; margin-bottom: 12px; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  #drop-zone { border: 2px dashed #3f3f46; border-radius: 12px; padding: 48px; text-align: center; margin: 32px; cursor: pointer; transition: border-color 0.2s; }
+  #drop-zone:hover, #drop-zone.dragover { border-color: #a855f7; background: rgba(168,85,247,0.05); }
+  #drop-zone h2 { color: #a1a1aa; font-size: 16px; font-weight: 500; }
+  #drop-zone p { color: #52525b; font-size: 13px; margin-top: 8px; }
+
+  /* Admin mode styles */
+  .admin-active { border-top: 3px solid #ef4444; }
+  .admin-bar { background: #1c1017; padding: 10px 32px; display: none; gap: 12px; align-items: center; border-bottom: 1px solid #3b1219; font-size: 13px; }
+  .admin-bar.visible { display: flex; }
+  .admin-bar .admin-label { color: #f87171; font-weight: 600; text-transform: uppercase; font-size: 11px; letter-spacing: 0.5px; margin-right: 8px; }
+  .admin-bar .selected-count { color: #a1a1aa; }
+  .admin-bar .btn-admin { margin-left: auto; }
+  .btn-danger { background: #dc2626 !important; color: white !important; }
+  .btn-danger:hover { background: #b91c1c !important; }
+  .btn-warning { background: #d97706 !important; color: white !important; }
+  .btn-warning:hover { background: #b45309 !important; }
+  .btn-success { background: #16a34a !important; color: white !important; }
+  .btn-success:hover { background: #15803d !important; }
+  .btn-admin-toggle { background: #27272a; border: 1px solid #3f3f46; color: #e4e4e7; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-size: 13px; font-weight: 500; }
+  .btn-admin-toggle.active { background: #450a0a; border-color: #ef4444; color: #f87171; }
+
+  td.editable { cursor: text; }
+  td.editable:hover { outline: 1px dashed #a855f7; outline-offset: -2px; }
+  .edit-input { background: #27272a; border: 1px solid #a855f7; color: #e4e4e7; padding: 6px 8px; font-size: 13px; width: 100%; border-radius: 4px; outline: none; }
+  .edit-input:focus { border-color: #c084fc; box-shadow: 0 0 0 2px rgba(168,85,247,0.2); }
+  td input[type="checkbox"] { accent-color: #a855f7; width: 16px; height: 16px; cursor: pointer; }
+  th input[type="checkbox"] { accent-color: #a855f7; width: 16px; height: 16px; cursor: pointer; }
+  .changes-badge { background: #92400e; color: #fbbf24; font-size: 10px; padding: 2px 8px; border-radius: 10px; font-weight: 600; }
+</style>
+</head>
+<body>
+
+<div id="drop-zone">
+  <h2>Drop <code>wineroutes.db</code> here to load</h2>
+  <p>Or click to select file — the database stays in your browser, nothing is uploaded</p>
+  <input type="file" id="file-input" accept=".db,.sqlite,.sqlite3" style="display:none">
+</div>
+
+<div id="app" style="display:none">
+  <div class="header" id="header">
+    <h1>
+      <span>WineRoutes</span> Producer Database
+      <button class="btn-admin-toggle" id="admin-toggle" onclick="toggleAdmin()">Admin Mode</button>
+    </h1>
+    <div class="stats">
+      <div><div class="stat-val" id="stat-producers">—</div><div class="stat-label">Producers</div></div>
+      <div><div class="stat-val" id="stat-importers">—</div><div class="stat-label">Importers</div></div>
+      <div><div class="stat-val" id="stat-fl">—</div><div class="stat-label">FL Covered</div></div>
+      <div><div class="stat-val" id="stat-ny">—</div><div class="stat-label">NY Covered</div></div>
+      <div><div class="stat-val" id="stat-countries">—</div><div class="stat-label">Countries</div></div>
+    </div>
+  </div>
+
+  <div class="admin-bar" id="admin-bar">
+    <span class="admin-label">Admin</span>
+    <span class="selected-count" id="selected-count">0 selected</span>
+    <span class="changes-badge" id="changes-badge" style="display:none">0 changes</span>
+    <div style="margin-left:auto; display:flex; gap:8px;">
+      <button class="btn btn-warning" onclick="undoLast()" id="undo-btn" style="display:none">Undo</button>
+      <button class="btn btn-danger" onclick="deleteSelected()" id="delete-btn">Delete Selected</button>
+      <button class="btn btn-success" onclick="saveDB()">Save DB</button>
+    </div>
+  </div>
+
+  <div class="controls">
+    <input type="text" id="search" placeholder="Search producers, importers, distributors...">
+    <select id="filter-country"><option value="">All Countries</option></select>
+    <select id="filter-importer"><option value="">All Importers</option></select>
+    <select id="filter-confidence"><option value="">All Confidence</option><option value="high">High</option><option value="medium">Medium</option><option value="low">Low</option></select>
+    <select id="filter-state"><option value="">Both States</option><option value="FL">Florida Only</option><option value="NY">New York Only</option></select>
+    <button class="btn secondary" onclick="resetFilters()">Reset</button>
+    <button class="btn" onclick="exportCSV()">Export CSV</button>
+    <span class="result-count" id="result-count"></span>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr id="thead-row">
+          <th data-col="producer_name" class="sorted" onclick="sortBy('producer_name')">Producer &#9650;</th>
+          <th data-col="producer_country" onclick="sortBy('producer_country')">Country</th>
+          <th data-col="producer_region" onclick="sortBy('producer_region')">Region</th>
+          <th data-col="importer_name" onclick="sortBy('importer_name')">Importer</th>
+          <th data-col="fl_distributor" onclick="sortBy('fl_distributor')">FL Distributor</th>
+          <th data-col="fl_confidence" onclick="sortBy('fl_confidence')">FL Conf.</th>
+          <th data-col="ny_distributor" onclick="sortBy('ny_distributor')">NY Distributor</th>
+          <th data-col="ny_confidence" onclick="sortBy('ny_confidence')">NY Conf.</th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+
+  <div class="pagination">
+    <button id="prev-btn" onclick="prevPage()" disabled>&larr; Prev</button>
+    <span id="page-info">Page 1</span>
+    <button id="next-btn" onclick="nextPage()">Next &rarr;</button>
+  </div>
+</div>
+
+<div class="loading" id="loading" style="display:none">
+  <div class="spinner"></div><br>Loading database...
+</div>
+
+<script>
+const PAGE_SIZE = 100;
+let db, allRows = [], filteredRows = [], currentPage = 0, sortCol = 'producer_name', sortDir = 1;
+let adminMode = false, selectedIds = new Set(), changeCount = 0, undoStack = [];
+
+const FLAGS = {
+  'France':'\u{1F1EB}\u{1F1F7}','Italy':'\u{1F1EE}\u{1F1F9}','Spain':'\u{1F1EA}\u{1F1F8}','Germany':'\u{1F1E9}\u{1F1EA}','Austria':'\u{1F1E6}\u{1F1F9}',
+  'Portugal':'\u{1F1F5}\u{1F1F9}','Greece':'\u{1F1EC}\u{1F1F7}','Argentina':'\u{1F1E6}\u{1F1F7}','Chile':'\u{1F1E8}\u{1F1F1}','Australia':'\u{1F1E6}\u{1F1FA}',
+  'New Zealand':'\u{1F1F3}\u{1F1FF}','South Africa':'\u{1F1FF}\u{1F1E6}','USA':'\u{1F1FA}\u{1F1F8}','Israel':'\u{1F1EE}\u{1F1F1}','Lebanon':'\u{1F1F1}\u{1F1E7}',
+  'Hungary':'\u{1F1ED}\u{1F1FA}','Georgia':'\u{1F1EC}\u{1F1EA}','Croatia':'\u{1F1ED}\u{1F1F7}','Japan':'\u{1F1EF}\u{1F1F5}','United Kingdom':'\u{1F1EC}\u{1F1E7}',
+  'Slovenia':'\u{1F1F8}\u{1F1EE}','Mexico':'\u{1F1F2}\u{1F1FD}','Uruguay':'\u{1F1FA}\u{1F1FE}','Switzerland':'\u{1F1E8}\u{1F1ED}','Brazil':'\u{1F1E7}\u{1F1F7}',
+  'Canada':'\u{1F1E8}\u{1F1E6}',
+};
+
+// File drop
+const dropZone = document.getElementById('drop-zone');
+const fileInput = document.getElementById('file-input');
+dropZone.addEventListener('click', () => fileInput.click());
+dropZone.addEventListener('dragover', e => { e.preventDefault(); dropZone.classList.add('dragover'); });
+dropZone.addEventListener('dragleave', () => dropZone.classList.remove('dragover'));
+dropZone.addEventListener('drop', e => { e.preventDefault(); dropZone.classList.remove('dragover'); loadFile(e.dataTransfer.files[0]); });
+fileInput.addEventListener('change', e => { if (e.target.files[0]) loadFile(e.target.files[0]); });
+
+async function loadFile(file) {
+  dropZone.style.display = 'none';
+  document.getElementById('loading').style.display = 'block';
+  const SQL = await initSqlJs({ locateFile: f => `https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/${f}` });
+  const buf = await file.arrayBuffer();
+  db = new SQL.Database(new Uint8Array(buf));
+  loadData();
+  document.getElementById('loading').style.display = 'none';
+  document.getElementById('app').style.display = 'block';
+}
+
+function loadData() {
+  const sql = `
+    SELECT
+      p.producer_id, p.producer_name, p.producer_country, p.producer_region,
+      COALESCE(ifl.importer_name, iny.importer_name) as importer_name,
+      dfl.distributor_name as fl_distributor, dfl.confidence as fl_confidence,
+      dny.distributor_name as ny_distributor, dny.confidence as ny_confidence
+    FROM producers p
+    LEFT JOIN distributions dfl ON dfl.producer_id = p.producer_id AND dfl.state = 'FL'
+    LEFT JOIN distributions dny ON dny.producer_id = p.producer_id AND dny.state = 'NY'
+    LEFT JOIN importers ifl ON ifl.importer_id = dfl.importer_id
+    LEFT JOIN importers iny ON iny.importer_id = dny.importer_id
+    ORDER BY p.producer_name
+  `;
+  const result = db.exec(sql);
+  if (!result.length) return;
+  const cols = result[0].columns;
+  allRows = result[0].values.map(row => {
+    const obj = {};
+    cols.forEach((c, i) => obj[c] = row[i]);
+    return obj;
+  });
+  updateStats();
+  populateFilters();
+
+  let debounce;
+  document.getElementById('search').addEventListener('input', () => {
+    clearTimeout(debounce);
+    debounce = setTimeout(applyFilters, 200);
+  });
+  document.getElementById('filter-country').addEventListener('change', applyFilters);
+  document.getElementById('filter-importer').addEventListener('change', applyFilters);
+  document.getElementById('filter-confidence').addEventListener('change', applyFilters);
+  document.getElementById('filter-state').addEventListener('change', applyFilters);
+  applyFilters();
+}
+
+function updateStats() {
+  document.getElementById('stat-producers').textContent = allRows.length.toLocaleString();
+  const importers = new Set(allRows.map(r => r.importer_name).filter(Boolean));
+  document.getElementById('stat-importers').textContent = importers.size;
+  const fl = allRows.filter(r => r.fl_distributor).length;
+  const ny = allRows.filter(r => r.ny_distributor).length;
+  document.getElementById('stat-fl').textContent = allRows.length ? `${Math.round(100*fl/allRows.length)}%` : '0%';
+  document.getElementById('stat-ny').textContent = allRows.length ? `${Math.round(100*ny/allRows.length)}%` : '0%';
+  const countries = new Set(allRows.map(r => r.producer_country).filter(Boolean));
+  document.getElementById('stat-countries').textContent = countries.size;
+}
+
+function populateFilters() {
+  const countries = new Set(allRows.map(r => r.producer_country).filter(Boolean));
+  const importers = new Set(allRows.map(r => r.importer_name).filter(Boolean));
+  const countrySelect = document.getElementById('filter-country');
+  countrySelect.innerHTML = '<option value="">All Countries</option>';
+  [...countries].sort().forEach(c => {
+    const opt = document.createElement('option');
+    opt.value = c; opt.textContent = `${FLAGS[c]||''} ${c}`;
+    countrySelect.appendChild(opt);
+  });
+  const impSelect = document.getElementById('filter-importer');
+  impSelect.innerHTML = '<option value="">All Importers</option>';
+  [...importers].sort().forEach(i => {
+    const opt = document.createElement('option');
+    opt.value = i; opt.textContent = i;
+    impSelect.appendChild(opt);
+  });
+}
+
+function applyFilters() {
+  const q = document.getElementById('search').value.toLowerCase();
+  const country = document.getElementById('filter-country').value;
+  const importer = document.getElementById('filter-importer').value;
+  const conf = document.getElementById('filter-confidence').value;
+  const state = document.getElementById('filter-state').value;
+  filteredRows = allRows.filter(r => {
+    if (q && !Object.values(r).some(v => v && String(v).toLowerCase().includes(q))) return false;
+    if (country && r.producer_country !== country) return false;
+    if (importer && r.importer_name !== importer) return false;
+    if (conf) {
+      if (state === 'FL' && r.fl_confidence !== conf) return false;
+      else if (state === 'NY' && r.ny_confidence !== conf) return false;
+      else if (!state && r.fl_confidence !== conf && r.ny_confidence !== conf) return false;
+    }
+    return true;
+  });
+  filteredRows.sort((a, b) => {
+    const va = (a[sortCol] || '').toString().toLowerCase();
+    const vb = (b[sortCol] || '').toString().toLowerCase();
+    return va < vb ? -sortDir : va > vb ? sortDir : 0;
+  });
+  currentPage = 0;
+  renderPage();
+}
+
+function renderPage() {
+  const start = currentPage * PAGE_SIZE;
+  const end = start + PAGE_SIZE;
+  const pageRows = filteredRows.slice(start, end);
+  document.getElementById('result-count').textContent = `${filteredRows.length.toLocaleString()} results`;
+  const tbody = document.getElementById('tbody');
+  tbody.innerHTML = pageRows.map((r, i) => {
+    const idx = start + i;
+    const isSelected = selectedIds.has(r.producer_id);
+    const checkboxCol = adminMode ? `<td><input type="checkbox" ${isSelected ? 'checked' : ''} onchange="toggleSelect('${r.producer_id}', this.checked)"></td>` : '';
+    const editableClass = adminMode ? 'editable' : '';
+    return `
+    <tr class="${isSelected ? 'selected' : ''}" data-pid="${r.producer_id}">
+      ${checkboxCol}
+      <td class="producer-name ${editableClass}" ${adminMode ? `ondblclick="startEdit(this, '${r.producer_id}', 'producer_name')"` : ''}>${esc(r.producer_name)}</td>
+      <td class="${editableClass}" ${adminMode ? `ondblclick="startEdit(this, '${r.producer_id}', 'producer_country')"` : ''}>${r.producer_country ? `<span class="country-flag">${FLAGS[r.producer_country]||''}</span>${esc(r.producer_country)}` : '<span style="color:#52525b">\u2014</span>'}</td>
+      <td class="${editableClass}" ${adminMode ? `ondblclick="startEdit(this, '${r.producer_id}', 'producer_region')"` : ''}>${esc(r.producer_region || '')}</td>
+      <td>${esc(r.importer_name || '')}</td>
+      <td>${esc(r.fl_distributor || '')}</td>
+      <td>${confBadge(r.fl_confidence)}</td>
+      <td>${esc(r.ny_distributor || '')}</td>
+      <td>${confBadge(r.ny_confidence)}</td>
+    </tr>`;
+  }).join('');
+
+  // Update header checkbox column
+  const theadRow = document.getElementById('thead-row');
+  const existingCheckTh = theadRow.querySelector('.check-col');
+  if (adminMode && !existingCheckTh) {
+    const th = document.createElement('th');
+    th.className = 'no-sort check-col';
+    th.innerHTML = `<input type="checkbox" onchange="toggleSelectAll(this.checked)">`;
+    theadRow.insertBefore(th, theadRow.firstChild);
+  } else if (!adminMode && existingCheckTh) {
+    existingCheckTh.remove();
+  }
+
+  const totalPages = Math.ceil(filteredRows.length / PAGE_SIZE);
+  document.getElementById('page-info').textContent = `Page ${currentPage + 1} of ${totalPages || 1}`;
+  document.getElementById('prev-btn').disabled = currentPage === 0;
+  document.getElementById('next-btn').disabled = end >= filteredRows.length;
+  updateAdminUI();
+}
+
+function esc(s) { const d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+function confBadge(c) {
+  if (!c) return '';
+  const cls = c === 'high' ? 'badge-high' : c === 'medium' ? 'badge-medium' : 'badge-low';
+  return `<span class="badge ${cls}">${c}</span>`;
+}
+
+function sortBy(col) {
+  if (sortCol === col) sortDir *= -1;
+  else { sortCol = col; sortDir = 1; }
+  document.querySelectorAll('th[data-col]').forEach(th => {
+    th.classList.toggle('sorted', th.dataset.col === col);
+    if (th.dataset.col === col) th.textContent = th.textContent.replace(/ [\u25B2\u25BC]/, '') + (sortDir === 1 ? ' \u25B2' : ' \u25BC');
+    else th.textContent = th.textContent.replace(/ [\u25B2\u25BC]/, '');
+  });
+  applyFilters();
+}
+
+function prevPage() { if (currentPage > 0) { currentPage--; renderPage(); } }
+function nextPage() { if ((currentPage + 1) * PAGE_SIZE < filteredRows.length) { currentPage++; renderPage(); } }
+function resetFilters() {
+  document.getElementById('search').value = '';
+  document.getElementById('filter-country').value = '';
+  document.getElementById('filter-importer').value = '';
+  document.getElementById('filter-confidence').value = '';
+  document.getElementById('filter-state').value = '';
+  applyFilters();
+}
+
+function exportCSV() {
+  const headers = ['Producer','Country','Region','Importer','FL Distributor','FL Confidence','NY Distributor','NY Confidence'];
+  const csvRows = [headers.join(',')];
+  filteredRows.forEach(r => {
+    csvRows.push([r.producer_name, r.producer_country, r.producer_region, r.importer_name,
+      r.fl_distributor, r.fl_confidence, r.ny_distributor, r.ny_confidence]
+      .map(v => `"${(v||'').replace(/"/g,'""')}"`).join(','));
+  });
+  const blob = new Blob([csvRows.join('\n')], {type: 'text/csv'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'wineroutes_producers.csv';
+  a.click();
+}
+
+// ══════════════════════════════════════════════════════════════════════════
+// ADMIN MODE
+// ══════════════════════════════════════════════════════════════════════════
+
+function toggleAdmin() {
+  adminMode = !adminMode;
+  const toggle = document.getElementById('admin-toggle');
+  const header = document.getElementById('header');
+  const adminBar = document.getElementById('admin-bar');
+
+  toggle.classList.toggle('active', adminMode);
+  toggle.textContent = adminMode ? 'Exit Admin' : 'Admin Mode';
+  header.classList.toggle('admin-active', adminMode);
+  adminBar.classList.toggle('visible', adminMode);
+
+  if (!adminMode) {
+    selectedIds.clear();
+    // Remove checkbox column header
+    const checkTh = document.querySelector('.check-col');
+    if (checkTh) checkTh.remove();
+  }
+  renderPage();
+}
+
+function updateAdminUI() {
+  document.getElementById('selected-count').textContent = `${selectedIds.size} selected`;
+  document.getElementById('delete-btn').disabled = selectedIds.size === 0;
+  const badge = document.getElementById('changes-badge');
+  if (changeCount > 0) {
+    badge.style.display = 'inline';
+    badge.textContent = `${changeCount} change${changeCount > 1 ? 's' : ''}`;
+  } else {
+    badge.style.display = 'none';
+  }
+  document.getElementById('undo-btn').style.display = undoStack.length > 0 ? 'inline-block' : 'none';
+}
+
+function toggleSelect(pid, checked) {
+  if (checked) selectedIds.add(pid);
+  else selectedIds.delete(pid);
+  // Update row highlight
+  const row = document.querySelector(`tr[data-pid="${pid}"]`);
+  if (row) row.classList.toggle('selected', checked);
+  updateAdminUI();
+}
+
+function toggleSelectAll(checked) {
+  const start = currentPage * PAGE_SIZE;
+  const end = start + PAGE_SIZE;
+  const pageRows = filteredRows.slice(start, end);
+  pageRows.forEach(r => {
+    if (checked) selectedIds.add(r.producer_id);
+    else selectedIds.delete(r.producer_id);
+  });
+  renderPage();
+}
+
+function deleteSelected() {
+  if (selectedIds.size === 0) return;
+  const count = selectedIds.size;
+  if (!confirm(`Delete ${count} producer${count > 1 ? 's' : ''}?\n\nThis removes the producer and all their distribution records from the in-memory database.\n\nClick "Save DB" to download the modified file.`)) return;
+
+  // Save undo state
+  const deletedRows = allRows.filter(r => selectedIds.has(r.producer_id));
+  undoStack.push({ type: 'delete', rows: deletedRows, ids: [...selectedIds] });
+
+  // Execute deletes in sql.js
+  selectedIds.forEach(pid => {
+    db.run("DELETE FROM distributions WHERE producer_id = ?", [pid]);
+    db.run("DELETE FROM producers WHERE producer_id = ?", [pid]);
+  });
+
+  // Remove from allRows
+  allRows = allRows.filter(r => !selectedIds.has(r.producer_id));
+  selectedIds.clear();
+  changeCount += count;
+
+  updateStats();
+  applyFilters();
+}
+
+function startEdit(td, pid, field) {
+  if (!adminMode) return;
+  if (td.querySelector('.edit-input')) return; // Already editing
+
+  const row = allRows.find(r => r.producer_id === pid);
+  if (!row) return;
+
+  const oldValue = row[field] || '';
+  const input = document.createElement('input');
+  input.type = 'text';
+  input.className = 'edit-input';
+  input.value = oldValue;
+  td.innerHTML = '';
+  td.appendChild(input);
+  input.focus();
+  input.select();
+
+  const commit = () => {
+    const newValue = input.value.trim();
+    if (newValue !== oldValue) {
+      // Save undo
+      undoStack.push({ type: 'edit', pid, field, oldValue, newValue });
+
+      // Update sql.js
+      db.run(`UPDATE producers SET ${field} = ?, updated_at = datetime('now') WHERE producer_id = ?`, [newValue || null, pid]);
+
+      // Update in-memory row
+      row[field] = newValue || null;
+      changeCount++;
+    }
+    renderPage();
+  };
+
+  input.addEventListener('blur', commit);
+  input.addEventListener('keydown', e => {
+    if (e.key === 'Enter') { e.preventDefault(); commit(); }
+    if (e.key === 'Escape') { renderPage(); }
+  });
+}
+
+function undoLast() {
+  if (undoStack.length === 0) return;
+  const action = undoStack.pop();
+
+  if (action.type === 'delete') {
+    // Re-insert deleted rows
+    action.rows.forEach(r => {
+      db.run("INSERT OR IGNORE INTO producers (producer_id, producer_name, producer_country, producer_region) VALUES (?,?,?,?)",
+        [r.producer_id, r.producer_name, r.producer_country, r.producer_region]);
+      allRows.push(r);
+    });
+    changeCount = Math.max(0, changeCount - action.ids.length);
+  } else if (action.type === 'edit') {
+    db.run(`UPDATE producers SET ${action.field} = ? WHERE producer_id = ?`, [action.oldValue || null, action.pid]);
+    const row = allRows.find(r => r.producer_id === action.pid);
+    if (row) row[action.field] = action.oldValue || null;
+    changeCount = Math.max(0, changeCount - 1);
+  }
+
+  updateStats();
+  applyFilters();
+}
+
+function saveDB() {
+  if (!db) return;
+  const data = db.export();
+  const blob = new Blob([data], { type: 'application/x-sqlite3' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'wineroutes_edited.db';
+  a.click();
+
+  changeCount = 0;
+  undoStack = [];
+  updateAdminUI();
+  alert('Database saved! Replace your original wineroutes.db with the downloaded file to persist changes.');
+}
+</script>
+</body>
+</html>

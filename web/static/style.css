@@ -1,0 +1,121 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0f1117; color: #e4e4e7; min-height: 100vh; }
+
+/* ── Nav ── */
+.nav { background: #18181b; border-bottom: 1px solid #27272a; padding: 12px 32px; display: flex; align-items: center; gap: 24px; }
+.nav .brand { font-size: 18px; font-weight: 600; color: #f4f4f5; text-decoration: none; }
+.nav .brand span { color: #a855f7; }
+.nav .spacer { flex: 1; }
+.nav a { color: #a1a1aa; text-decoration: none; font-size: 14px; }
+.nav a:hover { color: #e4e4e7; }
+.nav .user-info { color: #71717a; font-size: 13px; }
+
+/* ── Header / Stats ── */
+.header { background: linear-gradient(135deg, #1a1025 0%, #0f1117 100%); border-bottom: 1px solid #27272a; padding: 20px 32px; }
+.header h1 { font-size: 22px; font-weight: 600; color: #f4f4f5; display: flex; align-items: center; gap: 12px; }
+.header h1 span { color: #a855f7; }
+.header .stats { display: flex; gap: 24px; margin-top: 10px; font-size: 13px; color: #a1a1aa; }
+.header .stats .stat-val { font-size: 20px; font-weight: 700; color: #f4f4f5; }
+.header .stats .stat-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }
+
+/* ── Controls ── */
+.controls { padding: 16px 32px; background: #18181b; border-bottom: 1px solid #27272a; display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.controls input, .controls select { background: #27272a; border: 1px solid #3f3f46; color: #e4e4e7; padding: 8px 12px; border-radius: 6px; font-size: 14px; outline: none; }
+.controls input:focus, .controls select:focus { border-color: #a855f7; }
+.controls input[type="text"] { width: 320px; }
+.controls select { min-width: 140px; }
+.btn { background: #a855f7; color: white; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-size: 13px; font-weight: 500; text-decoration: none; display: inline-block; }
+.btn:hover { background: #9333ea; }
+.btn.secondary { background: #27272a; border: 1px solid #3f3f46; color: #e4e4e7; }
+.btn.secondary:hover { background: #3f3f46; }
+.btn-danger { background: #dc2626 !important; color: white !important; }
+.btn-danger:hover { background: #b91c1c !important; }
+.btn-success { background: #16a34a !important; color: white !important; }
+.btn-success:hover { background: #15803d !important; }
+.btn-sm { padding: 4px 10px; font-size: 12px; }
+.result-count { font-size: 13px; color: #71717a; margin-left: auto; }
+
+/* ── Review queues ── */
+.queue-bar { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 32px 0; background: #18181b; }
+.queue-chip { background: #27272a; border: 1px solid #3f3f46; color: #a1a1aa; padding: 5px 12px; border-radius: 999px; font-size: 12px; text-decoration: none; }
+.queue-chip:hover { color: #e4e4e7; border-color: #71717a; }
+.queue-chip.active { background: #3b0764; border-color: #a855f7; color: #f4f4f5; }
+
+/* ── Upload ── */
+.upload-wrap { max-width: 720px; margin: 32px auto; padding: 0 24px 48px; }
+.upload-wrap h1 { font-size: 22px; margin-bottom: 8px; }
+.upload-wrap p.lead { color: #a1a1aa; margin-bottom: 24px; font-size: 14px; }
+.upload-wrap label { display: block; color: #a1a1aa; font-size: 13px; margin-bottom: 4px; }
+.upload-wrap input[type="text"], .upload-wrap select, .upload-wrap input[type="file"] {
+  width: 100%; background: #27272a; border: 1px solid #3f3f46; color: #e4e4e7;
+  padding: 10px 12px; border-radius: 6px; font-size: 14px; outline: none; margin-bottom: 16px;
+}
+.upload-wrap .check { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; color: #d4d4d8; font-size: 14px; }
+.upload-wrap .check input { width: auto; margin: 0; }
+.preview-list { background: #18181b; border: 1px solid #27272a; border-radius: 8px; padding: 16px; margin: 16px 0; max-height: 360px; overflow: auto; }
+.preview-list li { font-size: 13px; padding: 4px 0; border-bottom: 1px solid #27272a; }
+.upload-meta { color: #71717a; font-size: 13px; margin-bottom: 12px; }
+.mail-card { background: #18181b; border: 1px solid #27272a; border-radius: 8px; padding: 16px; margin: 16px 0 20px; }
+.mail-row { color: #e4e4e7; font-size: 14px; margin-bottom: 8px; }
+.mail-row span { display: inline-block; width: 72px; color: #71717a; font-size: 12px; text-transform: uppercase; }
+.upload-wrap textarea { width: 100%; background: #27272a; border: 1px solid #3f3f46; color: #e4e4e7; padding: 10px 12px; border-radius: 6px; font-size: 14px; outline: none; margin: 8px 0 0; resize: vertical; }
+
+@media (max-width: 720px) {
+  .nav { padding: 12px 16px; gap: 12px; flex-wrap: wrap; }
+  .header, .controls, .table-wrap, .queue-bar { padding-left: 16px; padding-right: 16px; }
+  .controls input[type="text"] { width: 100%; }
+}
+
+/* ── Table ── */
+.table-wrap { overflow-x: auto; padding: 0 32px 32px; }
+table { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 13px; }
+thead th { background: #18181b; color: #a1a1aa; text-transform: uppercase; font-size: 11px; letter-spacing: 0.5px; font-weight: 600; padding: 10px 12px; text-align: left; border-bottom: 1px solid #27272a; position: sticky; top: 0; cursor: pointer; user-select: none; }
+thead th:hover { color: #e4e4e7; }
+thead th.sorted { color: #a855f7; }
+tbody tr { border-bottom: 1px solid #1e1e22; }
+tbody tr:hover { background: #1c1c24; }
+td { padding: 10px 12px; vertical-align: top; max-width: 250px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+td.producer-name { font-weight: 500; color: #f4f4f5; white-space: normal; }
+td .badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 11px; font-weight: 500; }
+td .badge-high { background: #14532d; color: #4ade80; }
+td .badge-medium { background: #422006; color: #fb923c; }
+td .badge-low { background: #450a0a; color: #f87171; }
+
+/* ── Pagination ── */
+.pagination { display: flex; justify-content: center; align-items: center; gap: 8px; padding: 16px 32px; }
+.pagination a, .pagination span { background: #27272a; border: 1px solid #3f3f46; color: #e4e4e7; padding: 6px 14px; border-radius: 6px; font-size: 13px; text-decoration: none; }
+.pagination a:hover { background: #3f3f46; }
+.pagination .disabled { opacity: 0.3; pointer-events: none; }
+.pagination .current { background: #a855f7; border-color: #a855f7; }
+
+/* ── Flash messages ── */
+.flash { padding: 10px 32px; font-size: 14px; }
+.flash-error { background: #450a0a; color: #f87171; }
+.flash-warning { background: #422006; color: #fb923c; }
+.flash-success { background: #14532d; color: #4ade80; }
+.flash-info { background: #172554; color: #60a5fa; }
+
+/* ── Login ── */
+.login-wrap { display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+.login-box { background: #18181b; border: 1px solid #27272a; border-radius: 12px; padding: 40px; width: 380px; }
+.login-box h1 { font-size: 24px; color: #f4f4f5; margin-bottom: 8px; }
+.login-box h1 span { color: #a855f7; }
+.login-box p { color: #71717a; font-size: 14px; margin-bottom: 24px; }
+.login-box label { display: block; color: #a1a1aa; font-size: 13px; margin-bottom: 4px; }
+.login-box input { width: 100%; background: #27272a; border: 1px solid #3f3f46; color: #e4e4e7; padding: 10px 12px; border-radius: 6px; font-size: 14px; outline: none; margin-bottom: 16px; }
+.login-box input:focus { border-color: #a855f7; }
+.login-box button { width: 100%; }
+
+/* ── Admin panel ── */
+.admin-header { padding: 20px 32px; border-bottom: 1px solid #27272a; }
+.admin-header h2 { color: #f4f4f5; font-size: 20px; }
+.admin-create { background: #18181b; padding: 20px 32px; border-bottom: 1px solid #27272a; display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-end; }
+.admin-create .field { display: flex; flex-direction: column; gap: 4px; }
+.admin-create label { color: #a1a1aa; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; }
+.admin-create input, .admin-create select { background: #27272a; border: 1px solid #3f3f46; color: #e4e4e7; padding: 8px 12px; border-radius: 6px; font-size: 14px; outline: none; }
+.admin-create input:focus, .admin-create select:focus { border-color: #a855f7; }
+.status-badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 11px; font-weight: 500; }
+.status-active { background: #14532d; color: #4ade80; }
+.status-disabled { background: #450a0a; color: #f87171; }
+.status-online { background: #172554; color: #60a5fa; }
+.status-offline { color: #52525b; }

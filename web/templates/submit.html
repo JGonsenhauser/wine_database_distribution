@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% block title %}Submit a list — WineRoutes{% endblock %}
+
+{% block content %}
+<div class="upload-wrap">
+  <h1>Submit an importer or distributor list</h1>
+  <p class="lead">
+    WineRoutes is a lookup guide: who imports a producer, and who distributes
+    them in a state. You cannot edit the table here. Send a book to
+    <strong>{{ intake_email }}</strong> with the subject
+    <strong>{{ intake_subject }}</strong>. Jonathan reviews the file and
+    updates the reference.
+  </p>
+
+  {% if saved %}
+  <p class="lead">File saved. Send this email and attach <strong>{{ saved.filename }}</strong>.</p>
+  <div class="mail-card">
+    <div class="mail-row"><span>To</span> {{ intake_email }}</div>
+    <div class="mail-row"><span>Subject</span> {{ intake_subject }}</div>
+    <label for="email_body">Body</label>
+    <textarea id="email_body" readonly rows="8">{{ email_body }}</textarea>
+  </div>
+  <a class="btn" id="open-mail" href="{{ mailto }}">Open in your email app</a>
+  <a href="{{ url_for('views.submit_list') }}" class="btn secondary">Submit another</a>
+  <p class="upload-meta">If the app opens a blank draft, copy the To, Subject, and Body above and attach {{ saved.filename }}.</p>
+  {% else %}
+  <form method="POST" action="{{ url_for('views.submit_list') }}" enctype="multipart/form-data">
+    <label for="org_type">This file is a</label>
+    <select name="org_type" id="org_type">
+      <option value="importer">Importer book (producer → importer)</option>
+      <option value="distributor">State distributor book (producer → wholesaler)</option>
+    </select>
+
+    <label for="org_name">Organization name</label>
+    <input type="text" name="org_name" id="org_name" required
+           placeholder="Regal Wine Imports">
+
+    <label for="state">State this book covers (if a distributor list)</label>
+    <input type="text" name="state" id="state" maxlength="2" placeholder="FL">
+
+    <label for="note">Note (optional)</label>
+    <input type="text" name="note" id="note" placeholder="2026 Florida price book">
+
+    <label for="portfolio">Attachment (PDF, CSV, XLSX, or TXT)</label>
+    <input type="file" name="portfolio" id="portfolio" required
+           accept=".pdf,.csv,.tsv,.txt,.xlsx,.xlsm">
+
+    <button type="submit" class="btn">Prepare email</button>
+  </form>
+  <p class="upload-meta">
+    Or email {{ intake_email }} yourself — subject must be
+    <em>{{ intake_subject }}</em> — and attach the document.
+  </p>
+  {% endif %}
+</div>
+{% endblock %}
+
+{% block scripts %}
+{% if saved %}
+<script>
+const link = document.getElementById('open-mail');
+if (link) window.location.href = link.href;
+</script>
+{% endif %}
+{% endblock %}

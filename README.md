@@ -45,13 +45,14 @@ git push -u origin main
 ### 2. Install dependencies
 
 ```bash
-pip install requests beautifulsoup4 unidecode playwright
+pip install -e ".[dev]"
 playwright install chromium  # for JavaScript-rendered pages
 ```
 
-Or with uv (faster):
+Or with uv:
 ```bash
-uv pip install requests beautifulsoup4 unidecode playwright
+uv sync --extra dev
+playwright install chromium
 ```
 
 ### 3. Initialize the database
@@ -100,36 +101,64 @@ The agent uses VS Code's terminal to run `python scraper.py` commands and the ch
 
 ```
 wineroutes/
-├── program.md          # Agent mission and loop instructions
-├── sources.md          # Prioritized list of data sources
-├── schema.md           # Database schema reference
-├── scraper.py          # Agent-editable scraping engine
-├── README.md           # This file
+├── scraper.py              # Core scraping engine (agent-edited)
+├── autonomous_loop.py      # Autonomous research loop
+├── run_loop.py             # Overnight orchestration runner
+├── scrape_contacts.py      # Contact scraping workflow
+│
+├── program.md              # Agent mission and loop instructions
+├── sources.md              # Prioritized list of data sources
+├── schema.md               # Database schema reference
+├── viewer.html             # Interactive database viewer
+├── analysis.ipynb          # Data analysis notebook
+│
+├── scripts/
+│   ├── scraping/           # Phase-based scraping scripts
+│   ├── importers/          # Importer-specific processors (process_*.py)
+│   ├── cleaning/           # Data cleanup and enrichment
+│   ├── fixes/              # One-off fix and resolution scripts
+│   ├── audit/              # Validation and audit scripts
+│   └── utils/              # PDF parsing and utilities
+│
 ├── data/
 │   ├── db/
-│   │   └── wineroutes.db       # SQLite database
-│   ├── raw/                    # Raw HTML/JSON dumps (for debugging)
+│   │   ├── wineroutes.db   # Primary SQLite database
+│   │   └── backups/        # Pre-operation snapshots (gitignored)
+│   ├── raw/                # Source documents, PDFs, queue files
 │   └── processed/
-│       └── producers.json      # Clean JSON export for the app
+│       └── producers.json  # Clean JSON export for the app
+│
+├── web/                    # Flask dashboard app
+│   ├── app.py, models.py, views.py, auth.py, admin.py
+│   ├── templates/          # Jinja2 templates
+│   └── static/             # CSS/JS assets
+│
 └── logs/
-    ├── run.log                 # Last run output (overwritten each cycle)
-    └── results.tsv             # All cycle results (never committed)
+    ├── run.log             # Last run output
+    └── results.tsv         # Cycle-by-cycle coverage scores
 ```
 
 ---
 
-## Coverage Score
+## Scorecard
 
-The primary metric the agent optimizes. Printed at the end of every run:
+Florida-first layered metrics. Printed by `python scraper.py --coverage` and `python -m wineroutes scorecard`:
 
 ```
-coverage_score: 34.7%
+FL named distributor:      69.8%
+FL high-confidence:        46.1%
+FL actionable (contact):   53.0%
+coverage_score:            88.9%   ← legacy dual-state row %; diagnostic only
 ```
 
-This is the percentage of producers that have **both** a confirmed Florida **and** New York distributor mapped. The agent keeps running until this number is as high as possible.
+Optimize `fl_high_conf` and `fl_actionable`. A dual-state row with a null or inferred Southern Glazer's assignment is not a finished route.
 
-Phase 1 target: **500 producers, 50% coverage score**
-Phase 2 target: **2,000 producers, 70% coverage score**
+```
+python -m wineroutes scorecard
+python -m wineroutes export
+python -m wineroutes consistency
+python -m wineroutes backup --label pre_bulk
+```
 
 ---
 
@@ -156,7 +185,7 @@ WineRoutes adaptation:
 |---|---|
 | `program.md` | `program.md` — same role |
 | `train.py` | `scraper.py` — agent edits this |
-| `val_bpb` (lower is better) | `coverage_score` (higher is better) |
+| `val_bpb` (lower is better) | `fl_high_conf` / `fl_actionable` (higher is better) |
 | GPU training run | Web scraping cycle |
 | 5-minute time budget | One source per cycle |
 | git commit on improvement | git commit when records added |

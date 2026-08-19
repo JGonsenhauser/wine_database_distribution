@@ -21,3 +21,21 @@ dev/
 
 # Results file
 results.tsv
+
+# Database backups and journals
+data/db/backups/
+data/db/*.db-shm
+data/db/*.db-wal
+
+# Upload previews and generated snapshots
+data/raw/uploads/
+data/raw/submissions/
+data/raw/distributor_pdfs/
+data/raw/geo_shards/
+data/processed/producers.csv
+
+# Local agent / editor state
+.grok/
+.claude/
+.vscode/
+logs/

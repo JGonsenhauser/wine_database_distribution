@@ -25,6 +25,9 @@ CREATE TABLE IF NOT EXISTS producers (
     producer_name_alt TEXT,                    -- alternate spellings, comma-separated
     producer_country  TEXT,                    -- "Italy", "France"
     producer_region   TEXT,                    -- "Tuscany", "Bordeaux"
+    verified          INTEGER DEFAULT 0,       -- 0=unchecked, 1=confirmed, 2=likely, -1=flagged
+    verified_url      TEXT,                    -- URL used for confirmation
+    verification_note TEXT,                    -- brief note on verification
     created_at        TEXT DEFAULT (datetime('now')),
     updated_at        TEXT DEFAULT (datetime('now'))
 );
@@ -68,6 +71,22 @@ CREATE TABLE IF NOT EXISTS distributions (
 );
 ```
 
+### `entity_aliases`
+
+Canonical names for producers, importers, and distributors.
+
+```sql
+CREATE TABLE IF NOT EXISTS entity_aliases (
+    alias_id       TEXT PRIMARY KEY,
+    entity_type    TEXT NOT NULL,          -- producer | importer | distributor
+    canonical_id   TEXT,
+    canonical_name TEXT NOT NULL,
+    alias_name     TEXT NOT NULL,
+    alias_norm     TEXT NOT NULL,
+    UNIQUE(entity_type, alias_norm)
+);
+```
+
 ### `scrape_log`
 
 Tracks every scrape cycle for auditability.
@@ -91,7 +110,21 @@ CREATE TABLE IF NOT EXISTS scrape_log (
 
 ## Key Queries the Agent Uses
 
-### Check current coverage score
+### Layered scorecard (optimize these, not dual-state row count)
+
+Canonical implementation: `wineroutes/ops/scorecard.py`. Run `python -m wineroutes scorecard`.
+
+| Layer | Meaning |
+|---|---|
+| `fl_named` | Producer has a non-null Florida distributor name |
+| `fl_route` | Named FL distributor **and** an importer |
+| `fl_high_conf` | FL route, confidence high/medium, `needs_review=0` |
+| `fl_actionable` | FL high-conf **and** a phone/email/website on the FL distributor or importer |
+| `dual_state_rows` | Legacy: a row exists for both FL and NY (null distributor still counts) |
+
+Florida is the product priority. Dual-state row % is a diagnostic only.
+
+### Check current coverage (legacy — row existence, not named distributors)
 ```sql
 SELECT 
     ROUND(
@@ -100,7 +133,7 @@ SELECT
     ) as coverage_score
 FROM producers p
 LEFT JOIN distributions fl ON fl.producer_id = p.producer_id AND fl.state = 'FL'
-LEFT JOIN distributions ny ON ny.dist_id = ny.dist_id AND ny.state = 'NY';
+LEFT JOIN distributions ny ON ny.producer_id = p.producer_id AND ny.state = 'NY';
 ```
 
 ### Find producers missing FL distribution
@@ -159,3 +192,43 @@ After each cycle, `scraper.py` writes a fresh export to `data/processed/producer
 2. Also check `producer_name_alt` for alternate spellings
 3. If a match is found, UPDATE the existing record — never INSERT a duplicate
 4. If confidence of new data is higher than existing, overwrite. If lower, flag for review.
+
+---
+
+## Extended Region Hints
+
+The following French regions are used by boutique importers (e.g., Terres Blanches Wines) but are not in the standard `_REGION_HINTS` list in scraper.py. They are handled via source-specific region extraction:
+
+| Region | Pattern | Example Producers |
+|---|---|---|
+| Roussillon | `\bRoussillon\b` | Domaine Lampyres, Olivier Pithon, Le Soula, Domaine Benastra |
+| Languedoc | `\bLanguedoc\b` | Domaine du Clos Roca, Le Mas de Mon Pere, Les Hautes Terres |
+| Jura | `\bJura\b` | Marie-Pierre Chevassu-Fassenet, Oxymore, Domaine des Notes Bleues |
+| Savoie | `\bSavoie\b` | Domaine de Chevillard |
+| Bugey | `\bBugey\b` | Domaine Bartschi |
+| Beaujolais | `\bBeaujolais\b` | Domaine Yuka & Clotaire Michal |
+| Franche-Comté | `\bFranche.Comté\b\|\bDoubs\b` | Le Vignoble du Pagure |
+| Anjou | `\bAnjou\b` | Terre De L'Elu |
+| Saumur | `\bSaumur\b` | Domaine des Sables Verts |
+
+---
+
+## Validator Override — Manually Confirmed Producers
+
+The `validate_producer_name()` gate rejects single-word names that lack winery signal keywords. When ingesting from a **manually confirmed** importer portfolio (not a scrape), legitimate single-word producer names must be force-inserted with `verified=1` and a `verification_note` explaining the override. Examples from Avant Garde Wine: Zusslin, Delalot, Outward, Fento, Chëpìka.
+
+Diacritics must be preserved exactly as provided (e.g., Chëpìka, Laurent Bénard, Vouette & Sorbée).
+
+Additional validator overrides from Filomena Selections: Calalta, Ottomani, Colicchio, Caprera, Enoz, Nuzzella — all legitimate Italian wineries confirmed from importer portfolio.
+
+Additional validator overrides from Louis/Dressner Selections: Renardat-Fâche, Dominó, Čotar — legitimate producers confirmed from importer portfolio.
+
+Additional validator overrides from Selection Massale: Bourgeois-Diaz, Cavarodes, Complemen'Terre, Haarmeyer, Ellsworth, Iruai — legitimate producers confirmed from importer portfolio.
+
+Additional validator overrides from Terrestrial Wine: Rijckaert, Nøvice, O2Y, Recerca — legitimate French producers confirmed from importer portfolio.
+
+---
+
+## Known Bug — `find_producer()` Accent Matching
+
+The `find_producer()` function in scraper.py uses `LOWER(producer_name) = ?` with an accent-stripped normalized search term, but SQLite's `LOWER()` does not strip accents. This causes false negatives for names with diacritics (e.g., "Hervé Villemade" stored as-is won't match search for "herve villemade"). **Workaround**: when ingesting manually confirmed lists, duplicates from accented names must be detected and merged post-ingestion using `unidecode()` normalization. See `fix_accent_dupes.py` pattern.

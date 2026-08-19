@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{% block title %}WineRoutes{% endblock %}</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+{% block head %}{% endblock %}
+</head>
+<body>
+
+{% if g.user is defined and g.user %}
+<nav class="nav">
+  <a href="{{ url_for('views.dashboard') }}" class="brand"><span>WineRoutes</span></a>
+  <a href="{{ url_for('views.submit_list') }}">Submit a list</a>
+  {% if g.user['role'] == 'admin' %}
+  <a href="{{ url_for('views.dashboard', queue='needs_review') }}">Review</a>
+  <a href="{{ url_for('views.upload_portfolio') }}">Ingest (admin)</a>
+  <a href="{{ url_for('admin.users') }}">Users</a>
+  {% endif %}
+  <div class="spacer"></div>
+  <span class="user-info">{{ g.user['display_name'] or g.user['username'] }} ({{ g.user['role'] }})</span>
+  <a href="{{ url_for('auth.logout') }}">Logout</a>
+</nav>
+{% endif %}
+
+{% with messages = get_flashed_messages(with_categories=true) %}
+{% for category, message in messages %}
+<div class="flash flash-{{ category }}">{{ message }}</div>
+{% endfor %}
+{% endwith %}
+
+{% block content %}{% endblock %}
+
+{% block scripts %}{% endblock %}
+</body>
+</html>
